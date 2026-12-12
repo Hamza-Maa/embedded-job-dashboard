@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T13:02+00:00",
+ "updated": "2026-12-12T13:13+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 50,
+  "Arbeitnow": 46,
   "Remote OK": 4,
   "Jobicy": 19,
   "Greenhouse · samsara": 0,
@@ -33,26 +33,6 @@
     "Microcontrôleurs",
     "BLE Mesh",
     "IoT"
-   ]
-  },
-  {
-   "id": "e41d72cf63",
-   "title": "Software Developer: Android & IoT (m/w/d)",
-   "company": "MotionMiners GmbH",
-   "location": "Dortmund",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/motionminers-gmbh/software-developer-android-iot-dortmund-115677",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
-    "BLE Mesh",
-    "IoT",
-    "ESP32"
    ]
   },
   {
@@ -93,46 +73,6 @@
     "C/C++",
     "BLE Mesh",
     "IoT"
-   ]
-  },
-  {
-   "id": "0f3e251c90",
-   "title": "Embedded Software Engineer",
-   "company": "GradeMatch",
-   "location": "Sittard, Limburg, Nederland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-engineer-sittard-19853",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 96,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "FreeRTOS",
-    "C/C++",
-    "Capteurs",
-    "Linux embarqué",
-    "Python"
-   ]
-  },
-  {
-   "id": "a38362c3f4",
-   "title": "Embedded Software Engineer C++/C",
-   "company": "GradeMatch",
-   "location": "Venlo, Limburg, Nederland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-engineer-c-c-venlo-165476",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 96,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "FreeRTOS",
-    "C/C++",
-    "Capteurs",
-    "Linux embarqué",
-    "Python"
    ]
   },
   {
@@ -384,6 +324,23 @@
     "C/C++",
     "Linux embarqué",
     "Python"
+   ]
+  },
+  {
+   "id": "ecdc4c0e64",
+   "title": "Werkstudent (m/w/d) - Embedded Systems",
+   "company": "BRC Solar GmbH",
+   "location": "Ettlingen",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/brc-solar-gmbh/werkstudent-embedded-systems-ettlingen-214357",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "score": 66,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "IoT"
    ]
   },
   {
@@ -678,21 +635,6 @@
    "location": "Wiesenfelden",
    "region": "eu",
    "url": "https://www.arbeitnow.com/jobs/companies/mcw-systemtechnik-gmbh/software-und-roboterprogrammierer-im-sondermaschinenbau-wiesenfelden-315802",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "692a5f3708",
-   "title": "Data Analyst, Operations Analytics",
-   "company": "Checkout.com",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/data-analyst-operations-analytics-london-15341",
    "source": "Arbeitnow",
    "posted": "2026-12-11",
    "score": 52,
@@ -1117,23 +1059,6 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
-   ]
-  },
-  {
-   "id": "b0a48845af",
-   "title": "Forward Deployed Engineering Manager",
-   "company": "Auterion",
-   "location": "Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineering-manager-munich-261151",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "Capteurs"
    ]
   },
   {
