@@ -234,16 +234,33 @@ h1{margin:0;font-size:clamp(28px,6.6vw,46px);line-height:1.04;font-weight:700;le
 .act{grid-column:2;display:flex;justify-content:space-between;align-items:center;gap:10px}
 .age{font-size:13px;color:var(--mute)}
 .age.new{color:var(--teal);font-weight:700}
-.st{min-height:40px;max-width:170px;padding:4px 8px;font-size:16px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
-.st[data-st=todo]{border-color:var(--todo);color:var(--todo)}
-.st[data-st=applied]{border-color:var(--applied);color:var(--applied)}
-.st[data-st=interview]{border-color:var(--interview);color:var(--interview)}
-.st[data-st=offer]{border-color:var(--offer);color:var(--offer)}
-.st[data-st=no]{border-color:var(--no);color:var(--no)}
+/* Tracking control: "Suivre" adds in one tap; once tracked, a status pill opens a small menu */
+.follow,.pill{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 13px;border-radius:99px;font-size:13.5px;font-weight:700;white-space:nowrap}
+.follow{border:1px solid var(--line);background:transparent;color:var(--soft)}
+.follow svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.follow:hover{border-color:var(--goldd);color:var(--gold)}
+.pill{border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:color-mix(in srgb,var(--c) 13%,transparent);color:var(--c)}
+.pill:hover{border-color:var(--c)}
+.pill i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.pill svg{width:14px;height:14px;margin-right:-3px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+.pill[aria-expanded=true]{border-color:var(--c)}
+.pill[aria-expanded=true] svg{transform:rotate(180deg)}
+.pill.pop{animation:pop .35s ease-out}
+@keyframes pop{0%{transform:scale(.86)}60%{transform:scale(1.06)}100%{transform:scale(1)}}
+.menu{position:absolute;z-index:70;width:232px;padding:6px;background:var(--panel);border:1px solid var(--line2);border-radius:12px;box-shadow:0 16px 40px rgba(0,0,0,.6)}
+.menu button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:0 10px;border:0;border-radius:8px;background:none;font-size:14px;text-align:left}
+.menu button:hover{background:var(--raise)}
+.menu button:focus-visible{background:var(--raise);outline:none;box-shadow:inset 0 0 0 2px var(--gold)}
+.menu button i{flex:0 0 auto;width:9px;height:9px;border-radius:50%;background:var(--c)}
+.menu button span{flex:1}
+.menu button[aria-checked=true]{color:var(--c);font-weight:700}
+.menu svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.menu [role=separator]{height:1px;margin:6px 4px;background:var(--line)}
+.menu .rm{color:var(--mute)}
+.menu .rm:hover,.menu .rm:focus-visible{color:var(--no)}
 @media(min-width:700px){
  .job{grid-template-columns:56px minmax(0,1fr) 170px;column-gap:16px}
- .act{grid-column:3;grid-row:1;flex-direction:column;align-items:flex-end;gap:8px}
- .st{font-size:14px}
+ .act{grid-column:3;grid-row:1;flex-direction:column;align-items:flex-end;gap:10px}
 }
 .empty{padding:28px 0;color:var(--mute)}
 .empty p{margin:0 0 14px;max-width:48ch}
@@ -288,7 +305,7 @@ h1{margin:0;font-size:clamp(28px,6.6vw,46px);line-height:1.04;font-weight:700;le
 .sites a span{font-size:13px;color:var(--mute);text-align:right}
 </style>
  <section class="wrap page view" id="pSuivi" aria-labelledby="hSuivi" hidden>
-  <h2 id="hSuivi">Mon suivi</h2>
+  <h2 id="hSuivi" tabindex="-1">Mon suivi</h2>
   <ul class="pipe" id="pipe"></ul>
   <ul class="tk" id="tk"></ul>
   <details class="fold">
@@ -318,6 +335,7 @@ h1{margin:0;font-size:clamp(28px,6.6vw,46px);line-height:1.04;font-weight:700;le
   <div id="sites"></div>
  </section>
 </main>
+<div class="menu" id="menu" role="menu" aria-label="Statut de la candidature" hidden></div>
 
 <script>
 {
@@ -374,7 +392,13 @@ function when(iso){
  const diff=Math.round((day0(new Date())-day0(d))/864e5),hm=`${d.getHours()} h ${String(d.getMinutes()).padStart(2,'0')}`;
  return `${diff===0?"aujourd'hui":diff===1?'hier':'le '+d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${hm}`;
 }
-const stOpts=(v,blank)=>`<option value="">${blank}</option>`+STS.map(([k,l])=>`<option value="${k}"${v===k?' selected':''}>${l}</option>`).join('');
+const STN=Object.fromEntries(STS);
+const IC_BM='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"/></svg>';
+const IC_CH='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+const IC_OK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const ctl=(id,t,title)=>t
+ ?`<button type="button" class="pill" data-menu="${esc(id)}" style="--c:var(--${t})" aria-haspopup="menu" aria-expanded="false" aria-label="${esc(STN[t])} : modifier le suivi de ${esc(title)}"><i></i>${esc(STN[t])}${IC_CH}</button>`
+ :`<button type="button" class="follow" data-follow="${esc(id)}" aria-label="Suivre l'offre ${esc(title)}">${IC_BM}Suivre</button>`;
 
 /* Search: words must all appear; a|b either one; -word excludes; "a phrase" exact */
 function parseQ(raw){
@@ -487,7 +511,7 @@ function row(j){
  <p class="co"><b>${esc(j.company)}</b>, ${esc(j.location)}</p>
  ${j.skills.length?`<div class="tags">${j.skills.slice(0,5).map(s=>`<button type="button" class="tag" data-f="sk" data-v="${esc(s)}" aria-pressed="${S.sk.includes(s)}" title="Filtrer par ${esc(s)}">${esc(s)}</button>`).join('')}</div>`:''}</div>
  <div class="act"><span class="age${isNew?' new':''}">${ago(a)}</span>
- <select class="st" data-id="${esc(j.id)}" data-st="${t}" aria-label="Statut de l'offre ${esc(j.title)}">${stOpts(t,'Suivre…')}</select></div></li>`;
+ ${ctl(j.id,t,j.title)}</div></li>`;
 }
 function empty(){
  if(status==='loading')return `<li class="empty"><p>Chargement des offres…</p></li>`;
@@ -520,7 +544,7 @@ function renderTrack(){
  $('pipe').innerHTML=STS.map(([k,l])=>`<li style="--c:var(--${k})"><b>${c[k]}</b>${l}</li>`).join('');
  const ord=Object.fromEntries(STS.map(([k],i)=>[k,i]));
  ent.sort((a,b)=>ord[a[1].status]-ord[b[1].status]||(b[1].t||0)-(a[1].t||0));
- $('tk').innerHTML=ent.length?ent.map(([id,t])=>`<li><div><a href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener">${esc(t.title)}</a><small>${esc(t.company)}${t.t?', suivie depuis le '+new Date(t.t).toLocaleDateString('fr-FR',{day:'numeric',month:'short'}):''}</small></div><select class="st" data-id="${esc(id)}" data-st="${t.status}" aria-label="Statut de l'offre ${esc(t.title)}">${stOpts(t.status,'Retirer du suivi')}</select></li>`).join('')
+ $('tk').innerHTML=ent.length?ent.map(([id,t])=>`<li><div><a href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener">${esc(t.title)}</a><small>${esc(t.company)}${t.t?', suivie depuis le '+new Date(t.t).toLocaleDateString('fr-FR',{day:'numeric',month:'short'}):''}</small></div>${ctl(id,t.status,t.title)}</li>`).join('')
   :`<li class="none">Aucune offre suivie. Choisissez un statut sur une offre pour la retrouver ici.</li>`;
  $('nTrk').textContent=ent.length||'';
 }
@@ -608,11 +632,52 @@ document.addEventListener('click',e=>{
  if(a==='sites')showTab('pSites');
  if(a==='clear')clearAll();
 });
-document.addEventListener('change',e=>{
- const s=e.target.closest('select.st');if(!s)return;
- const id=s.dataset.id,where=s.closest('#list')?'list':'tk';
- setStatus(id,s.value);renderAll();
- document.querySelector(`#${where} select.st[data-id="${CSS.escape(id)}"]`)?.focus();
+/* Status menu */
+const menu=$('menu');let menuId=null,menuBtn=null;
+function openMenu(btn){
+ const id=btn.dataset.menu,cur=track[id]?.status;
+ menuId=id;menuBtn=btn;
+ menu.innerHTML=STS.map(([k,l])=>`<button type="button" role="menuitemradio" aria-checked="${k===cur}" data-set="${k}" style="--c:var(--${k})"><i></i><span>${l}</span>${k===cur?IC_OK:''}</button>`).join('')
+  +`<div role="separator"></div><button type="button" role="menuitem" class="rm" data-set="">Retirer du suivi</button>`;
+ menu.hidden=false;btn.setAttribute('aria-expanded','true');
+ const r=btn.getBoundingClientRect(),mw=menu.offsetWidth,mh=menu.offsetHeight,vw=document.documentElement.clientWidth;
+ let top=r.bottom+6;
+ if(top+mh>innerHeight-8&&r.top-mh-6>8)top=r.top-mh-6;
+ menu.style.left=Math.max(8,Math.min(r.right-mw,vw-mw-8))+scrollX+'px';
+ menu.style.top=top+scrollY+'px';
+ (menu.querySelector('[aria-checked=true]')||menu.querySelector('button')).focus();
+}
+function closeMenu(refocus){
+ if(menu.hidden)return;
+ menu.hidden=true;menuBtn?.setAttribute('aria-expanded','false');
+ if(refocus&&menuBtn?.isConnected)menuBtn.focus();
+ menuId=null;menuBtn=null;
+}
+function refocus(where,id){
+ const sel=CSS.escape(id),el=document.querySelector(`#${where} [data-menu="${sel}"],#${where} [data-follow="${sel}"]`);
+ if(el){el.focus({preventScroll:true});if(el.classList.contains('pill'))el.classList.add('pop');return}
+ (where==='tk'?$('hSuivi'):$('range')).focus({preventScroll:true});
+}
+menu.addEventListener('click',e=>{
+ const b=e.target.closest('[data-set]');if(!b)return;
+ const id=menuId,where=menuBtn?.closest('#tk')?'tk':'list';
+ closeMenu(false);setStatus(id,b.dataset.set);renderAll();refocus(where,id);
+});
+menu.addEventListener('keydown',e=>{
+ const it=[...menu.querySelectorAll('button')],i=it.indexOf(document.activeElement);
+ if(e.key==='ArrowDown'){e.preventDefault();it[(i+1)%it.length].focus()}
+ else if(e.key==='ArrowUp'){e.preventDefault();it[(i-1+it.length)%it.length].focus()}
+ else if(e.key==='Home'){e.preventDefault();it[0].focus()}
+ else if(e.key==='End'){e.preventDefault();it[it.length-1].focus()}
+ else if(e.key==='Escape'||e.key==='Tab'){e.preventDefault();closeMenu(true)}
+});
+document.addEventListener('pointerdown',e=>{if(!menu.hidden&&!menu.contains(e.target)&&!e.target.closest('[data-menu]'))closeMenu(false)});
+addEventListener('resize',()=>closeMenu(false));
+document.addEventListener('click',e=>{
+ const f=e.target.closest('[data-follow]');
+ if(f){const id=f.dataset.follow;setStatus(id,'todo');renderAll();refocus('list',id);return}
+ const m=e.target.closest('[data-menu]');
+ if(m){const same=menuBtn===m&&!menu.hidden;closeMenu(same);if(!same)openMenu(m)}
 });
 $('add').addEventListener('submit',e=>{
  e.preventDefault();
