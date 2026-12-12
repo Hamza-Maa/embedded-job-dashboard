@@ -2,515 +2,421 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#123F31">
 <title>Offres systèmes embarqués</title>
-<meta name="claude:search" content="Tableau de bord de recherche d'emploi en systèmes embarqués, IoT, BLE, vision embarquée et FPGA. On filtre les offres par domaine, région et score de correspondance, on suit ses candidatures par statut et on ouvre des recherches prêtes sur les sites d'emploi. Interface noire façon circuit imprimé, accents dorés, jauges de signal par offre.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23123F31'/%3E%3Cg fill='%23D8A93B'%3E%3Crect x='6' y='20' width='4' height='6'/%3E%3Crect x='12' y='15' width='4' height='11'/%3E%3Crect x='18' y='10' width='4' height='16'/%3E%3Crect x='24' y='5' width='4' height='21'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: a job board read every morning, dense and calm
-   IDEA a matte-black PCB: black solder mask, ENIG-gold pads, white silkscreen; each offer is a node with its RSSI
-   PICTURE the offer list itself, each row with a 5-bar signal meter; domain bars above it as the summary chart
-   COLOUR mask black ground, silkscreen ink, ENIG gold for match strength, teal for new, brick for refusals
-   TYPE Archivo 800 for titles and figures, Archivo for text
-   LAYOUT laptop: title + figures across, list left, pipeline right; phone: title, figures, filters, list, pipeline */
-:root{color-scheme:dark;--bg:#09090a;--panel:#111214;--raise:#17181b;--line:#26282c;--ink:#edebe6;--mute:#a19e96;--gold:#d9ab4f;--goldd:#6e5624;--teal:#4cbfae;--red:#d4694f}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+/* Solder-mask green header, cool board-grey page, ENIG gold for the strongest matches.
+   B612 (cockpit display face) throughout. Phone: tabs. Desktop: list + side panel. */
+:root{
+ color-scheme:light;
+ --mask:#123F31;--silk:#F4F7F3;--silkm:#B7CCC2;--gold:#D8A93B;
+ --paper:#F2F5F1;--sheet:#FFFFFF;--ink:#15201B;--mute:#56645D;--line:#D3DCD6;--tagbg:#E3EAE5;
+ --pad:#A8790F;
+ --todo:#56645D;--applied:#7A570A;--interview:#1F6F8B;--offer:#2E7D32;--no:#B3452E;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 'B612',system-ui,sans-serif;overflow-x:hidden}
 a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.band{padding:clamp(22px,3.5vw,48px) max(4vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--pad);outline-offset:2px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+@media(min-width:700px){.wrap{padding-left:28px;padding-right:28px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+
+/* Header */
+.mask{background:var(--mask);color:var(--silk)}
+.hd{padding-top:22px;padding-bottom:18px}
+h1{margin:0;font-size:clamp(22px,5.4vw,34px);line-height:1.15;font-weight:700;letter-spacing:-.01em;max-width:24ch;text-wrap:balance}
+#upd{margin:8px 0 0;color:var(--silkm);font-size:14px}
+
+/* Phone tabs */
+.tabs{position:sticky;top:0;z-index:10;background:var(--mask);box-shadow:0 1px 0 #0000001f}
+.tabs .wrap{display:flex}
+.tab{flex:1;min-height:48px;padding:0 4px;background:none;border:0;border-bottom:3px solid transparent;color:var(--silkm);font-weight:700;font-size:14px;white-space:nowrap}
+.tab[aria-current=true]{color:#fff;border-bottom-color:var(--gold)}
+.tab .n{font-weight:400;margin-left:5px}
+.tab:focus-visible{outline-color:#fff;outline-offset:-5px}
+@media(min-width:1024px){.tabs{display:none}}
+
+/* Layout */
+.layout{display:grid;gap:28px;padding-top:18px;padding-bottom:48px}
+@media(max-width:1023px){.side{display:contents}.panel:not(.on){display:none}}
+@media(min-width:1024px){
+ .layout{grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start;padding-top:28px}
+ .side{position:sticky;top:20px;display:grid;gap:20px;max-height:calc(100vh - 40px);overflow:auto}
+ .box{background:var(--sheet);border:1px solid var(--line);border-radius:8px;padding:18px}
+}
+h2{margin:0 0 12px;font-size:18px;line-height:1.25}
 .mute{color:var(--mute)}
-.num{font-variant-numeric:tabular-nums;white-space:nowrap}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.btn{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:6px;background:var(--sheet);font-weight:700;font-size:14px}
+.btn:hover{border-color:var(--mute)}
+.btn.pri{background:var(--mask);border-color:var(--mask);color:#fff}
+.field{width:100%;min-height:46px;font-size:16px;background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
+.field:focus-visible{border-color:var(--pad)}
 </style>
 </head>
 <body>
 
-<style>
-.top{background:radial-gradient(circle at 1px 1px,#1c1d20 1px,transparent 1.5px) 0 0/22px 22px,var(--bg);border-bottom:1px solid var(--line)}
-.hd{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
-.who{font-weight:600;color:var(--gold);margin:0 0 10px}
-h1{font-size:clamp(32px,4.6vw,52px)}
-.find{font-size:clamp(17px,1.6vw,20px);margin:14px 0 0;max-width:36em}
-.find b{color:var(--gold)}
-.prof{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
-.prof h3{font-size:16px;margin-bottom:4px}
-.prof p{margin:0 0 10px;font-size:14px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font-size:13px;padding:3px 9px;border-radius:99px;border:1px solid var(--line);background:var(--raise);white-space:nowrap}
-.chip.pfe{border-color:var(--goldd);color:var(--gold)}
-.pitch{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.btn{min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--raise);cursor:pointer;font-weight:600;font-size:14px}
-.btn:hover{border-color:var(--gold)}
-.btn.gold{background:var(--gold);color:#16120a;border-color:var(--gold)}
-.note{margin-top:16px;font-size:14px;padding:10px 14px;border-left:3px solid var(--gold);background:#16140f;border-radius:0 8px 8px 0}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:26px}
-.kpi{background:var(--panel);padding:14px 16px}
-.kpi b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1.1}
-.kpi span{font-size:14px;color:var(--mute)}
-@media(max-width:760px){.hd{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<header class="band top">
- <div class="wrap">
-  <div class="hd">
-   <div>
-    <p class="who">Ingénieure systèmes embarqués, ENICarthage</p>
-    <h1>Offres en embarqué, IoT et edge AI</h1>
-    <p class="find" id="find">Chargement des offres…</p>
-   </div>
-   <aside class="prof" aria-label="Profil comparé aux offres">
-    <h3>Ce que le score compare</h3>
-    <p class="mute">En or : la pile du PFE BLE Mesh. Le reste vient du CV.</p>
-    <div class="chips">
-     <span class="chip pfe">BLE Mesh</span><span class="chip pfe">STM32U585</span><span class="chip pfe">ESP32-S3</span><span class="chip pfe">Edge AI (MLC)</span><span class="chip pfe">MQTT/TLS</span><span class="chip pfe">InfluxDB · Grafana · Docker</span>
-     <span class="chip">C/C++</span><span class="chip">FreeRTOS</span><span class="chip">Python</span><span class="chip">OpenCV · YOLOv8</span><span class="chip">Raspberry Pi</span><span class="chip">VHDL/FPGA</span><span class="chip">PCB Altium</span><span class="chip">Flutter · Firebase</span>
-    </div>
-    <div class="pitch">
-     <button class="btn gold" type="button" id="cpFr">Copier le pitch PFE</button>
-     <button class="btn" type="button" id="cpEn">Copy pitch (EN)</button>
-    </div>
-   </aside>
-  </div>
-  <div class="note" id="sampleNote" hidden>Offres d'exemple (entreprises fictives). La première exécution du workflow GitHub Actions les remplace par les vraies offres du jour.</div>
-  <div class="kpis" id="kpis"></div>
+<header class="mask">
+ <div class="wrap hd">
+  <h1>Offres en embarqué, IoT et edge AI</h1>
+  <p id="upd">Chargement des offres…</p>
  </div>
 </header>
 
-<style>
-.grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:clamp(20px,3vw,40px);align-items:start}
-@media(max-width:980px){.grid{grid-template-columns:minmax(0,1fr)}}
-h2{font-size:clamp(24px,2.4vw,30px);margin-bottom:14px}
-.doms{display:grid;gap:6px;margin-bottom:18px}
-.dom{display:grid;grid-template-columns:10.5em minmax(0,1fr) 3em;gap:12px;align-items:center;min-height:44px;padding:4px 10px;border:1px solid transparent;border-radius:8px;background:none;cursor:pointer;text-align:left}
-.dom:hover{background:var(--panel)}
-.dom[aria-pressed=true]{border-color:var(--goldd);background:var(--panel)}
-.dom .tr{height:12px;background:var(--raise);border-radius:3px;overflow:hidden}
-.dom .tr i{display:block;height:100%;background:var(--gold);border-radius:3px;transition:width .35s}
-.dom[aria-pressed=false].dim .tr i{background:#5b5546}
-.dom .n{text-align:right;font-weight:600}
-.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:14px}
-.ctl input[type=search],.ctl select{min-height:44px;font-size:16px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
-.ctl input[type=search]{flex:1 1 220px}
-.seg{display:flex;flex-wrap:wrap;gap:6px}
-.seg button{min-height:40px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:14px}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
-.rng{display:flex;align-items:center;gap:10px;font-size:14px}
-.rng input{accent-color:var(--gold);width:140px;height:44px}
-.chk{display:flex;align-items:center;gap:8px;font-size:14px;min-height:44px}
-.chk input{width:18px;height:18px;accent-color:var(--gold)}
-</style>
-<main class="band">
- <div class="wrap grid">
-  <section aria-labelledby="hOff">
-   <h2 id="hOff">Offres classées par correspondance</h2>
-   <div class="doms" id="doms" aria-label="Offres par domaine, cliquer pour filtrer"></div>
-   <div class="ctl">
-    <input type="search" id="q" placeholder="Chercher : STM32, Tunis, stage…" aria-label="Recherche">
-    <div class="seg" id="regs" aria-label="Région"></div>
-    <label class="rng" for="min">Score min. <input type="range" id="min" min="0" max="90" step="5" value="40"> <b class="num" id="minV">40 %</b></label>
-    <select id="sort" aria-label="Tri"><option value="score">Tri : correspondance</option><option value="date">Tri : plus récentes</option></select>
-    <label class="chk"><input type="checkbox" id="hideNo" checked> Masquer les refus</label>
-   </div>
-
-<style>
-.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.job{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;padding:14px 4px;border-bottom:1px solid var(--line);align-items:start}
-.job.no{opacity:.45}
-.sig{display:flex;align-items:flex-end;gap:3px;height:30px;margin-top:4px}
-.sig i{width:5px;border-radius:1px;background:#2b2c30}
-.sig i:nth-child(1){height:20%}.sig i:nth-child(2){height:40%}.sig i:nth-child(3){height:60%}.sig i:nth-child(4){height:80%}.sig i:nth-child(5){height:100%}
-.sig.hi i.on{background:var(--gold)}.sig.md i.on{background:var(--ink)}.sig.lo i.on{background:var(--mute)}
-.jt{font-weight:600;font-size:17px;text-decoration:none;line-height:1.3}
-.jt:hover{text-decoration:underline;text-decoration-color:var(--gold)}
-.meta{font-size:14px;color:var(--mute);margin-top:2px}
-.new{color:var(--teal);font-weight:600}
-.sk{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
-.sk .chip{font-size:13px;padding:1px 8px}
-.ja{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
-.pct{font-size:22px;font-weight:800}
-.st{min-height:44px;font-size:14px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 8px;max-width:9.5em}
-.st.set{border-color:var(--goldd);color:var(--gold)}
-.empty{padding:28px 8px;color:var(--mute)}
-@media(max-width:600px){.job{grid-template-columns:30px minmax(0,1fr)}.ja{grid-column:2;flex-direction:row;align-items:center;justify-content:space-between}.dom{grid-template-columns:8.5em minmax(0,1fr) 2.5em}}
-</style>
-   <ul class="list" id="list"></ul>
-   <p class="mute" id="count" style="font-size:14px"></p>
-  </section>
-
-<style>
-.side{display:grid;gap:22px}
-@media(min-width:981px){.side{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto;padding-right:4px}}
-.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
-.box h2{font-size:22px;margin-bottom:10px}
-.pipe{display:flex;height:12px;border-radius:3px;overflow:hidden;background:var(--raise);margin:4px 0 10px}
-.pipe i{display:block;height:100%}
-.leg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;font-size:13px;text-align:center}
-.leg b{display:block;font-size:20px}
-.tk{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
-.tk li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
-.tk a{font-weight:600;text-decoration:none}
-.tk small{display:block;color:var(--mute);font-size:13px}
-form.add{display:grid;gap:8px;margin-top:12px}
-form.add input,form.add select,textarea{min-height:44px;font-size:16px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;width:100%}
-.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.links a{display:flex;flex-direction:column;justify-content:center;min-height:52px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--raise);text-decoration:none;font-weight:600;font-size:14px}
-.links a span{font-weight:400;color:var(--mute);font-size:13px}
-.links a:hover{border-color:var(--gold)}
-details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
-</style>
-  <aside class="side" aria-label="Suivi des candidatures">
-   <div class="box">
-    <h2>Suivi des candidatures</h2>
-    <div class="pipe" id="pipe"></div>
-    <div class="leg" id="leg"></div>
-    <ul class="tk" id="tk"></ul>
-    <details>
-     <summary>Ajouter une offre trouvée ailleurs</summary>
-     <form class="add" id="add">
-      <input id="aT" required placeholder="Intitulé du poste" aria-label="Intitulé du poste">
-      <input id="aC" required placeholder="Entreprise" aria-label="Entreprise">
-      <input id="aU" type="url" placeholder="Lien de l'offre (https://…)" aria-label="Lien de l'offre">
-      <select id="aS" aria-label="Statut"></select>
-      <button class="btn gold" type="submit">Ajouter au suivi</button>
-     </form>
-    </details>
-    <details>
-     <summary>Sauvegarder ou restaurer le suivi</summary>
-     <p class="mute" style="font-size:14px;margin:0 0 8px">Le suivi reste dans ce navigateur. Copiez-le pour le garder ou le passer sur un autre appareil.</p>
-     <button class="btn" type="button" id="cpT">Copier le suivi</button>
-     <textarea id="imp" rows="3" placeholder="Coller un suivi copié ici" aria-label="Suivi à restaurer" style="margin-top:8px"></textarea>
-     <button class="btn" type="button" id="doImp" style="margin-top:8px">Restaurer</button>
-    </details>
-   </div>
-   <div class="box">
-    <h2>Recherches prêtes</h2>
-    <p class="mute" style="font-size:14px;margin:0 0 10px">Ces sites n'ouvrent pas leurs données : la recherche s'ouvre directement chez eux.</p>
-    <div class="links" id="links"></div>
-   </div>
-  </aside>
+<nav class="tabs" id="tabs" aria-label="Sections">
+ <div class="wrap">
+  <button type="button" class="tab" data-tab="pOffres" aria-current="true">Offres<span class="n" id="nOff"></span></button>
+  <button type="button" class="tab" data-tab="pSuivi" aria-current="false">Mon suivi<span class="n" id="nTrk"></span></button>
+  <button type="button" class="tab" data-tab="pSites" aria-current="false">Autres sites</button>
  </div>
+</nav>
+
+<style>
+.tools{display:grid;gap:12px}
+.chiprow{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px}
+.chiprow::-webkit-scrollbar{display:none}
+.chiprow.wraps,.seg{flex-wrap:wrap;margin:0;padding:2px 0;overflow:visible}
+@media(min-width:700px){.chiprow{flex-wrap:wrap;margin:0;padding:2px 0;overflow:visible}}
+.seg{display:flex;gap:8px}
+.chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--sheet);font-size:14px;white-space:nowrap}
+.chip:hover{border-color:var(--mute)}
+.chip .n{color:var(--mute);font-size:13px}
+.chip.zero{color:var(--mute)}
+.chip[aria-pressed=true]{background:var(--mask);border-color:var(--mask);color:#fff}
+.chip[aria-pressed=true] .n{color:var(--silkm)}
+.more summary{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700;font-size:14px;cursor:pointer;list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary::before{content:'';width:7px;height:7px;border-right:2px solid;border-bottom:2px solid;transform:rotate(-45deg);transition:transform .15s}
+.more[open] summary::before{transform:rotate(45deg) translate(-2px,-2px)}
+.morebody{display:grid;gap:14px;padding:4px 0 6px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{padding:0;margin-bottom:6px;font-size:13px;color:var(--mute)}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px;cursor:pointer}
+.chk input{width:20px;height:20px;margin:0;accent-color:var(--mask)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding-bottom:10px;border-bottom:2px solid var(--ink);scroll-margin-top:60px}
+@media(min-width:1024px){.bar{scroll-margin-top:16px}}
+.range{margin:0;font-size:14px;color:var(--mute)}
+.range:focus{outline:none}
+.range b{color:var(--ink)}
+.bar label{flex:0 0 auto}
+#sort{width:auto;min-height:40px;padding:4px 8px;font-size:16px;background:transparent;border-color:transparent}
+#sort:hover{border-color:var(--line)}
+</style>
+<main class="wrap layout">
+ <section class="panel on" id="pOffres" aria-labelledby="hOffres">
+  <h2 class="vh" id="hOffres">Offres</h2>
+  <div class="tools">
+   <label><span class="vh">Rechercher une offre</span><input class="field" type="search" id="q" placeholder="Poste, entreprise, ville, compétence" autocomplete="off" enterkeyhint="search"></label>
+   <div class="chiprow" id="regs" role="group" aria-label="Région"></div>
+   <details class="more">
+    <summary>Plus de filtres <span id="nAct"></span></summary>
+    <div class="morebody">
+     <fieldset><legend>Domaine</legend><div class="chiprow wraps" id="doms"></div></fieldset>
+     <fieldset><legend>Correspondance avec le profil</legend><div class="seg" id="mins"></div></fieldset>
+     <label class="chk"><input type="checkbox" id="hideNo" checked> Masquer les offres refusées</label>
+    </div>
+   </details>
+  </div>
+  <div class="bar" id="bar">
+   <p class="range" id="range" tabindex="-1" aria-live="polite"></p>
+   <label><span class="vh">Trier les offres</span><select class="field" id="sort"><option value="score">Plus pertinentes</option><option value="date">Plus récentes</option></select></label>
+  </div>
+
+<style>
+.jobs{list-style:none;margin:0;padding:0}
+.job{display:grid;grid-template-columns:54px minmax(0,1fr);column-gap:12px;row-gap:10px;padding:16px 0;border-bottom:1px solid var(--line)}
+.job[data-st=no]{opacity:.5}
+.sc{display:grid;justify-items:start;align-content:start;gap:5px;padding-top:3px}
+.bars{display:flex;align-items:flex-end;gap:2px;height:20px}
+.bars i{width:5px;border-radius:1px;background:var(--line)}
+.bars i:nth-child(1){height:20%}.bars i:nth-child(2){height:40%}.bars i:nth-child(3){height:60%}.bars i:nth-child(4){height:80%}.bars i:nth-child(5){height:100%}
+.sc.hi .on{background:var(--pad)}.sc.md .on{background:var(--mask)}.sc.lo .on{background:#8FA39A}
+.sc b{font-size:15px;line-height:1;white-space:nowrap}
+.jt{display:block;font-weight:700;font-size:16px;line-height:1.35;text-decoration:none}
+.jt:hover{text-decoration:underline;text-underline-offset:3px}
+.jt:visited{color:var(--mute)}
+.co{margin:4px 0 0;font-size:14px;color:var(--mute)}
+.co b{font-weight:400;color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.tag{padding:2px 7px;border-radius:4px;background:var(--tagbg);color:#2C3A33;font-size:12.5px}
+.act{grid-column:2;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.age{font-size:13px;color:var(--mute)}
+.age.new{color:var(--mask);font-weight:700}
+.st{min-height:40px;max-width:170px;padding:4px 8px;font-size:16px;background:var(--sheet);border:1px solid var(--line);border-radius:6px}
+.st[data-st=todo]{border-color:var(--todo);color:var(--todo)}
+.st[data-st=applied]{border-color:var(--applied);color:var(--applied)}
+.st[data-st=interview]{border-color:var(--interview);color:var(--interview)}
+.st[data-st=offer]{border-color:var(--offer);color:var(--offer)}
+.st[data-st=no]{border-color:var(--no);color:var(--no)}
+@media(min-width:700px){
+ .job{grid-template-columns:58px minmax(0,1fr) 170px;column-gap:16px}
+ .act{grid-column:3;grid-row:1;flex-direction:column;align-items:flex-end;gap:8px}
+ .st{font-size:14px}
+}
+.empty{padding:28px 0;color:var(--mute)}
+.empty p{margin:0 0 14px;max-width:46ch}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:20px}
+.pager[hidden]{display:none}
+.pg,.pnums button{min-width:44px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--sheet);font-weight:700;font-size:14px}
+.pg:hover:not(:disabled),.pnums button:hover{border-color:var(--mute)}
+.pg:disabled{opacity:.4;cursor:default}
+.pnow{font-size:14px;color:var(--mute)}
+.pnums{display:none;list-style:none;margin:0;padding:0;gap:6px;align-items:center}
+.pnums button[aria-current=page]{background:var(--mask);border-color:var(--mask);color:#fff}
+.gap{min-width:20px;text-align:center;color:var(--mute)}
+@media(min-width:560px){.pnums{display:flex}.pnow{display:none}}
+</style>
+  <ul class="jobs" id="list"></ul>
+  <nav class="pager" id="pager" aria-label="Pages des offres" hidden></nav>
+ </section>
+
+<style>
+.pipe{list-style:none;margin:0 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute)}
+.pipe li{display:flex;align-items:center}
+.pipe li::before{content:'';width:9px;height:9px;border-radius:2px;margin-right:7px;background:var(--c)}
+.pipe b{margin-right:5px;font-size:16px;color:var(--ink)}
+.tk{list-style:none;margin:10px 0 0;padding:0}
+.tk li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.tk a{font-weight:700;font-size:14px;text-decoration:none}
+.tk a:hover{text-decoration:underline}
+.tk small{display:block;font-size:13px;color:var(--mute)}
+.tk .st{max-width:150px;font-size:14px}
+.tk .none{display:block;font-size:14px;color:var(--mute)}
+@media(max-width:699px){.tk .st{font-size:16px}}
+.fold{border-top:1px solid var(--line)}
+.fold summary{display:flex;align-items:center;min-height:48px;font-weight:700;font-size:14px;cursor:pointer}
+.fold form,.fold .inner{display:grid;gap:8px;padding-bottom:14px}
+.fold p{margin:0;font-size:14px}
+.sites h3{margin:16px 0 4px;font-size:14px;font-weight:400;color:var(--mute)}
+.sites ul{list-style:none;margin:0;padding:0}
+.sites a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.sites li:first-child a{border-top:1px solid var(--line)}
+.sites a:hover b{text-decoration:underline}
+.sites a span{font-size:13px;color:var(--mute);text-align:right}
+</style>
+ <aside class="side">
+  <section class="panel box" id="pSuivi" aria-labelledby="hSuivi">
+   <h2 id="hSuivi">Mon suivi</h2>
+   <ul class="pipe" id="pipe"></ul>
+   <ul class="tk" id="tk"></ul>
+   <details class="fold">
+    <summary>Ajouter une offre trouvée ailleurs</summary>
+    <form id="add">
+     <input class="field" id="aT" required placeholder="Intitulé du poste" aria-label="Intitulé du poste">
+     <input class="field" id="aC" required placeholder="Entreprise" aria-label="Entreprise">
+     <input class="field" id="aU" type="url" placeholder="Lien de l'offre (https://…)" aria-label="Lien de l'offre">
+     <select class="field" id="aS" aria-label="Statut"></select>
+     <button class="btn pri" type="submit">Ajouter au suivi</button>
+    </form>
+   </details>
+   <details class="fold">
+    <summary>Sauvegarder ou restaurer le suivi</summary>
+    <div class="inner">
+     <p class="mute">Le suivi reste dans ce navigateur. Copiez-le pour le garder ou le passer sur un autre appareil.</p>
+     <button class="btn" type="button" id="cpT">Copier le suivi</button>
+     <textarea class="field" id="imp" rows="3" placeholder="Collez ici un suivi copié" aria-label="Suivi à restaurer"></textarea>
+     <button class="btn" type="button" id="doImp">Restaurer le suivi</button>
+    </div>
+   </details>
+  </section>
+  <section class="panel box sites" id="pSites" aria-labelledby="hSites">
+   <h2 id="hSites">Chercher sur d'autres sites</h2>
+   <p class="mute" style="margin:0;font-size:14px">Ces sites ne partagent pas leurs offres : chaque lien ouvre la recherche chez eux.</p>
+   <div id="sites"></div>
+  </section>
+ </aside>
 </main>
 
-<style>
-footer{border-top:1px solid var(--line);font-size:14px}
-footer .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-footer ol{padding-left:1.2em;margin:8px 0 0}
-footer code{background:var(--raise);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
-@media(max-width:700px){footer .cols{grid-template-columns:minmax(0,1fr)}}
-</style>
-<footer class="band">
- <div class="wrap cols">
-  <div>
-   <h3 style="font-size:18px">Sources du jour</h3>
-   <p class="mute" id="upd" style="margin:6px 0"></p>
-   <div class="chips" id="srcs"></div>
-  </div>
-  <details>
-   <summary>Mise en ligne sur GitHub Pages</summary>
-   <ol>
-    <li>Créer un dépôt et y pousser <code>index.html</code>, <code>jobs.json</code>, <code>fetch_jobs.py</code> et <code>.github/workflows/refresh.yml</code>.</li>
-    <li>Settings → Pages → Source : <b>GitHub Actions</b>.</li>
-    <li>Actions → « Refresh jobs and deploy » → <b>Run workflow</b>. Ensuite, mise à jour chaque jour à 06 h 17.</li>
-    <li>Ajouter ou corriger des entreprises dans les listes <code>GREENHOUSE</code> et <code>LEVER</code> de <code>fetch_jobs.py</code>.</li>
-   </ol>
-  </details>
- </div>
-</footer>
-
-<script type="application/json" id="seed">{
- "updated": "2026-12-11T07:00+00:00",
- "sample": true,
- "sources": {
-  "Exemple": 11
- },
- "jobs": [
-  {
-   "id": "ex00",
-   "title": "Ingénieur·e logiciel embarqué junior (STM32, FreeRTOS)",
-   "company": "Capteo Systems",
-   "location": "Tunis, Tunisie",
-   "region": "tn",
-   "url": "https://www.linkedin.com/jobs/search/?keywords=embedded%20STM32%20Tunisie",
-   "source": "Exemple",
-   "posted": "2026-12-10",
-   "score": 86,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "STM32",
-    "FreeRTOS"
-   ]
-  },
-  {
-   "id": "ex01",
-   "title": "Firmware Engineer – BLE / Bluetooth Mesh",
-   "company": "Nordwave Electronics",
-   "location": "Remote (EU)",
-   "region": "remote",
-   "url": "https://www.linkedin.com/jobs/search/?keywords=firmware%20BLE%20mesh",
-   "source": "Exemple",
-   "posted": "2026-12-09",
-   "score": 82,
-   "cat": "iot",
-   "skills": [
-    "Firmware",
-    "BLE Mesh"
-   ]
-  },
-  {
-   "id": "ex02",
-   "title": "Jeune diplômé·e – Développeur IoT (ESP32, MQTT)",
-   "company": "Atlas Connect",
-   "location": "Sfax, Tunisie",
-   "region": "tn",
-   "url": "https://www.linkedin.com/jobs/search/?keywords=IoT%20ESP32%20Tunisie",
-   "source": "Exemple",
-   "posted": "2026-12-09",
-   "score": 78,
-   "cat": "iot",
-   "skills": [
-    "IoT",
-    "ESP32",
-    "MQTT"
-   ]
-  },
-  {
-   "id": "ex03",
-   "title": "Embedded Linux Engineer – Graduate",
-   "company": "Lumen Robotics",
-   "location": "Munich, Germany",
-   "region": "eu",
-   "url": "https://www.linkedin.com/jobs/search/?keywords=embedded%20linux%20graduate",
-   "source": "Exemple",
-   "posted": "2026-12-08",
-   "score": 71,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Linux embarqué"
-   ]
-  },
-  {
-   "id": "ex04",
-   "title": "Ingénieur·e vision embarquée (YOLO, Raspberry Pi)",
-   "company": "Opticore",
-   "location": "Lyon, France",
-   "region": "fr",
-   "url": "https://www.linkedin.com/jobs/search/?keywords=vision%20embarqu%C3%A9e",
-   "source": "Exemple",
-   "posted": "2026-12-07",
-   "score": 70,
-   "cat": "cv",
-   "skills": [
-    "Embarqué",
-    "Linux embarqué",
-    "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "ex05",
-   "title": "Edge AI Engineer – TinyML sensors",
-   "company": "Sensa Labs",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.linkedin.com/jobs/search/?keywords=edge%20AI%20TinyML",
-   "source": "Exemple",
-   "posted": "2026-12-06",
-   "score": 66,
-   "cat": "cv",
-   "skills": [
-    "Capteurs",
-    "Edge AI"
-   ]
-  },
-  {
-   "id": "ex06",
-   "title": "Ingénieur·e FPGA / VHDL débutant",
-   "company": "Hexa Silicon",
-   "location": "Grenoble, France",
-   "region": "fr",
-   "url": "https://www.linkedin.com/jobs/search/?keywords=FPGA%20VHDL%20junior",
-   "source": "Exemple",
-   "posted": "2026-12-05",
-   "score": 64,
-   "cat": "hw",
-   "skills": [
-    "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "ex07",
-   "title": "Développeur·se C/C++ embarqué – automobile",
-   "company": "Medina Automotive",
-   "location": "Ariana, Tunisie",
-   "region": "tn",
-   "url": "https://www.linkedin.com/jobs/search/?keywords=C%2B%2B%20embarqu%C3%A9%20Tunisie",
-   "source": "Exemple",
-   "posted": "2026-12-04",
-   "score": 61,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++"
-   ]
-  },
-  {
-   "id": "ex08",
-   "title": "Hardware Design Engineer (Altium, PCB)",
-   "company": "Brightcell",
-   "location": "Berlin, Germany",
-   "region": "eu",
-   "url": "https://www.linkedin.com/jobs/search/?keywords=PCB%20Altium%20engineer",
-   "source": "Exemple",
-   "posted": "2026-12-03",
-   "score": 55,
-   "cat": "hw",
-   "skills": [
-    "PCB/Altium"
-   ]
-  },
-  {
-   "id": "ex09",
-   "title": "IoT Solutions Developer",
-   "company": "Greenmetric",
-   "location": "Amsterdam, Netherlands",
-   "region": "eu",
-   "url": "https://www.linkedin.com/jobs/search/?keywords=IoT%20developer",
-   "source": "Exemple",
-   "posted": "2026-12-02",
-   "score": 48,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
-   "id": "ex10",
-   "title": "Senior Embedded Software Lead",
-   "company": "Volt Dynamics",
-   "location": "Paris, France",
-   "region": "fr",
-   "url": "https://www.linkedin.com/jobs/search/?keywords=embedded%20software",
-   "source": "Exemple",
-   "posted": "2026-12-01",
-   "score": 22,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  }
- ]
-}</script>
 <script>
 {
 const DOMS={fw:'Firmware & embarqué',iot:'IoT & BLE',cv:'Vision & edge AI',hw:'FPGA & PCB'};
 const REGS={all:'Partout',tn:'Tunisie',fr:'France',eu:'Europe',remote:'À distance',world:'Hors Europe'};
-const STS=[['todo','À postuler','#8a8780'],['applied','Postulé','#d9ab4f'],['interview','Entretien','#4cbfae'],['offer','Offre','#7fc46a'],['no','Refus','#d4694f']];
-const STN=Object.fromEntries(STS.map(s=>[s[0],s[1]]));
-const LINKS=[
- ['LinkedIn','Tunisie · systèmes embarqués','https://www.linkedin.com/jobs/search/?keywords=syst%C3%A8mes%20embarqu%C3%A9s&location=Tunisie'],
- ['LinkedIn','France · embarqué junior','https://www.linkedin.com/jobs/search/?keywords=ing%C3%A9nieur%20embarqu%C3%A9%20junior&location=France'],
- ['LinkedIn','Allemagne · embedded junior','https://www.linkedin.com/jobs/search/?keywords=junior%20embedded%20software%20engineer&location=Germany'],
- ['Tanitjobs','Tunisie · embarqué','https://www.tanitjobs.com/jobs/?keywords=embarqu%C3%A9'],
- ['Keejob','Tunisie · embarqué','https://www.keejob.com/offres-emploi/?keywords=embarqu%C3%A9'],
- ['Indeed','Tunisie · systèmes embarqués','https://tn.indeed.com/jobs?q=syst%C3%A8mes+embarqu%C3%A9s'],
- ['Welcome to the Jungle','France · systèmes embarqués','https://www.welcometothejungle.com/fr/jobs?query=syst%C3%A8mes%20embarqu%C3%A9s'],
- ['Hellowork','France · IoT / BLE','https://www.hellowork.com/fr-fr/emploi/recherche.html?k=IoT+bluetooth']
+const MINS=[[0,'Toutes'],[50,'50 % et plus'],[70,'70 % et plus']];
+const STS=[['todo','À postuler'],['applied','Postulé'],['interview','Entretien'],['offer','Offre reçue'],['no','Refus']];
+const SITES=[
+ ['Tunisie',[
+  ['LinkedIn','Systèmes embarqués','https://www.linkedin.com/jobs/search/?keywords=syst%C3%A8mes%20embarqu%C3%A9s&location=Tunisie'],
+  ['Tanitjobs','Embarqué','https://www.tanitjobs.com/jobs/?keywords=embarqu%C3%A9'],
+  ['Keejob','Embarqué','https://www.keejob.com/offres-emploi/?keywords=embarqu%C3%A9'],
+  ['Indeed','Systèmes embarqués','https://tn.indeed.com/jobs?q=syst%C3%A8mes+embarqu%C3%A9s']]],
+ ['France',[
+  ['LinkedIn','Ingénieur embarqué junior','https://www.linkedin.com/jobs/search/?keywords=ing%C3%A9nieur%20embarqu%C3%A9%20junior&location=France'],
+  ['Welcome to the Jungle','Systèmes embarqués','https://www.welcometothejungle.com/fr/jobs?query=syst%C3%A8mes%20embarqu%C3%A9s'],
+  ['Hellowork','IoT et Bluetooth','https://www.hellowork.com/fr-fr/emploi/recherche.html?k=IoT+bluetooth']]],
+ ['Allemagne',[
+  ['LinkedIn','Junior embedded software engineer','https://www.linkedin.com/jobs/search/?keywords=junior%20embedded%20software%20engineer&location=Germany']]]
 ];
-const PITCH={
- fr:"Ingénieure en systèmes embarqués (ENICarthage, 2026). Mon PFE : un réseau BLE Mesh de capteurs pour surveiller un parc frigorifique, de bout en bout : STM32U585 avec classification embarquée (Machine Learning Core), relais multi-saut BlueNRG-LP, passerelle ESP32-S3 en MQTT sur TLS, puis InfluxDB et Grafana sous Docker. Également à l'aise en C/C++, FreeRTOS, Python, OpenCV/YOLOv8 et VHDL.",
- en:"Embedded systems engineer (ENICarthage, 2026). My final-year project is an end-to-end BLE Mesh sensor network monitoring refrigeration equipment: STM32U585 nodes with on-sensor classification (Machine Learning Core), multi-hop BlueNRG-LP relays, an ESP32-S3 gateway publishing MQTT over TLS, and an InfluxDB + Grafana stack on Docker. Also comfortable with C/C++, FreeRTOS, Python, OpenCV/YOLOv8 and VHDL."
-};
-const KEY='embedded-jobs-v1';
+const KEY='embedded-jobs-v1',PER=10;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
-let data={jobs:[],sources:{}},track={},dom=null,reg='all';
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const plural=(n,w)=>`${n} ${w}${n>1?'s':''}`;
+const smooth=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+const desktop=()=>matchMedia('(min-width:1024px)').matches;
+
+const S={q:'',reg:'all',dom:'',min:0,sort:'score',hideNo:true,page:1};
+let jobs=[],status='loading',track={};
 try{track=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){track={}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(track))}catch(e){}};
-const today=new Date();today.setHours(0,0,0,0);
-const age=d=>{if(!d)return null;const[y,m,dd]=d.split('-').map(Number);if(!y)return null;return Math.round((today-new Date(y,(m||1)-1,dd||1))/864e5)};
-const ago=n=>n==null?'':n<=0?"aujourd'hui":n===1?'hier':`il y a ${n} j`;
-const stOpts=v=>`<option value="">Statut…</option>`+STS.map(s=>`<option value="${s[0]}"${v===s[0]?' selected':''}>${s[1]}</option>`).join('');
 
-function shown(){
- const q=$('q').value.trim().toLowerCase(),min=+$('min').value,hide=$('hideNo').checked;
- let r=data.jobs.filter(j=>j.score>=min&&(!dom||j.cat===dom)&&(reg==='all'||j.region===reg)&&!(hide&&track[j.id]?.status==='no'));
- if(q)r=r.filter(j=>[j.title,j.company,j.location,(j.skills||[]).join(' ')].join(' ').toLowerCase().includes(q));
- if($('sort').value==='date')r.sort((a,b)=>(b.posted||'').localeCompare(a.posted||''));else r.sort((a,b)=>b.score-a.score);
- return r;
+const day0=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
+const age=s=>{if(!s)return null;const[y,m,d]=String(s).split('-').map(Number);if(!y)return null;return Math.max(0,Math.round((day0(new Date())-new Date(y,(m||1)-1,d||1))/864e5))};
+const ago=n=>n==null?'':n===0?"Publiée aujourd'hui":n===1?'Publiée hier':`Publiée il y a ${n} jours`;
+function when(iso){
+ const d=new Date(iso);if(!iso||isNaN(d))return'';
+ const diff=Math.round((day0(new Date())-day0(d))/864e5),hm=`${d.getHours()} h ${String(d.getMinutes()).padStart(2,'0')}`;
+ return `${diff===0?"aujourd'hui":diff===1?'hier':'le '+d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${hm}`;
 }
-function renderTop(){
- const min=+$('min').value,ok=data.jobs.filter(j=>j.score>=min),fresh=ok.filter(j=>{const a=age(j.posted);return a!=null&&a<=7});
- const vals=Object.values(track),ap=vals.filter(t=>['applied','interview','offer'].includes(t.status)).length,iv=vals.filter(t=>['interview','offer'].includes(t.status)).length;
- const best=[...ok].sort((a,b)=>b.score-a.score)[0];
- $('find').innerHTML=ok.length?`<b>${ok.length} offres</b> passent le seuil de ${min} %, dont ${fresh.length} publiées cette semaine. Meilleure correspondance : ${esc(best.title)} chez ${esc(best.company)} (${best.score} %).`:`Aucune offre au-dessus de ${min} % pour l'instant. Baissez le seuil ou ouvrez une recherche prête.`;
- $('kpis').innerHTML=[[ok.length,`offres ≥ ${min} %`],[fresh.length,'nouvelles sur 7 jours'],[ap,'candidatures envoyées'],[iv,'entretiens ou offres']].map(k=>`<div class="kpi"><b class="num">${k[0]}</b><span>${k[1]}</span></div>`).join('');
- const cnt=Object.keys(DOMS).map(k=>[k,ok.filter(j=>j.cat===k).length]),mx=Math.max(1,...cnt.map(c=>c[1]));
- $('doms').innerHTML=cnt.map(([k,n])=>`<button type="button" class="dom${dom&&dom!==k?' dim':''}" data-dom="${k}" aria-pressed="${dom===k}"><span>${DOMS[k]}</span><span class="tr"><i style="width:${n/mx*100}%"></i></span><span class="n num">${n}</span></button>`).join('');
+const stOpts=(v,blank)=>`<option value="">${blank}</option>`+STS.map(([k,l])=>`<option value="${k}"${v===k?' selected':''}>${l}</option>`).join('');
+
+function pass(j,skip){
+ if(skip!=='reg'&&S.reg!=='all'&&j.region!==S.reg)return false;
+ if(skip!=='dom'&&S.dom&&j.cat!==S.dom)return false;
+ if(j.score<S.min)return false;
+ if(S.hideNo&&track[j.id]?.status==='no')return false;
+ if(S.q&&!j._h.includes(S.q))return false;
+ return true;
 }
-function renderList(){
- const r=shown();
- $('list').innerHTML=r.length?r.map(j=>{
-  const t=track[j.id]?.status||'',on=Math.ceil(j.score/20),cl=j.score>=70?'hi':j.score>=50?'md':'lo',a=age(j.posted);
-  return `<li class="job${t==='no'?' no':''}"><div class="sig ${cl}" role="img" aria-label="Correspondance ${j.score} %">${[1,2,3,4,5].map(i=>`<i class="${i<=on?'on':''}"></i>`).join('')}</div>
-  <div><a class="jt" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">${esc(j.title)}</a>
-  <div class="meta">${esc(j.company)} · ${esc(j.location)} · ${a!=null&&a<=3?`<span class="new">${ago(a)}</span>`:ago(a)} · ${esc(j.source)}</div>
-  <div class="sk">${(j.skills||[]).map(s=>`<span class="chip">${esc(s)}</span>`).join('')}</div></div>
-  <div class="ja"><b class="pct num">${j.score} %</b><select class="st${t?' set':''}" data-id="${esc(j.id)}" aria-label="Statut de ${esc(j.title)}">${stOpts(t)}</select></div></li>`}).join('')
-  :`<li class="empty">Aucune offre ne correspond à ces filtres. Baissez le score minimum ou changez de région.</li>`;
- $('count').textContent=`${r.length} offre${r.length>1?'s':''} affichée${r.length>1?'s':''} sur ${data.jobs.length}.`;
+function results(){
+ const r=jobs.filter(j=>pass(j));
+ const byDate=(a,b)=>(b.posted||'').localeCompare(a.posted||'');
+ return r.sort(S.sort==='date'?(a,b)=>byDate(a,b)||b.score-a.score:(a,b)=>b.score-a.score||byDate(a,b));
+}
+
+/* Filter chips are built once and updated in place, so keyboard focus survives a click. */
+$('regs').innerHTML=Object.entries(REGS).map(([k,v])=>`<button type="button" class="chip" data-reg="${k}" aria-pressed="false">${v}<span class="n"></span></button>`).join('');
+$('doms').innerHTML=[['','Tous'],...Object.entries(DOMS)].map(([k,v])=>`<button type="button" class="chip" data-dom="${k}" aria-pressed="false">${v}<span class="n"></span></button>`).join('');
+$('mins').innerHTML=MINS.map(([k,v])=>`<button type="button" class="chip" data-min="${k}" aria-pressed="false">${v}</button>`).join('');
+$('sites').innerHTML=SITES.map(([c,l])=>`<h3>${c}</h3><ul>${l.map(([n,d,u])=>`<li><a href="${u}" target="_blank" rel="noopener"><b>${n}</b><span>${d}</span></a></li>`).join('')}</ul>`).join('');
+$('aS').innerHTML=STS.map(([k,l])=>`<option value="${k}">${l}</option>`).join('');
+
+function renderFilters(){
+ const br=jobs.filter(j=>pass(j,'reg'));
+ $('regs').querySelectorAll('.chip').forEach(b=>{const k=b.dataset.reg,n=k==='all'?br.length:br.filter(j=>j.region===k).length;b.querySelector('.n').textContent=status==='ready'?n:'';b.classList.toggle('zero',status==='ready'&&!n);b.setAttribute('aria-pressed',S.reg===k)});
+ const bd=jobs.filter(j=>pass(j,'dom'));
+ $('doms').querySelectorAll('.chip').forEach(b=>{const k=b.dataset.dom,n=k?bd.filter(j=>j.cat===k).length:bd.length;b.querySelector('.n').textContent=status==='ready'?n:'';b.classList.toggle('zero',status==='ready'&&!n);b.setAttribute('aria-pressed',S.dom===k)});
+ $('mins').querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',S.min===+b.dataset.min));
+ const act=(S.dom?1:0)+(S.min?1:0);
+ $('nAct').textContent=act?`(${act})`:'';
+}
+
+function row(j){
+ const t=track[j.id]?.status||'',on=Math.min(5,Math.ceil(j.score/20)),cl=j.score>=70?'hi':j.score>=50?'md':'lo',a=age(j.posted),isNew=a!=null&&a<=2;
+ return `<li class="job" data-st="${t}">
+ <div class="sc ${cl}" role="img" aria-label="Correspondance ${j.score} %"><span class="bars">${[1,2,3,4,5].map(i=>`<i${i<=on?' class="on"':''}></i>`).join('')}</span><b>${j.score} %</b></div>
+ <div><a class="jt" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">${esc(j.title)}</a>
+ <p class="co"><b>${esc(j.company)}</b>, ${esc(j.location)}</p>
+ ${(j.skills||[]).length?`<div class="tags">${j.skills.slice(0,4).map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div>`:''}</div>
+ <div class="act"><span class="age${isNew?' new':''}">${ago(a)}</span>
+ <select class="st" data-id="${esc(j.id)}" data-st="${t}" aria-label="Statut de l'offre ${esc(j.title)}">${stOpts(t,'Suivre…')}</select></div></li>`;
+}
+function empty(){
+ if(status==='loading')return `<li class="empty"><p>Chargement des offres…</p></li>`;
+ if(status==='error')return `<li class="empty"><p>Les offres n'ont pas pu être chargées. Vérifiez votre connexion puis rechargez la page.</p><button type="button" class="btn" data-act="reload">Recharger la page</button></li>`;
+ if(S.reg==='tn')return `<li class="empty"><p>Aucune offre en Tunisie dans les sources suivies. LinkedIn, Tanitjobs et Keejob en publient : ouvrez leurs recherches dans « Autres sites ».</p><button type="button" class="btn" data-act="sites">Voir les autres sites</button></li>`;
+ return `<li class="empty"><p>Aucune offre ne correspond à ces filtres.</p><button type="button" class="btn" data-act="clear">Effacer les filtres</button></li>`;
+}
+function pager(p,n){
+ const nums=[];
+ for(let i=1;i<=n;i++){if(i===1||i===n||Math.abs(i-p)<=1)nums.push(i);else if(nums[nums.length-1]!=='…')nums.push('…')}
+ return `<button type="button" class="pg" data-p="${p-1}"${p===1?' disabled':''}>Précédent</button>
+ <span class="pnow">Page ${p} sur ${n}</span>
+ <ol class="pnums">${nums.map(i=>i==='…'?'<li class="gap" aria-hidden="true">…</li>':`<li><button type="button" data-p="${i}" aria-label="Page ${i}"${i===p?' aria-current="page"':''}>${i}</button></li>`).join('')}</ol>
+ <button type="button" class="pg" data-p="${p+1}"${p===n?' disabled':''}>Suivant</button>`;
+}
+function renderOffers(){
+ const r=results(),pages=Math.max(1,Math.ceil(r.length/PER));
+ S.page=Math.min(Math.max(1,S.page),pages);
+ const from=(S.page-1)*PER,slice=r.slice(from,from+PER);
+ $('range').innerHTML=!r.length?'':pages>1?`Offres <b>${from+1} à ${from+slice.length}</b> sur ${r.length}`:`<b>${plural(r.length,'offre')}</b>`;
+ $('list').innerHTML=slice.length?slice.map(row).join(''):empty();
+ $('pager').innerHTML=pages>1?pager(S.page,pages):'';
+ $('pager').hidden=pages<=1;
+ $('nOff').textContent=status==='ready'?r.length:'';
 }
 function renderTrack(){
- const vals=Object.entries(track).filter(([,t])=>t.status),n=vals.length||1;
- const c=Object.fromEntries(STS.map(s=>[s[0],vals.filter(([,t])=>t.status===s[0]).length]));
- $('pipe').innerHTML=STS.map(s=>`<i style="width:${c[s[0]]/n*100}%;background:${s[2]}" title="${s[1]}"></i>`).join('');
- $('leg').innerHTML=STS.map(s=>`<div><b class="num" style="color:${s[2]}">${c[s[0]]}</b>${s[1]}</div>`).join('');
- const ord=Object.fromEntries(STS.map((s,i)=>[s[0],i]));
- vals.sort((a,b)=>ord[a[1].status]-ord[b[1].status]||(b[1].t||0)-(a[1].t||0));
- $('tk').innerHTML=vals.length?vals.map(([id,t])=>`<li><div><a href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener">${esc(t.title)}</a><small>${esc(t.company)}${t.t?' · suivi depuis le '+new Date(t.t).toLocaleDateString('fr-FR',{day:'numeric',month:'short'}):''}</small></div><select class="st set" data-id="${esc(id)}" aria-label="Statut de ${esc(t.title)}"><option value="">Retirer</option>${STS.map(s=>`<option value="${s[0]}"${t.status===s[0]?' selected':''}>${s[1]}</option>`).join('')}</select></li>`).join('')
-  :`<li class="mute" style="display:block">Choisissez un statut sur une offre pour la suivre ici.</li>`;
+ const ent=Object.entries(track).filter(([,t])=>t&&t.status);
+ const c=Object.fromEntries(STS.map(([k])=>[k,ent.filter(([,t])=>t.status===k).length]));
+ $('pipe').innerHTML=STS.map(([k,l])=>`<li style="--c:var(--${k})"><b>${c[k]}</b>${l}</li>`).join('');
+ const ord=Object.fromEntries(STS.map(([k],i)=>[k,i]));
+ ent.sort((a,b)=>ord[a[1].status]-ord[b[1].status]||(b[1].t||0)-(a[1].t||0));
+ $('tk').innerHTML=ent.length?ent.map(([id,t])=>`<li><div><a href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener">${esc(t.title)}</a><small>${esc(t.company)}${t.t?', suivie depuis le '+new Date(t.t).toLocaleDateString('fr-FR',{day:'numeric',month:'short'}):''}</small></div><select class="st" data-id="${esc(id)}" data-st="${t.status}" aria-label="Statut de l'offre ${esc(t.title)}">${stOpts(t.status,'Retirer du suivi')}</select></li>`).join('')
+  :`<li class="none">Aucune offre suivie. Choisissez un statut sur une offre pour la retrouver ici.</li>`;
+ $('nTrk').textContent=ent.length||'';
 }
-const all=()=>{renderTop();renderList();renderTrack()};
+const renderAll=()=>{renderFilters();renderOffers();renderTrack()};
+
+function showTab(id){
+ if(desktop()){$(id).scrollIntoView({block:'start',behavior:smooth()});return}
+ document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===id));
+ document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-current',b.dataset.tab===id));
+ const top=document.querySelector('header').offsetHeight;
+ if(scrollY>top)scrollTo({top,behavior:'auto'});
+}
 function setStatus(id,v){
- if(!v){delete track[id]}else{
-  const j=data.jobs.find(x=>x.id===id)||track[id]||{};
-  track[id]={status:v,title:j.title,company:j.company,url:j.url,t:track[id]?.t||Date.now()};
- }
- save();all();
+ if(!v)delete track[id];
+ else{const j=jobs.find(x=>x.id===id)||track[id]||{};track[id]={status:v,title:j.title,company:j.company,url:j.url,t:track[id]?.t||Date.now()}}
+ save();
 }
-async function copy(txt,btn){const o=btn.textContent;try{await navigator.clipboard.writeText(txt);btn.textContent='Copié ✓'}catch(e){btn.textContent='Copie refusée'}setTimeout(()=>btn.textContent=o,1600)}
+const refilter=()=>{S.page=1;renderAll()};
+async function copy(txt,btn){const o=btn.textContent;try{await navigator.clipboard.writeText(txt);btn.textContent='Suivi copié'}catch(e){btn.textContent='Copie impossible : autorisez le presse-papiers'}setTimeout(()=>btn.textContent=o,1800)}
 
-$('regs').innerHTML=Object.entries(REGS).map(([k,v])=>`<button type="button" data-reg="${k}" aria-pressed="${k===reg}">${v}</button>`).join('');
-$('links').innerHTML=LINKS.map(l=>`<a href="${l[2]}" target="_blank" rel="noopener">${l[0]}<span>${l[1]}</span></a>`).join('');
-$('aS').innerHTML=STS.map(s=>`<option value="${s[0]}">${s[1]}</option>`).join('');
-$('regs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;reg=b.dataset.reg;$('regs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderList()});
-$('doms').addEventListener('click',e=>{const b=e.target.closest('.dom');if(!b)return;dom=dom===b.dataset.dom?null:b.dataset.dom;renderTop();renderList()});
-['q','sort','hideNo'].forEach(id=>$(id).addEventListener('input',renderList));
-$('min').addEventListener('input',()=>{$('minV').textContent=$('min').value+' %';renderTop();renderList()});
-document.addEventListener('change',e=>{if(e.target.matches('select.st'))setStatus(e.target.dataset.id,e.target.value)});
-$('add').addEventListener('submit',e=>{e.preventDefault();const id='m'+Date.now();track[id]={status:$('aS').value,title:$('aT').value.trim(),company:$('aC').value.trim(),url:$('aU').value.trim(),t:Date.now()};save();e.target.reset();all()});
-$('cpFr').addEventListener('click',e=>copy(PITCH.fr,e.currentTarget));
-$('cpEn').addEventListener('click',e=>copy(PITCH.en,e.currentTarget));
+$('q').addEventListener('input',e=>{S.q=norm(e.target.value.trim());refilter()});
+$('sort').addEventListener('change',e=>{S.sort=e.target.value;S.page=1;renderOffers()});
+$('hideNo').addEventListener('change',e=>{S.hideNo=e.target.checked;refilter()});
+$('regs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){S.reg=b.dataset.reg;refilter()}});
+$('doms').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){S.dom=b.dataset.dom;refilter()}});
+$('mins').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){S.min=+b.dataset.min;refilter()}});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)showTab(b.dataset.tab)});
+$('pager').addEventListener('click',e=>{
+ const b=e.target.closest('button[data-p]');if(!b||b.disabled)return;
+ S.page=+b.dataset.p;renderOffers();
+ $('bar').scrollIntoView({block:'start',behavior:smooth()});$('range').focus({preventScroll:true});
+});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-act]');if(!b)return;
+ const a=b.dataset.act;
+ if(a==='reload')location.reload();
+ if(a==='sites')showTab('pSites');
+ if(a==='clear'){S.q='';S.reg='all';S.dom='';S.min=0;$('q').value='';refilter()}
+});
+document.addEventListener('change',e=>{
+ const s=e.target.closest('select.st');if(!s)return;
+ const id=s.dataset.id,where=s.closest('#list')?'list':'tk';
+ setStatus(id,s.value);renderAll();
+ document.querySelector(`#${where} select.st[data-id="${CSS.escape(id)}"]`)?.focus();
+});
+$('add').addEventListener('submit',e=>{
+ e.preventDefault();
+ track['m'+Date.now()]={status:$('aS').value,title:$('aT').value.trim(),company:$('aC').value.trim(),url:$('aU').value.trim(),t:Date.now()};
+ save();e.target.reset();renderAll();
+});
 $('cpT').addEventListener('click',e=>copy(JSON.stringify(track),e.currentTarget));
-$('doImp').addEventListener('click',e=>{try{const t=JSON.parse($('imp').value);if(t&&typeof t==='object'){Object.assign(track,t);save();all();$('imp').value='';e.currentTarget.textContent='Restauré ✓'}}catch(err){e.currentTarget.textContent='Texte non reconnu'}});
+$('doImp').addEventListener('click',e=>{
+ const b=e.currentTarget;
+ try{const t=JSON.parse($('imp').value);if(!t||typeof t!=='object'||Array.isArray(t))throw 0;Object.assign(track,t);save();renderAll();$('imp').value='';b.textContent='Suivi restauré'}
+ catch(err){b.textContent='Texte non reconnu : collez un suivi copié depuis cette page'}
+ setTimeout(()=>b.textContent='Restaurer le suivi',2400);
+});
 
-function load(d){
- data=d&&Array.isArray(d.jobs)?d:{jobs:[],sources:{}};
- $('sampleNote').hidden=!data.sample;
- const u=data.updated?new Date(data.updated):null;
- $('upd').textContent=u&&!isNaN(u)?`Mis à jour le ${u.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})} à ${u.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})}.`:'';
- $('srcs').innerHTML=Object.entries(data.sources||{}).map(([k,v])=>`<span class="chip"${typeof v==='string'?' style="color:var(--red)"':''}>${esc(k)} · ${esc(v)}</span>`).join('');
- all();
-}
-let seed=null;try{seed=JSON.parse($('seed').textContent)}catch(e){}
-fetch('jobs.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(load).catch(()=>load(seed));
+renderAll();
+fetch('jobs.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{
+ jobs=(Array.isArray(d.jobs)?d.jobs:[]).map(j=>({...j,score:+j.score||0,_h:norm([j.title,j.company,j.location,(j.skills||[]).join(' ')].join(' '))}));
+ status='ready';
+ const w=when(d.updated);
+ $('upd').textContent=`${plural(jobs.length,'offre')}${w?`, ${jobs.length>1?'mises':'mise'} à jour ${w}`:''}.`;
+ renderAll();
+}).catch(()=>{status='error';$('upd').textContent="Les offres n'ont pas pu être chargées.";renderAll()});
 }
 </script>
 </body>
