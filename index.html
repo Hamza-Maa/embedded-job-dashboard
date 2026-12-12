@@ -3,72 +3,97 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#123F31">
+<meta name="theme-color" content="#09090a">
 <title>Offres systèmes embarqués</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23123F31'/%3E%3Cg fill='%23D8A93B'%3E%3Crect x='6' y='20' width='4' height='6'/%3E%3Crect x='12' y='15' width='4' height='11'/%3E%3Crect x='18' y='10' width='4' height='16'/%3E%3Crect x='24' y='5' width='4' height='21'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2309090a'/%3E%3Cg fill='none' stroke='%23d9ab4f' stroke-width='2' stroke-linecap='round'%3E%3Crect x='10' y='10' width='12' height='12' rx='2'/%3E%3Cpath d='M13 10V6M19 10V6M13 26v-4M19 26v-4M10 13H6M10 19H6M26 13h-4M26 19h-4'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&display=swap" rel="stylesheet">
 <style>
-/* Solder-mask green header, cool board-grey page, ENIG gold for the strongest matches.
-   B612 (cockpit display face) throughout. Phone: tabs. Desktop: list + side panel. */
+/* Matte-black PCB: black solder mask, ENIG gold reserved for what is selected or strongest,
+   teal for fresh offers. B612 throughout. Tabs on every screen; filters are a side column on
+   desktop and a bottom sheet on phones. */
 :root{
- color-scheme:light;
- --mask:#123F31;--silk:#F4F7F3;--silkm:#B7CCC2;--gold:#D8A93B;
- --paper:#F2F5F1;--sheet:#FFFFFF;--ink:#15201B;--mute:#56645D;--line:#D3DCD6;--tagbg:#E3EAE5;
- --pad:#A8790F;
- --todo:#56645D;--applied:#7A570A;--interview:#1F6F8B;--offer:#2E7D32;--no:#B3452E;
+ color-scheme:dark;
+ --bg:#09090a;--panel:#111214;--raise:#17181b;--line:#26282c;--line2:#3a3c42;
+ --ink:#edebe6;--soft:#cfccc5;--mute:#a19e96;
+ --gold:#d9ab4f;--goldd:#6e5624;--goldbg:#19150c;--teal:#4cbfae;
+ --todo:#8a8780;--applied:#d9ab4f;--interview:#4cbfae;--offer:#7fc46a;--no:#d4694f;
 }
 *,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 'B612',system-ui,sans-serif;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 'B612',system-ui,sans-serif;overflow-x:hidden}
+body.lock{overflow:hidden}
 a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
-:focus-visible{outline:2px solid var(--pad);outline-offset:2px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
 @media(min-width:700px){.wrap{padding-left:28px;padding-right:28px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
-
-/* Header */
-.mask{background:var(--mask);color:var(--silk)}
-.hd{padding-top:22px;padding-bottom:18px}
-h1{margin:0;font-size:clamp(22px,5.4vw,34px);line-height:1.15;font-weight:700;letter-spacing:-.01em;max-width:24ch;text-wrap:balance}
-#upd{margin:8px 0 0;color:var(--silkm);font-size:14px}
-
-/* Phone tabs */
-.tabs{position:sticky;top:0;z-index:10;background:var(--mask);box-shadow:0 1px 0 #0000001f}
-.tabs .wrap{display:flex}
-.tab{flex:1;min-height:48px;padding:0 4px;background:none;border:0;border-bottom:3px solid transparent;color:var(--silkm);font-weight:700;font-size:14px;white-space:nowrap}
-.tab[aria-current=true]{color:#fff;border-bottom-color:var(--gold)}
-.tab .n{font-weight:400;margin-left:5px}
-.tab:focus-visible{outline-color:#fff;outline-offset:-5px}
-@media(min-width:1024px){.tabs{display:none}}
-
-/* Layout */
-.layout{display:grid;gap:28px;padding-top:18px;padding-bottom:48px}
-@media(max-width:1023px){.side{display:contents}.panel:not(.on){display:none}}
-@media(min-width:1024px){
- .layout{grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start;padding-top:28px}
- .side{position:sticky;top:20px;display:grid;gap:20px;max-height:calc(100vh - 40px);overflow:auto}
- .box{background:var(--sheet);border:1px solid var(--line);border-radius:8px;padding:18px}
-}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:8px;background:var(--raise);font-weight:700;font-size:14px}
+.btn:hover{border-color:var(--line2)}
+.btn.pri{background:var(--gold);border-color:var(--gold);color:#16120a}
+.btn.pri:hover{background:#e4b85c}
+.field{width:100%;min-height:46px;font-size:16px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+.field:hover{border-color:var(--line2)}
+.field:focus-visible{outline-offset:0;border-color:var(--gold)}
 h2{margin:0 0 12px;font-size:18px;line-height:1.25}
 .mute{color:var(--mute)}
-.btn{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:6px;background:var(--sheet);font-weight:700;font-size:14px}
-.btn:hover{border-color:var(--mute)}
-.btn.pri{background:var(--mask);border-color:var(--mask);color:#fff}
-.field{width:100%;min-height:46px;font-size:16px;background:var(--sheet);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
-.field:focus-visible{border-color:var(--pad)}
 </style>
 </head>
 <body>
 
-<header class="mask">
+<style>
+.top{background:radial-gradient(circle at 1px 1px,#1d1e22 1px,transparent 1.6px) 0 0/22px 22px,var(--bg);border-bottom:1px solid var(--line)}
+.hd{display:grid;gap:20px;padding-top:26px;padding-bottom:20px}
+@media(min-width:960px){.hd{grid-template-columns:minmax(0,1fr) minmax(0,640px);align-items:end;gap:40px;padding-top:40px;padding-bottom:30px}}
+h1{margin:0;font-size:clamp(28px,6.6vw,46px);line-height:1.04;font-weight:700;letter-spacing:-.025em;text-wrap:balance;max-width:14ch}
+#upd{margin:12px 0 0;font-size:14px;color:var(--mute)}
+#upd b{color:var(--ink);font-weight:700}
+.doms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.dom{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0;padding:12px 6px 10px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-align:center;transition:border-color .2s,background-color .2s}
+.dom:hover{border-color:var(--goldd)}
+.dom[aria-pressed=true]{border-color:var(--gold);background:var(--goldbg)}
+.dom .txt{display:grid;gap:1px;min-width:0}
+.dom .lb{font-size:13px;font-weight:700;line-height:1.2}
+.dom[aria-pressed=true] .lb{color:var(--gold)}
+.dom .n{font-size:12px;color:var(--mute)}
+.dom .l{display:none}
+.dom.zero:not([aria-pressed=true]){opacity:.5}
+@media(max-width:379px){.doms{grid-template-columns:repeat(2,minmax(0,1fr))}.dom{flex-direction:row;text-align:left;padding:10px}}
+@media(min-width:700px){.dom{flex-direction:row;text-align:left;gap:11px;padding:12px 12px}.dom .s{display:none}.dom .l{display:inline}.dom .lb{font-size:13.5px}}
+/* Domain icons: drawn traces and lit pads answer hover, tap and the selected state */
+.ico{flex:0 0 auto;width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;color:var(--mute);overflow:visible;transition:color .2s}
+.dom:hover .ico,.dom:focus-visible .ico,.dom[aria-pressed=true] .ico{color:var(--gold)}
+.ico .draw{stroke-dasharray:1;stroke-dashoffset:0}
+.dom:hover .draw,.dom[aria-pressed=true] .draw{animation:trace .75s ease-out both}
+@keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.ico .lit{fill:transparent;transition:fill .25s .15s}
+.ico .node{fill:var(--panel);transition:fill .25s .2s}
+.dom[aria-pressed=true] .node{fill:var(--goldbg)}
+.dom:hover .lit,.dom:hover .node,.dom[aria-pressed=true] .lit,.dom[aria-pressed=true] .node{fill:var(--gold)}
+.ico .iris{transition:transform .4s cubic-bezier(.3,1.4,.5,1)}
+.dom:hover .iris,.dom[aria-pressed=true] .iris{transform:translate(2.6px,-1.4px)}
+
+.tabs{position:sticky;top:0;z-index:30;background:rgba(9,9,10,.94);border-bottom:1px solid var(--line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.tabs .wrap{display:flex;gap:4px}
+.tab{flex:1;min-height:48px;padding:0 6px;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:var(--mute);font-weight:700;font-size:14px;white-space:nowrap}
+.tab:hover{color:var(--soft)}
+.tab[aria-current=true]{color:var(--ink);border-bottom-color:var(--gold)}
+.tab .n{margin-left:6px;font-weight:400;color:var(--mute)}
+.tab:focus-visible{outline-offset:-4px}
+@media(min-width:700px){.tab{flex:0 0 auto;padding:0 16px}}
+</style>
+<header class="top">
  <div class="wrap hd">
-  <h1>Offres en embarqué, IoT et edge AI</h1>
-  <p id="upd">Chargement des offres…</p>
+  <div>
+   <h1>Offres en systèmes embarqués</h1>
+   <p id="upd">Chargement des offres…</p>
+  </div>
+  <div class="doms" id="doms" role="group" aria-label="Filtrer par domaine"></div>
  </div>
 </header>
 
@@ -81,166 +106,232 @@ h2{margin:0 0 12px;font-size:18px;line-height:1.25}
 </nav>
 
 <style>
-.tools{display:grid;gap:12px}
-.chiprow{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px}
-.chiprow::-webkit-scrollbar{display:none}
-.chiprow.wraps,.seg{flex-wrap:wrap;margin:0;padding:2px 0;overflow:visible}
-@media(min-width:700px){.chiprow{flex-wrap:wrap;margin:0;padding:2px 0;overflow:visible}}
-.seg{display:flex;gap:8px}
-.chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--sheet);font-size:14px;white-space:nowrap}
-.chip:hover{border-color:var(--mute)}
-.chip .n{color:var(--mute);font-size:13px}
-.chip.zero{color:var(--mute)}
-.chip[aria-pressed=true]{background:var(--mask);border-color:var(--mask);color:#fff}
-.chip[aria-pressed=true] .n{color:var(--silkm)}
-.more summary{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700;font-size:14px;cursor:pointer;list-style:none}
-.more summary::-webkit-details-marker{display:none}
-.more summary::before{content:'';width:7px;height:7px;border-right:2px solid;border-bottom:2px solid;transform:rotate(-45deg);transition:transform .15s}
-.more[open] summary::before{transform:rotate(45deg) translate(-2px,-2px)}
-.morebody{display:grid;gap:14px;padding:4px 0 6px}
-fieldset{border:0;margin:0;padding:0;min-width:0}
-legend{padding:0;margin-bottom:6px;font-size:13px;color:var(--mute)}
-.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px;cursor:pointer}
-.chk input{width:20px;height:20px;margin:0;accent-color:var(--mask)}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding-bottom:10px;border-bottom:2px solid var(--ink);scroll-margin-top:60px}
-@media(min-width:1024px){.bar{scroll-margin-top:16px}}
+.offres{display:grid;gap:16px;padding-top:18px;padding-bottom:56px}
+@media(min-width:1024px){.offres{grid-template-columns:290px minmax(0,1fr);gap:36px;align-items:start;padding-top:28px}}
+/* Filter panel: side column on desktop, bottom sheet on phones */
+.fp{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.fp-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.fp-head h2{margin:0;font-size:17px}
+.fp-body{padding:0 16px}
+.fg{padding:16px 0;border-bottom:1px solid var(--line)}
+.fg:last-child{border-bottom:0}
+.fg h3{margin:0 0 10px;font-size:13px;font-weight:700;color:var(--soft)}
+.fgh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.fgh h3{margin:0}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:var(--raise);font-size:13.5px;line-height:1.2;text-align:left}
+.opt:hover{border-color:var(--line2)}
+.opt .n{font-size:12px;color:var(--mute)}
+.opt[aria-pressed=true]{border-color:var(--gold);background:var(--goldbg);color:var(--gold)}
+.opt[aria-pressed=true] .n{color:var(--gold)}
+.opt.zero:not([aria-pressed=true]){opacity:.45}
+.mode{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.mode button{min-height:30px;padding:2px 9px;border:0;background:none;font-size:12px;color:var(--mute);white-space:nowrap}
+.mode button[aria-pressed=true]{background:var(--raise);color:var(--gold)}
+.rng{display:flex;align-items:center;gap:12px}
+.rng input{flex:1;height:36px;accent-color:var(--gold)}
+.rng output{min-width:4.2em;text-align:right;font-weight:700}
+.chk{display:flex;align-items:center;gap:10px;min-height:40px;font-size:14px;cursor:pointer}
+.chk input{flex:0 0 auto;width:20px;height:20px;margin:0;accent-color:var(--gold)}
+.fp-foot{display:flex;gap:8px;padding:12px 16px;border-top:1px solid var(--line)}
+@media(min-width:1024px){
+ .fp{position:sticky;top:64px;max-height:calc(100vh - 80px)}
+ .fp-body{flex:1;min-height:0;overflow:auto}
+ #closeF,#seeN{display:none}
+ .fp-foot #clearF{flex:1}
+}
+@media(max-width:1023px){
+ .fp{position:fixed;inset:0;z-index:60;border:0;border-radius:0;background:var(--bg);transform:translateY(100%);visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s}
+ .fp.open{transform:none;visibility:visible;transition:transform .28s ease}
+ .fp-head{padding-top:max(12px,env(safe-area-inset-top))}
+ .fp-body{flex:1;overflow:auto;overscroll-behavior:contain}
+ .fp-foot{padding-bottom:max(12px,env(safe-area-inset-bottom));background:var(--panel)}
+ #seeN{flex:1}
+}
+
+.search{position:relative}
+.srow{display:flex;gap:8px}
+.sbox{position:relative;flex:1;min-width:0}
+.sbox svg{position:absolute;left:13px;top:50%;width:18px;height:18px;margin-top:-9px;fill:none;stroke:var(--mute);stroke-width:2;stroke-linecap:round;pointer-events:none}
+.sbox input{padding-left:40px}
+.fbtn{flex:0 0 auto;background:var(--panel)}
+.fbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.badge{min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:var(--gold);color:#16120a;font-size:12px;line-height:20px;text-align:center}
+.badge:empty{display:none}
+@media(min-width:1024px){.fbtn{display:none}}
+.hint{display:none;margin:8px 0 0;font-size:13px;color:var(--mute);line-height:1.7}
+.search:focus-within .hint{display:block}
+.hint button{padding:1px 7px;border:1px solid var(--line);border-radius:6px;background:var(--raise);color:var(--soft);font-size:12.5px}
+.hint button:hover{border-color:var(--goldd);color:var(--gold)}
+.actv{display:flex;flex-wrap:wrap;gap:6px}
+.actv:empty{display:none}
+.actv button{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:4px 10px 4px 12px;border:1px solid var(--goldd);border-radius:99px;background:var(--goldbg);color:var(--gold);font-size:13px}
+.actv button::after{content:'×';font-size:17px;line-height:1;opacity:.8}
+.actv button:hover{border-color:var(--gold)}
+.actv .clr{border-color:var(--line);background:none;color:var(--mute);padding:4px 12px}
+.actv .clr::after{content:none}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line2);scroll-margin-top:64px}
 .range{margin:0;font-size:14px;color:var(--mute)}
 .range:focus{outline:none}
 .range b{color:var(--ink)}
 .bar label{flex:0 0 auto}
 #sort{width:auto;min-height:40px;padding:4px 8px;font-size:16px;background:transparent;border-color:transparent}
 #sort:hover{border-color:var(--line)}
+.results{display:grid;gap:14px;align-content:start;min-width:0}
 </style>
-<main class="wrap layout">
- <section class="panel on" id="pOffres" aria-labelledby="hOffres">
-  <h2 class="vh" id="hOffres">Offres</h2>
-  <div class="tools">
-   <label><span class="vh">Rechercher une offre</span><input class="field" type="search" id="q" placeholder="Poste, entreprise, ville, compétence" autocomplete="off" enterkeyhint="search"></label>
-   <div class="chiprow" id="regs" role="group" aria-label="Région"></div>
-   <details class="more">
-    <summary>Plus de filtres <span id="nAct"></span></summary>
-    <div class="morebody">
-     <fieldset><legend>Domaine</legend><div class="chiprow wraps" id="doms"></div></fieldset>
-     <fieldset><legend>Correspondance avec le profil</legend><div class="seg" id="mins"></div></fieldset>
-     <label class="chk"><input type="checkbox" id="hideNo" checked> Masquer les offres refusées</label>
+<main>
+ <div class="wrap offres view" id="pOffres">
+  <aside class="fp" id="fp" aria-labelledby="hF">
+   <div class="fp-head"><h2 id="hF">Filtres</h2><button type="button" class="btn" id="closeF">Fermer</button></div>
+   <div class="fp-body">
+    <div class="fg" role="group" aria-labelledby="gReg"><h3 id="gReg">Région</h3><div class="opts" id="fReg"></div></div>
+    <div class="fg" role="group" aria-labelledby="gDom"><h3 id="gDom">Domaine</h3><div class="opts" id="fDom"></div></div>
+    <div class="fg" role="group" aria-labelledby="gSk">
+     <div class="fgh"><h3 id="gSk">Compétences demandées</h3><div class="mode" role="group" aria-label="Comment combiner les compétences"><button type="button" data-f="all" data-v="0">Au moins une</button><button type="button" data-f="all" data-v="1">Toutes</button></div></div>
+     <div class="opts" id="fSk"></div>
     </div>
-   </details>
-  </div>
-  <div class="bar" id="bar">
-   <p class="range" id="range" tabindex="-1" aria-live="polite"></p>
-   <label><span class="vh">Trier les offres</span><select class="field" id="sort"><option value="score">Plus pertinentes</option><option value="date">Plus récentes</option></select></label>
-  </div>
+    <div class="fg" role="group" aria-labelledby="gLvl"><h3 id="gLvl">Niveau</h3><div class="opts" id="fLvl"></div><label class="chk" style="margin-top:6px"><input type="checkbox" id="noSenior"> Exclure senior, lead et manager</label></div>
+    <div class="fg" role="group" aria-labelledby="gDays"><h3 id="gDays">Publiée depuis</h3><div class="opts" id="fDays"></div></div>
+    <div class="fg"><h3><label for="min">Correspondance minimale avec le profil</label></h3><div class="rng"><input type="range" id="min" min="0" max="100" step="5" value="0"><output id="minV" for="min">0 %</output></div></div>
+    <div class="fg" role="group" aria-labelledby="gTr"><h3 id="gTr">Suivi</h3><label class="chk"><input type="checkbox" id="hideNo" checked> Masquer les offres refusées</label><label class="chk"><input type="checkbox" id="hideTr"> Masquer les offres déjà suivies</label></div>
+   </div>
+   <div class="fp-foot"><button type="button" class="btn" id="clearF" data-act="clear">Tout effacer</button><button type="button" class="btn pri" id="seeN">Voir les offres</button></div>
+  </aside>
+
+  <section class="results" aria-labelledby="hOffres">
+   <h2 class="vh" id="hOffres">Offres</h2>
+   <div class="search">
+    <div class="srow">
+     <label class="sbox"><span class="vh">Rechercher dans les offres</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></svg><input class="field" type="search" id="q" placeholder="Rechercher une offre" autocomplete="off" enterkeyhint="search"></label>
+     <button type="button" class="btn fbtn" id="openF" aria-controls="fp" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Filtres<span class="badge" id="nAct"></span></button>
+    </div>
+    <p class="hint">Ajouter à la recherche : <button type="button" data-ins="stm32|esp32">stm32|esp32</button> l'un ou l'autre, <button type="button" data-ins="-senior">-senior</button> exclut un mot, <button type="button" data-ins='"edge ai"'>"edge ai"</button> expression exacte.</p>
+   </div>
+   <div class="actv" id="actv"></div>
+   <div class="bar" id="bar">
+    <p class="range" id="range" tabindex="-1" aria-live="polite"></p>
+    <label><span class="vh">Trier les offres</span><select class="field" id="sort"><option value="score">Plus pertinentes</option><option value="date">Plus récentes</option><option value="company">Entreprise, de A à Z</option></select></label>
+   </div>
 
 <style>
-.jobs{list-style:none;margin:0;padding:0}
-.job{display:grid;grid-template-columns:54px minmax(0,1fr);column-gap:12px;row-gap:10px;padding:16px 0;border-bottom:1px solid var(--line)}
-.job[data-st=no]{opacity:.5}
-.sc{display:grid;justify-items:start;align-content:start;gap:5px;padding-top:3px}
-.bars{display:flex;align-items:flex-end;gap:2px;height:20px}
-.bars i{width:5px;border-radius:1px;background:var(--line)}
-.bars i:nth-child(1){height:20%}.bars i:nth-child(2){height:40%}.bars i:nth-child(3){height:60%}.bars i:nth-child(4){height:80%}.bars i:nth-child(5){height:100%}
-.sc.hi .on{background:var(--pad)}.sc.md .on{background:var(--mask)}.sc.lo .on{background:#8FA39A}
-.sc b{font-size:15px;line-height:1;white-space:nowrap}
+.jobs{list-style:none;margin:-14px 0 0;padding:0}
+.job{display:grid;grid-template-columns:50px minmax(0,1fr);column-gap:12px;row-gap:10px;padding:16px 0;border-bottom:1px solid var(--line)}
+.job[data-st=no]{opacity:.45}
+.sc{padding-top:1px;color:var(--mute)}
+.sc.hi{color:var(--gold)}.sc.md{color:var(--ink)}
+.sc b{font-size:20px;line-height:1;font-weight:700}
+.sc small{margin-left:2px;font-size:12px;color:var(--mute)}
+.sc i{display:block;width:40px;height:3px;margin-top:8px;border-radius:2px;background:linear-gradient(90deg,currentColor var(--w),var(--line) 0)}
 .jt{display:block;font-weight:700;font-size:16px;line-height:1.35;text-decoration:none}
-.jt:hover{text-decoration:underline;text-underline-offset:3px}
+.jt:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
 .jt:visited{color:var(--mute)}
 .co{margin:4px 0 0;font-size:14px;color:var(--mute)}
-.co b{font-weight:400;color:var(--ink)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
-.tag{padding:2px 7px;border-radius:4px;background:var(--tagbg);color:#2C3A33;font-size:12.5px}
+.co b{font-weight:400;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{min-height:28px;padding:2px 8px;border:1px solid var(--line);border-radius:6px;background:var(--raise);color:var(--soft);font-size:12.5px}
+.tag:hover{border-color:var(--goldd);color:var(--gold)}
+.tag[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:var(--goldbg)}
 .act{grid-column:2;display:flex;justify-content:space-between;align-items:center;gap:10px}
 .age{font-size:13px;color:var(--mute)}
-.age.new{color:var(--mask);font-weight:700}
-.st{min-height:40px;max-width:170px;padding:4px 8px;font-size:16px;background:var(--sheet);border:1px solid var(--line);border-radius:6px}
+.age.new{color:var(--teal);font-weight:700}
+.st{min-height:40px;max-width:170px;padding:4px 8px;font-size:16px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
 .st[data-st=todo]{border-color:var(--todo);color:var(--todo)}
 .st[data-st=applied]{border-color:var(--applied);color:var(--applied)}
 .st[data-st=interview]{border-color:var(--interview);color:var(--interview)}
 .st[data-st=offer]{border-color:var(--offer);color:var(--offer)}
 .st[data-st=no]{border-color:var(--no);color:var(--no)}
 @media(min-width:700px){
- .job{grid-template-columns:58px minmax(0,1fr) 170px;column-gap:16px}
+ .job{grid-template-columns:56px minmax(0,1fr) 170px;column-gap:16px}
  .act{grid-column:3;grid-row:1;flex-direction:column;align-items:flex-end;gap:8px}
  .st{font-size:14px}
 }
 .empty{padding:28px 0;color:var(--mute)}
-.empty p{margin:0 0 14px;max-width:46ch}
-.pager{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:20px}
-.pager[hidden]{display:none}
-.pg,.pnums button{min-width:44px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--sheet);font-weight:700;font-size:14px}
-.pg:hover:not(:disabled),.pnums button:hover{border-color:var(--mute)}
-.pg:disabled{opacity:.4;cursor:default}
+.empty p{margin:0 0 14px;max-width:48ch}
+.empty .btns{display:flex;flex-wrap:wrap;gap:8px}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}
+.pg,.pnums button{min-width:44px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);font-weight:700;font-size:14px}
+.pg:hover:not(:disabled),.pnums button:hover{border-color:var(--line2)}
+.pg:disabled{opacity:.35;cursor:default}
 .pnow{font-size:14px;color:var(--mute)}
 .pnums{display:none;list-style:none;margin:0;padding:0;gap:6px;align-items:center}
-.pnums button[aria-current=page]{background:var(--mask);border-color:var(--mask);color:#fff}
+.pnums button[aria-current=page]{background:var(--gold);border-color:var(--gold);color:#16120a}
 .gap{min-width:20px;text-align:center;color:var(--mute)}
 @media(min-width:560px){.pnums{display:flex}.pnow{display:none}}
 </style>
-  <ul class="jobs" id="list"></ul>
-  <nav class="pager" id="pager" aria-label="Pages des offres" hidden></nav>
- </section>
+   <ul class="jobs" id="list"></ul>
+   <nav class="pager" id="pager" aria-label="Pages des offres" hidden></nav>
+  </section>
+ </div>
 
 <style>
-.pipe{list-style:none;margin:0 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute)}
+.page{max-width:860px;padding-top:24px;padding-bottom:56px}
+.pipe{list-style:none;margin:0 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mute)}
 .pipe li{display:flex;align-items:center}
-.pipe li::before{content:'';width:9px;height:9px;border-radius:2px;margin-right:7px;background:var(--c)}
-.pipe b{margin-right:5px;font-size:16px;color:var(--ink)}
-.tk{list-style:none;margin:10px 0 0;padding:0}
-.tk li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
-.tk a{font-weight:700;font-size:14px;text-decoration:none}
-.tk a:hover{text-decoration:underline}
+.pipe li::before{content:'';width:9px;height:9px;border-radius:2px;margin-right:8px;background:var(--c)}
+.pipe b{margin-right:5px;font-size:17px;color:var(--ink)}
+.tk{list-style:none;margin:14px 0 8px;padding:0}
+.tk li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.tk a{font-weight:700;text-decoration:none}
+.tk a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
 .tk small{display:block;font-size:13px;color:var(--mute)}
-.tk .st{max-width:150px;font-size:14px}
-.tk .none{display:block;font-size:14px;color:var(--mute)}
-@media(max-width:699px){.tk .st{font-size:16px}}
+.tk .none{display:block;color:var(--mute)}
 .fold{border-top:1px solid var(--line)}
-.fold summary{display:flex;align-items:center;min-height:48px;font-weight:700;font-size:14px;cursor:pointer}
-.fold form,.fold .inner{display:grid;gap:8px;padding-bottom:14px}
+.fold summary{display:flex;align-items:center;min-height:50px;font-weight:700;font-size:14px;cursor:pointer}
+.fold summary:hover{color:var(--gold)}
+.fold form,.fold .inner{display:grid;gap:8px;padding-bottom:16px;max-width:520px}
 .fold p{margin:0;font-size:14px}
-.sites h3{margin:16px 0 4px;font-size:14px;font-weight:400;color:var(--mute)}
+.sites h3{margin:22px 0 4px;font-size:14px;font-weight:400;color:var(--mute)}
 .sites ul{list-style:none;margin:0;padding:0}
-.sites a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.sites a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:54px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none}
 .sites li:first-child a{border-top:1px solid var(--line)}
-.sites a:hover b{text-decoration:underline}
+.sites a:hover b{color:var(--gold)}
 .sites a span{font-size:13px;color:var(--mute);text-align:right}
 </style>
- <aside class="side">
-  <section class="panel box" id="pSuivi" aria-labelledby="hSuivi">
-   <h2 id="hSuivi">Mon suivi</h2>
-   <ul class="pipe" id="pipe"></ul>
-   <ul class="tk" id="tk"></ul>
-   <details class="fold">
-    <summary>Ajouter une offre trouvée ailleurs</summary>
-    <form id="add">
-     <input class="field" id="aT" required placeholder="Intitulé du poste" aria-label="Intitulé du poste">
-     <input class="field" id="aC" required placeholder="Entreprise" aria-label="Entreprise">
-     <input class="field" id="aU" type="url" placeholder="Lien de l'offre (https://…)" aria-label="Lien de l'offre">
-     <select class="field" id="aS" aria-label="Statut"></select>
-     <button class="btn pri" type="submit">Ajouter au suivi</button>
-    </form>
-   </details>
-   <details class="fold">
-    <summary>Sauvegarder ou restaurer le suivi</summary>
-    <div class="inner">
-     <p class="mute">Le suivi reste dans ce navigateur. Copiez-le pour le garder ou le passer sur un autre appareil.</p>
-     <button class="btn" type="button" id="cpT">Copier le suivi</button>
-     <textarea class="field" id="imp" rows="3" placeholder="Collez ici un suivi copié" aria-label="Suivi à restaurer"></textarea>
-     <button class="btn" type="button" id="doImp">Restaurer le suivi</button>
-    </div>
-   </details>
-  </section>
-  <section class="panel box sites" id="pSites" aria-labelledby="hSites">
-   <h2 id="hSites">Chercher sur d'autres sites</h2>
-   <p class="mute" style="margin:0;font-size:14px">Ces sites ne partagent pas leurs offres : chaque lien ouvre la recherche chez eux.</p>
-   <div id="sites"></div>
-  </section>
- </aside>
+ <section class="wrap page view" id="pSuivi" aria-labelledby="hSuivi" hidden>
+  <h2 id="hSuivi">Mon suivi</h2>
+  <ul class="pipe" id="pipe"></ul>
+  <ul class="tk" id="tk"></ul>
+  <details class="fold">
+   <summary>Ajouter une offre trouvée ailleurs</summary>
+   <form id="add">
+    <input class="field" id="aT" required placeholder="Intitulé du poste" aria-label="Intitulé du poste">
+    <input class="field" id="aC" required placeholder="Entreprise" aria-label="Entreprise">
+    <input class="field" id="aU" type="url" placeholder="Lien de l'offre (https://…)" aria-label="Lien de l'offre">
+    <select class="field" id="aS" aria-label="Statut"></select>
+    <button class="btn pri" type="submit">Ajouter au suivi</button>
+   </form>
+  </details>
+  <details class="fold">
+   <summary>Sauvegarder ou restaurer le suivi</summary>
+   <div class="inner">
+    <p class="mute">Le suivi reste dans ce navigateur. Copiez-le pour le garder ou le passer sur un autre appareil.</p>
+    <button class="btn" type="button" id="cpT">Copier le suivi</button>
+    <textarea class="field" id="imp" rows="3" placeholder="Collez ici un suivi copié" aria-label="Suivi à restaurer"></textarea>
+    <button class="btn" type="button" id="doImp">Restaurer le suivi</button>
+   </div>
+  </details>
+ </section>
+
+ <section class="wrap page view sites" id="pSites" aria-labelledby="hSites" hidden>
+  <h2 id="hSites">Chercher sur d'autres sites</h2>
+  <p class="mute" style="margin:0;font-size:14px">Ces sites ne partagent pas leurs offres : chaque lien ouvre la recherche chez eux.</p>
+  <div id="sites"></div>
+ </section>
 </main>
 
 <script>
 {
-const DOMS={fw:'Firmware & embarqué',iot:'IoT & BLE',cv:'Vision & edge AI',hw:'FPGA & PCB'};
-const REGS={all:'Partout',tn:'Tunisie',fr:'France',eu:'Europe',remote:'À distance',world:'Hors Europe'};
-const MINS=[[0,'Toutes'],[50,'50 % et plus'],[70,'70 % et plus']];
+const DOMS={fw:['Firmware','Firmware & embarqué'],iot:['IoT & BLE','IoT & BLE'],cv:['Vision','Vision & edge AI'],hw:['FPGA','FPGA & PCB']};
+const ICONS={
+ fw:`<svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="9" width="14" height="14" rx="2"/><rect class="lit" x="13" y="13" width="6" height="6" rx="1"/><path class="draw" pathLength="1" d="M13 9V4.5M19 9V4.5M23 13h4.5M23 19h4.5M19 23v4.5M13 23v4.5M9 19H4.5M9 13H4.5"/></svg>`,
+ iot:`<svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path class="draw" pathLength="1" d="M7 8.5L16 16L25 7.5L25 23.5L16 16L8.5 24.5L7 8.5"/><circle class="node" cx="7" cy="8.5" r="2.6"/><circle class="node" cx="25" cy="7.5" r="2.6"/><circle class="node" cx="16" cy="16" r="3.3"/><circle class="node" cx="8.5" cy="24.5" r="2.6"/><circle class="node" cx="25" cy="23.5" r="2.6"/></svg>`,
+ cv:`<svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 16C7 9.5 11.3 7 16 7S25 9.5 29 16C25 22.5 20.7 25 16 25S7 22.5 3 16Z"/><g class="iris"><circle cx="16" cy="16" r="5"/><circle class="lit" cx="16" cy="16" r="2"/></g></svg>`,
+ hw:`<svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="3"/><path class="draw" pathLength="1" d="M10 22V16H16V10H22M16 16H22V22"/><circle class="node" cx="10" cy="22" r="2.1"/><circle class="node" cx="22" cy="10" r="2.1"/><circle class="node" cx="22" cy="22" r="2.1"/></svg>`
+};
+const REGS={tn:'Tunisie',fr:'France',eu:'Europe',remote:'À distance',world:'Hors Europe'};
+const LVLS=[['','Tous'],['stage','Stage ou alternance'],['junior','Junior ou débutant']];
+const DAYS=[[0,'Toujours'],[3,'Moins de 3 jours'],[7,'Moins de 7 jours'],[30,'Moins de 30 jours']];
+const SORTS=['score','date','company'];
 const STS=[['todo','À postuler'],['applied','Postulé'],['interview','Entretien'],['offer','Offre reçue'],['no','Refus']];
 const SITES=[
  ['Tunisie',[
@@ -255,6 +346,11 @@ const SITES=[
  ['Allemagne',[
   ['LinkedIn','Junior embedded software engineer','https://www.linkedin.com/jobs/search/?keywords=junior%20embedded%20software%20engineer&location=Germany']]]
 ];
+const RX={
+ stage:/\b(stage|stagiaire|intern|internship|praktikum|praktikant|werkstudent|working student|alternance|alternant|apprenti|apprentice|apprenticeship|ausbildung|trainee|pfe)\b/,
+ junior:/\b(junior|jr|graduate|entry|debutant|jeune diplome|new grad|einsteiger|absolvent)\b/,
+ senior:/\b(senior|sr|lead|principal|staff|head|manager|director)\b/
+};
 const KEY='embedded-jobs-v1',PER=10;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -262,10 +358,11 @@ const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const plural=(n,w)=>`${n} ${w}${n>1?'s':''}`;
 const smooth=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
-const desktop=()=>matchMedia('(min-width:1024px)').matches;
+const DESK=matchMedia('(min-width:1024px)');
 
-const S={q:'',reg:'all',dom:'',min:0,sort:'score',hideNo:true,page:1};
-let jobs=[],status='loading',track={};
+const DEF={q:'',reg:[],dom:[],sk:[],skAll:false,lvl:'',noSenior:false,days:0,min:0,hideNo:true,hideTr:false,sort:'score',page:1};
+const S=structuredClone(DEF);
+let Q=[],jobs=[],skills=[],status='loading',track={},tab='pOffres';
 try{track=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){track={}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(track))}catch(e){}};
 
@@ -279,52 +376,124 @@ function when(iso){
 }
 const stOpts=(v,blank)=>`<option value="">${blank}</option>`+STS.map(([k,l])=>`<option value="${k}"${v===k?' selected':''}>${l}</option>`).join('');
 
+/* Search: words must all appear; a|b either one; -word excludes; "a phrase" exact */
+function parseQ(raw){
+ const out=[],re=/(-?)"([^"]*)"|(\S+)/g;let m;
+ const s=String(raw).replace(/[“”«»]/g,'"');
+ while((m=re.exec(s))){
+  let neg=m[1]==='-',body=m[2];
+  if(body==null){body=m[3];if(body.startsWith('-')){neg=true;body=body.slice(1)}}
+  const alts=(m[2]!=null?[body]:body.split('|')).map(x=>norm(x).trim()).filter(Boolean);
+  if(alts.length)out.push({neg,alts});
+ }
+ return out;
+}
+const lvlOk=(j,l)=>l==='stage'?j._stage:l==='junior'?j._junior:true;
+const daysOk=(j,d)=>{const a=age(j.posted);return a!=null&&a<d};
 function pass(j,skip){
- if(skip!=='reg'&&S.reg!=='all'&&j.region!==S.reg)return false;
- if(skip!=='dom'&&S.dom&&j.cat!==S.dom)return false;
+ if(skip!=='reg'&&S.reg.length&&!S.reg.includes(j.region))return false;
+ if(skip!=='dom'&&S.dom.length&&!S.dom.includes(j.cat))return false;
+ if(skip!=='sk'&&S.sk.length&&!(S.skAll?S.sk.every(s=>j.skills.includes(s)):S.sk.some(s=>j.skills.includes(s))))return false;
+ if(skip!=='lvl'&&S.lvl&&!lvlOk(j,S.lvl))return false;
+ if(S.noSenior&&j._senior)return false;
+ if(skip!=='days'&&S.days&&!daysOk(j,S.days))return false;
  if(j.score<S.min)return false;
- if(S.hideNo&&track[j.id]?.status==='no')return false;
- if(S.q&&!j._h.includes(S.q))return false;
+ const st=track[j.id]?.status;
+ if(S.hideNo&&st==='no')return false;
+ if(S.hideTr&&st)return false;
+ for(const t of Q){const hit=t.alts.some(a=>j._h.includes(a));if(hit===t.neg)return false}
  return true;
 }
 function results(){
- const r=jobs.filter(j=>pass(j));
- const byDate=(a,b)=>(b.posted||'').localeCompare(a.posted||'');
- return r.sort(S.sort==='date'?(a,b)=>byDate(a,b)||b.score-a.score:(a,b)=>b.score-a.score||byDate(a,b));
+ const r=jobs.filter(j=>pass(j)),byDate=(a,b)=>(b.posted||'').localeCompare(a.posted||'');
+ const cmp=S.sort==='date'?(a,b)=>byDate(a,b)||b.score-a.score
+  :S.sort==='company'?(a,b)=>a.company.localeCompare(b.company,'fr',{sensitivity:'base'})||b.score-a.score
+  :(a,b)=>b.score-a.score||byDate(a,b);
+ return r.sort(cmp);
 }
 
-/* Filter chips are built once and updated in place, so keyboard focus survives a click. */
-$('regs').innerHTML=Object.entries(REGS).map(([k,v])=>`<button type="button" class="chip" data-reg="${k}" aria-pressed="false">${v}<span class="n"></span></button>`).join('');
-$('doms').innerHTML=[['','Tous'],...Object.entries(DOMS)].map(([k,v])=>`<button type="button" class="chip" data-dom="${k}" aria-pressed="false">${v}<span class="n"></span></button>`).join('');
-$('mins').innerHTML=MINS.map(([k,v])=>`<button type="button" class="chip" data-min="${k}" aria-pressed="false">${v}</button>`).join('');
+/* URL keeps the search, so a filtered view can be bookmarked or reopened */
+function readHash(){
+ const p=new URLSearchParams(location.hash.slice(1)),list=k=>(p.get(k)||'').split(',').filter(Boolean);
+ S.q=p.get('q')||'';S.reg=list('reg').filter(k=>REGS[k]);S.dom=list('dom').filter(k=>DOMS[k]);S.sk=list('sk');S.skAll=p.get('all')==='1';
+ S.lvl=LVLS.some(l=>l[0]&&l[0]===p.get('lvl'))?p.get('lvl'):'';S.noSenior=p.get('ns')==='1';
+ S.days=DAYS.some(d=>d[0]===+p.get('d'))?+p.get('d'):0;S.min=Math.max(0,Math.min(100,+p.get('min')||0));
+ S.hideNo=p.get('nr')!=='0';S.hideTr=p.get('nt')==='1';S.sort=SORTS.includes(p.get('sort'))?p.get('sort'):'score';S.page=Math.max(1,+p.get('p')||1);
+ tab={suivi:'pSuivi',sites:'pSites'}[p.get('t')]||'pOffres';
+}
+function writeHash(){
+ const p=new URLSearchParams();
+ if(S.q)p.set('q',S.q);if(S.reg.length)p.set('reg',S.reg.join(','));if(S.dom.length)p.set('dom',S.dom.join(','));
+ if(S.sk.length)p.set('sk',S.sk.join(','));if(S.skAll)p.set('all','1');if(S.lvl)p.set('lvl',S.lvl);if(S.noSenior)p.set('ns','1');
+ if(S.days)p.set('d',S.days);if(S.min)p.set('min',S.min);if(!S.hideNo)p.set('nr','0');if(S.hideTr)p.set('nt','1');
+ if(S.sort!=='score')p.set('sort',S.sort);if(S.page>1)p.set('p',S.page);if(tab!=='pOffres')p.set('t',tab==='pSuivi'?'suivi':'sites');
+ const h=p.toString();history.replaceState(null,'',h?'#'+h:location.pathname+location.search);
+}
+
+const optBtn=(f,v,label)=>`<button type="button" class="opt" data-f="${f}" data-v="${esc(v)}" aria-pressed="false">${esc(label)}<span class="n"></span></button>`;
+$('doms').innerHTML=Object.entries(DOMS).map(([k,[s,l]])=>`<button type="button" class="dom" data-f="dom" data-v="${k}" aria-pressed="false">${ICONS[k]}<span class="txt"><span class="lb"><span class="s">${esc(s)}</span><span class="l">${esc(l)}</span></span><span class="n"></span></span></button>`).join('');
+$('fReg').innerHTML=Object.entries(REGS).map(([k,v])=>optBtn('reg',k,v)).join('');
+$('fDom').innerHTML=Object.entries(DOMS).map(([k,v])=>optBtn('dom',k,v[1])).join('');
+$('fLvl').innerHTML=LVLS.map(([k,v])=>optBtn('lvl',k,v)).join('');
+$('fDays').innerHTML=DAYS.map(([k,v])=>optBtn('days',k,v)).join('');
 $('sites').innerHTML=SITES.map(([c,l])=>`<h3>${c}</h3><ul>${l.map(([n,d,u])=>`<li><a href="${u}" target="_blank" rel="noopener"><b>${n}</b><span>${d}</span></a></li>`).join('')}</ul>`).join('');
 $('aS').innerHTML=STS.map(([k,l])=>`<option value="${k}">${l}</option>`).join('');
 
+function setOpt(b,on,n,unit){
+ b.setAttribute('aria-pressed',on);
+ const ready=status==='ready',s=b.querySelector('.n');
+ if(s)s.textContent=ready?(unit?plural(n,unit):n):'';
+ b.classList.toggle('zero',ready&&!n);
+}
+function activeList(){
+ const a=[];
+ if(S.q)a.push(['q','',`« ${S.q} »`]);
+ S.dom.forEach(v=>a.push(['dom',v,DOMS[v][1]]));
+ S.reg.forEach(v=>a.push(['reg',v,REGS[v]]));
+ S.sk.forEach(v=>a.push(['sk',v,v]));
+ if(S.sk.length>1&&S.skAll)a.push(['all','','Toutes ces compétences']);
+ if(S.lvl)a.push(['lvl','',LVLS.find(l=>l[0]===S.lvl)[1]]);
+ if(S.noSenior)a.push(['ns','','Sans senior']);
+ if(S.days)a.push(['days','',`Moins de ${S.days} jours`]);
+ if(S.min)a.push(['min','',`${S.min} % et plus`]);
+ if(S.hideTr)a.push(['nt','','Sans les offres suivies']);
+ if(!S.hideNo)a.push(['nr','','Refus affichés']);
+ return a;
+}
 function renderFilters(){
- const br=jobs.filter(j=>pass(j,'reg'));
- $('regs').querySelectorAll('.chip').forEach(b=>{const k=b.dataset.reg,n=k==='all'?br.length:br.filter(j=>j.region===k).length;b.querySelector('.n').textContent=status==='ready'?n:'';b.classList.toggle('zero',status==='ready'&&!n);b.setAttribute('aria-pressed',S.reg===k)});
- const bd=jobs.filter(j=>pass(j,'dom'));
- $('doms').querySelectorAll('.chip').forEach(b=>{const k=b.dataset.dom,n=k?bd.filter(j=>j.cat===k).length:bd.length;b.querySelector('.n').textContent=status==='ready'?n:'';b.classList.toggle('zero',status==='ready'&&!n);b.setAttribute('aria-pressed',S.dom===k)});
- $('mins').querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',S.min===+b.dataset.min));
- const act=(S.dom?1:0)+(S.min?1:0);
- $('nAct').textContent=act?`(${act})`:'';
+ const b={};['reg','dom','sk','lvl','days'].forEach(k=>b[k]=jobs.filter(j=>pass(j,k)));
+ document.querySelectorAll('#fReg .opt').forEach(x=>setOpt(x,S.reg.includes(x.dataset.v),b.reg.filter(j=>j.region===x.dataset.v).length));
+ document.querySelectorAll('#fDom .opt').forEach(x=>setOpt(x,S.dom.includes(x.dataset.v),b.dom.filter(j=>j.cat===x.dataset.v).length));
+ document.querySelectorAll('#doms .dom').forEach(x=>setOpt(x,S.dom.includes(x.dataset.v),b.dom.filter(j=>j.cat===x.dataset.v).length,'offre'));
+ document.querySelectorAll('#fSk .opt').forEach(x=>setOpt(x,S.sk.includes(x.dataset.v),b.sk.filter(j=>j.skills.includes(x.dataset.v)).length));
+ document.querySelectorAll('#fLvl .opt').forEach(x=>{const k=x.dataset.v;setOpt(x,S.lvl===k,b.lvl.filter(j=>lvlOk(j,k)).length)});
+ document.querySelectorAll('#fDays .opt').forEach(x=>{const k=+x.dataset.v;setOpt(x,S.days===k,k?b.days.filter(j=>daysOk(j,k)).length:b.days.length)});
+ document.querySelectorAll('.mode button').forEach(x=>x.setAttribute('aria-pressed',(x.dataset.v==='1')===S.skAll));
+ $('min').value=S.min;$('minV').textContent=`${S.min} %`;
+ $('noSenior').checked=S.noSenior;$('hideNo').checked=S.hideNo;$('hideTr').checked=S.hideTr;$('sort').value=S.sort;
+ if(document.activeElement!==$('q'))$('q').value=S.q;
+ const a=activeList();
+ $('actv').innerHTML=a.map(([k,v,l])=>`<button type="button" data-rm="${k}" data-v="${esc(v)}" aria-label="Retirer le filtre ${esc(l)}">${esc(l)}</button>`).join('')+(a.length>1?`<button type="button" class="clr" data-act="clear">Tout effacer</button>`:'');
+ const n=a.filter(x=>x[0]!=='q').length;
+ $('nAct').textContent=n||'';
+ $('openF').setAttribute('aria-label',n?`Filtres, ${n} actif${n>1?'s':''}`:'Filtres');
 }
 
 function row(j){
- const t=track[j.id]?.status||'',on=Math.min(5,Math.ceil(j.score/20)),cl=j.score>=70?'hi':j.score>=50?'md':'lo',a=age(j.posted),isNew=a!=null&&a<=2;
+ const t=track[j.id]?.status||'',cl=j.score>=70?'hi':j.score>=50?'md':'lo',a=age(j.posted),isNew=a!=null&&a<=2;
  return `<li class="job" data-st="${t}">
- <div class="sc ${cl}" role="img" aria-label="Correspondance ${j.score} %"><span class="bars">${[1,2,3,4,5].map(i=>`<i${i<=on?' class="on"':''}></i>`).join('')}</span><b>${j.score} %</b></div>
+ <div class="sc ${cl}" role="img" aria-label="Correspondance ${j.score} %"><b>${j.score}</b><small>%</small><i style="--w:${j.score}%"></i></div>
  <div><a class="jt" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">${esc(j.title)}</a>
  <p class="co"><b>${esc(j.company)}</b>, ${esc(j.location)}</p>
- ${(j.skills||[]).length?`<div class="tags">${j.skills.slice(0,4).map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div>`:''}</div>
+ ${j.skills.length?`<div class="tags">${j.skills.slice(0,5).map(s=>`<button type="button" class="tag" data-f="sk" data-v="${esc(s)}" aria-pressed="${S.sk.includes(s)}" title="Filtrer par ${esc(s)}">${esc(s)}</button>`).join('')}</div>`:''}</div>
  <div class="act"><span class="age${isNew?' new':''}">${ago(a)}</span>
  <select class="st" data-id="${esc(j.id)}" data-st="${t}" aria-label="Statut de l'offre ${esc(j.title)}">${stOpts(t,'Suivre…')}</select></div></li>`;
 }
 function empty(){
  if(status==='loading')return `<li class="empty"><p>Chargement des offres…</p></li>`;
  if(status==='error')return `<li class="empty"><p>Les offres n'ont pas pu être chargées. Vérifiez votre connexion puis rechargez la page.</p><button type="button" class="btn" data-act="reload">Recharger la page</button></li>`;
- if(S.reg==='tn')return `<li class="empty"><p>Aucune offre en Tunisie dans les sources suivies. LinkedIn, Tanitjobs et Keejob en publient : ouvrez leurs recherches dans « Autres sites ».</p><button type="button" class="btn" data-act="sites">Voir les autres sites</button></li>`;
- return `<li class="empty"><p>Aucune offre ne correspond à ces filtres.</p><button type="button" class="btn" data-act="clear">Effacer les filtres</button></li>`;
+ const tn=S.reg.length===1&&S.reg[0]==='tn';
+ return `<li class="empty"><p>${tn?"Aucune offre en Tunisie dans les sources suivies. LinkedIn, Tanitjobs et Keejob en publient : ouvrez leurs recherches dans « Autres sites ».":"Aucune offre ne correspond à cette recherche. Retirez un filtre ou élargissez les mots-clés."}</p><div class="btns">${tn?`<button type="button" class="btn pri" data-act="sites">Voir les autres sites</button>`:''}<button type="button" class="btn" data-act="clear">Tout effacer</button></div></li>`;
 }
 function pager(p,n){
  const nums=[];
@@ -343,6 +512,7 @@ function renderOffers(){
  $('pager').innerHTML=pages>1?pager(S.page,pages):'';
  $('pager').hidden=pages<=1;
  $('nOff').textContent=status==='ready'?r.length:'';
+ $('seeN').textContent=status==='ready'?(r.length?`Voir ${plural(r.length,'offre')}`:'Aucune offre'):'Voir les offres';
 }
 function renderTrack(){
  const ent=Object.entries(track).filter(([,t])=>t&&t.status);
@@ -354,41 +524,89 @@ function renderTrack(){
   :`<li class="none">Aucune offre suivie. Choisissez un statut sur une offre pour la retrouver ici.</li>`;
  $('nTrk').textContent=ent.length||'';
 }
-const renderAll=()=>{renderFilters();renderOffers();renderTrack()};
+const renderAll=()=>{renderFilters();renderOffers();renderTrack();writeHash()};
+const refilter=()=>{S.page=1;Q=parseQ(S.q);renderAll()};
 
 function showTab(id){
- if(desktop()){$(id).scrollIntoView({block:'start',behavior:smooth()});return}
- document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===id));
+ tab=id;
+ document.querySelectorAll('.view').forEach(v=>v.hidden=v.id!==id);
  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-current',b.dataset.tab===id));
  const top=document.querySelector('header').offsetHeight;
- if(scrollY>top)scrollTo({top,behavior:'auto'});
+ if(scrollY>top)scrollTo({top});
+ writeHash();
 }
+/* Filter sheet (phones) */
+const fp=$('fp');let opener=null;
+function openSheet(){opener=document.activeElement;fp.classList.add('open');fp.setAttribute('role','dialog');fp.setAttribute('aria-modal','true');$('openF').setAttribute('aria-expanded','true');document.body.classList.add('lock');$('closeF').focus()}
+function closeSheet(){if(!fp.classList.contains('open'))return;fp.classList.remove('open');fp.removeAttribute('role');fp.removeAttribute('aria-modal');$('openF').setAttribute('aria-expanded','false');document.body.classList.remove('lock');if(opener&&opener.isConnected)opener.focus()}
+fp.addEventListener('keydown',e=>{
+ if(!fp.classList.contains('open'))return;
+ if(e.key==='Escape'){closeSheet();return}
+ if(e.key!=='Tab')return;
+ const f=[...fp.querySelectorAll('button,input,select,a[href]')].filter(x=>!x.disabled&&x.offsetParent!==null),first=f[0],last=f[f.length-1];
+ if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+ else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+});
+DESK.addEventListener('change',e=>{if(e.matches)closeSheet()});
+
 function setStatus(id,v){
  if(!v)delete track[id];
  else{const j=jobs.find(x=>x.id===id)||track[id]||{};track[id]={status:v,title:j.title,company:j.company,url:j.url,t:track[id]?.t||Date.now()}}
  save();
 }
-const refilter=()=>{S.page=1;renderAll()};
+function clearAll(){Object.assign(S,structuredClone(DEF),{sort:S.sort});$('q').value='';refilter()}
 async function copy(txt,btn){const o=btn.textContent;try{await navigator.clipboard.writeText(txt);btn.textContent='Suivi copié'}catch(e){btn.textContent='Copie impossible : autorisez le presse-papiers'}setTimeout(()=>btn.textContent=o,1800)}
 
-$('q').addEventListener('input',e=>{S.q=norm(e.target.value.trim());refilter()});
-$('sort').addEventListener('change',e=>{S.sort=e.target.value;S.page=1;renderOffers()});
+$('q').addEventListener('input',e=>{S.q=e.target.value;refilter()});
+$('sort').addEventListener('change',e=>{S.sort=e.target.value;S.page=1;renderAll()});
+$('min').addEventListener('input',e=>{S.min=+e.target.value;refilter()});
+$('noSenior').addEventListener('change',e=>{S.noSenior=e.target.checked;refilter()});
 $('hideNo').addEventListener('change',e=>{S.hideNo=e.target.checked;refilter()});
-$('regs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){S.reg=b.dataset.reg;refilter()}});
-$('doms').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){S.dom=b.dataset.dom;refilter()}});
-$('mins').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){S.min=+b.dataset.min;refilter()}});
+$('hideTr').addEventListener('change',e=>{S.hideTr=e.target.checked;refilter()});
+$('openF').addEventListener('click',openSheet);
+$('closeF').addEventListener('click',closeSheet);
+$('seeN').addEventListener('click',()=>{closeSheet();$('bar').scrollIntoView({block:'start'})});
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)showTab(b.dataset.tab)});
+document.querySelector('.hint').addEventListener('pointerdown',e=>{if(e.target.closest('button'))e.preventDefault()});
+document.querySelector('.hint').addEventListener('click',e=>{
+ const b=e.target.closest('button[data-ins]');if(!b)return;
+ const q=$('q');q.value=(q.value.trim()+' '+b.dataset.ins).trim();S.q=q.value;refilter();q.focus();
+});
 $('pager').addEventListener('click',e=>{
  const b=e.target.closest('button[data-p]');if(!b||b.disabled)return;
- S.page=+b.dataset.p;renderOffers();
+ S.page=+b.dataset.p;renderOffers();writeHash();
  $('bar').scrollIntoView({block:'start',behavior:smooth()});$('range').focus({preventScroll:true});
 });
 document.addEventListener('click',e=>{
+ const o=e.target.closest('[data-f]');
+ if(o){
+  const f=o.dataset.f,v=o.dataset.v;
+  if(f==='reg'||f==='dom'||f==='sk'){const a=S[f],i=a.indexOf(v);i<0?a.push(v):a.splice(i,1)}
+  else if(f==='lvl')S.lvl=v;
+  else if(f==='days')S.days=+v;
+  else if(f==='all')S.skAll=v==='1';
+  if(o.classList.contains('dom')&&tab!=='pOffres')showTab('pOffres');
+  const inList=o.closest('#list');
+  refilter();
+  if(inList)$('range').focus({preventScroll:true});
+  return;
+ }
+ const r=e.target.closest('[data-rm]');
+ if(r){
+  const k=r.dataset.rm,v=r.dataset.v;
+  if(k==='q'){S.q='';$('q').value=''}
+  else if(k==='reg'||k==='dom'||k==='sk')S[k]=S[k].filter(x=>x!==v);
+  else if(k==='all')S.skAll=false;else if(k==='lvl')S.lvl='';else if(k==='ns')S.noSenior=false;
+  else if(k==='days')S.days=0;else if(k==='min')S.min=0;else if(k==='nt')S.hideTr=false;else if(k==='nr')S.hideNo=true;
+  refilter();
+  ($('actv').querySelector('button')||$('q')).focus();
+  return;
+ }
  const b=e.target.closest('[data-act]');if(!b)return;
  const a=b.dataset.act;
  if(a==='reload')location.reload();
  if(a==='sites')showTab('pSites');
- if(a==='clear'){S.q='';S.reg='all';S.dom='';S.min=0;$('q').value='';refilter()}
+ if(a==='clear')clearAll();
 });
 document.addEventListener('change',e=>{
  const s=e.target.closest('select.st');if(!s)return;
@@ -409,12 +627,20 @@ $('doImp').addEventListener('click',e=>{
  setTimeout(()=>b.textContent='Restaurer le suivi',2400);
 });
 
-renderAll();
+readHash();Q=parseQ(S.q);$('q').value=S.q;showTab(tab);renderAll();
 fetch('jobs.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(r.status)).then(d=>{
- jobs=(Array.isArray(d.jobs)?d.jobs:[]).map(j=>({...j,score:+j.score||0,_h:norm([j.title,j.company,j.location,(j.skills||[]).join(' ')].join(' '))}));
+ jobs=(Array.isArray(d.jobs)?d.jobs:[]).map(j=>{
+  const t=norm(j.title),sk=Array.isArray(j.skills)?j.skills:[];
+  return {...j,company:j.company||'',location:j.location||'',skills:sk,score:+j.score||0,
+   _h:norm([j.title,j.company,j.location,sk.join(' ')].join(' ')),_stage:RX.stage.test(t),_junior:RX.junior.test(t),_senior:RX.senior.test(t)};
+ });
+ const freq={};jobs.forEach(j=>j.skills.forEach(s=>freq[s]=(freq[s]||0)+1));
+ skills=Object.keys(freq).sort((a,b)=>freq[b]-freq[a]||a.localeCompare(b,'fr'));
+ S.sk=S.sk.filter(s=>freq[s]);
+ $('fSk').innerHTML=skills.map(s=>optBtn('sk',s,s)).join('');
  status='ready';
  const w=when(d.updated);
- $('upd').textContent=`${plural(jobs.length,'offre')}${w?`, ${jobs.length>1?'mises':'mise'} à jour ${w}`:''}.`;
+ $('upd').innerHTML=`<b>${plural(jobs.length,'offre')}</b>${w?`, ${jobs.length>1?'mises':'mise'} à jour ${w}`:''}.`;
  renderAll();
 }).catch(()=>{status='error';$('upd').textContent="Les offres n'ont pas pu être chargées.";renderAll()});
 }
