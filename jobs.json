@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:03+00:00",
+ "updated": "2026-12-13T19:55+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
@@ -32,26 +32,6 @@
     "C/C++",
     "BLE Mesh",
     "IoT",
-    "ESP32"
-   ]
-  },
-  {
-   "id": "8ad0b6de0c",
-   "title": "Embedded Software Engineer (m/w/d)",
-   "company": "Quaker Houghton",
-   "location": "Kerpen",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quaker-houghton/embedded-software-engineer-kerpen-493628",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "STM32",
-    "C/C++",
-    "BLE Mesh",
     "ESP32"
    ]
   },
@@ -244,6 +224,24 @@
     "Firmware",
     "FreeRTOS",
     "Microcontrôleurs",
+    "C/C++",
+    "Capteurs"
+   ]
+  },
+  {
+   "id": "c786833ed6",
+   "title": "Embedded Software Entwickler (m/w/d) C++",
+   "company": "ANGEHEUERT GmbH Personalberatung",
+   "location": "Rostock",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/embedded-software-entwickler-c-rostock-275862",
+   "source": "Arbeitnow",
+   "posted": "2026-12-13",
+   "score": 78,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
     "C/C++",
     "Capteurs"
    ]
@@ -519,6 +517,22 @@
    ]
   },
   {
+   "id": "29a2becaa5",
+   "title": "Embedded Software Entwickler (m/w/d)",
+   "company": "ANGEHEUERT GmbH",
+   "location": "Rostock",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/embedded-software-entwickler-rostock-264530",
+   "source": "Arbeitnow",
+   "posted": "2026-12-13",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs"
+   ]
+  },
+  {
    "id": "122b185d4b",
    "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
    "company": "Canonical",
@@ -751,12 +765,12 @@
    ]
   },
   {
-   "id": "ac306032b8",
-   "title": "Revenue Operations Analyst",
-   "company": "Fundingcircle",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/revenue-operations-analyst-london-126135",
+   "id": "29c2341107",
+   "title": "Partner Success Intern",
+   "company": "Qonto",
+   "location": "Paris, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/partner-success-intern-paris-50964",
    "source": "Arbeitnow",
    "posted": "2026-12-12",
    "score": 52,
@@ -766,12 +780,12 @@
    ]
   },
   {
-   "id": "29c2341107",
-   "title": "Partner Success Intern",
-   "company": "Qonto",
-   "location": "Paris, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/partner-success-intern-paris-50964",
+   "id": "ac306032b8",
+   "title": "Revenue Operations Analyst",
+   "company": "Fundingcircle",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/revenue-operations-analyst-london-126135",
    "source": "Arbeitnow",
    "posted": "2026-12-12",
    "score": 52,
@@ -1354,27 +1368,12 @@
    ]
   },
   {
-   "id": "acc9426a1d",
+   "id": "881a8b6bb7",
    "title": "Talent Partner - GTM",
    "company": "Wearemove",
-   "location": "Amsterdam",
+   "location": "Germany",
    "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/wearemove/talent-partner-gtm-amsterdam-406825",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "2c5c6e0d59",
-   "title": "AI for Biology Fellowship Program",
-   "company": "Basecamp Research",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/basecamp-research/ai-for-biology-fellowship-program-london-68025",
+   "url": "https://www.arbeitnow.com/jobs/companies/wearemove/talent-partner-gtm-berlin-420493",
    "source": "Arbeitnow",
    "posted": "2026-12-12",
    "score": 42,
@@ -1605,12 +1604,12 @@
    ]
   },
   {
-   "id": "e85bd2b5bb",
+   "id": "c091ce1e85",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-11",
    "score": 34,
