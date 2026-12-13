@@ -1,8 +1,12 @@
 name: Refresh jobs and deploy
 
 on:
+  # GitHub may delay or drop a scheduled run when busy, so run three times a day:
+  # if one is skipped, the next one catches up. Times are UTC (Tunis = UTC+1).
   schedule:
-    - cron: "17 5 * * *"   # every day, 06:17 Tunis
+    - cron: "17 5 * * *"    # 06:17 Tunis
+    - cron: "47 11 * * *"   # 12:47 Tunis
+    - cron: "17 17 * * *"   # 18:17 Tunis
   workflow_dispatch:        # "Run workflow" button for a manual refresh
   push:
     branches: [main]
