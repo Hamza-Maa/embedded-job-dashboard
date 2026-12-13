@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T13:32+00:00",
+ "updated": "2026-12-13T17:02+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 46,
-  "Remote OK": 4,
-  "Jobicy": 19,
+  "Arbeitnow": 50,
+  "Remote OK": 3,
+  "Jobicy": 30,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 22,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -16,23 +16,23 @@
  },
  "jobs": [
   {
-   "id": "07265483d3",
-   "title": "IoT Embedded Systems Engineer",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Bern, Berne, Switzerland",
+   "id": "e41d72cf63",
+   "title": "Software Developer: Android & IoT (m/w/d)",
+   "company": "MotionMiners GmbH",
+   "location": "Dortmund",
    "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-253370",
+   "url": "https://www.arbeitnow.com/jobs/companies/motionminers-gmbh/software-developer-android-iot-dortmund-115677",
    "source": "Arbeitnow",
-   "posted": "2026-12-09",
+   "posted": "2026-12-11",
    "score": 100,
    "cat": "fw",
    "skills": [
     "Embarqué",
     "Firmware",
-    "STM32",
-    "Microcontrôleurs",
+    "C/C++",
     "BLE Mesh",
-    "IoT"
+    "IoT",
+    "ESP32"
    ]
   },
   {
@@ -76,6 +76,66 @@
    ]
   },
   {
+   "id": "d83c91a088",
+   "title": "Embedded & Desktop Linux Systems Engineer - Optimisation",
+   "company": "Canonical",
+   "location": "EMEA,  LATAM,  Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/161660-embedded-desktop-linux-systems-engineer-optimisation-2",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "IoT",
+    "Docker/Grafana",
+    "Linux embarqué"
+   ]
+  },
+  {
+   "id": "0f3e251c90",
+   "title": "Embedded Software Engineer",
+   "company": "GradeMatch",
+   "location": "Sittard, Limburg, Nederland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-engineer-sittard-19853",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "score": 96,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FreeRTOS",
+    "C/C++",
+    "Capteurs",
+    "Linux embarqué",
+    "Python"
+   ]
+  },
+  {
+   "id": "a38362c3f4",
+   "title": "Embedded Software Engineer C++/C",
+   "company": "GradeMatch",
+   "location": "Venlo, Limburg, Nederland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-engineer-c-c-venlo-165476",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "score": 96,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FreeRTOS",
+    "C/C++",
+    "Capteurs",
+    "Linux embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "698584bc64",
    "title": "Embedded Software Engineer C/C++",
    "company": "GradeMatch",
@@ -115,6 +175,24 @@
    ]
   },
   {
+   "id": "9000051476",
+   "title": "Embedded Linux Consultant - Japan",
+   "company": "Canonical",
+   "location": "Japan",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/150361-embedded-linux-consultant-japan",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 92,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "IoT",
+    "Linux embarqué"
+   ]
+  },
+  {
    "id": "b8ea4c809e",
    "title": "Embedded Software Designer",
    "company": "GradeMatch",
@@ -148,41 +226,6 @@
     "Vision/OpenCV",
     "Edge AI",
     "Python"
-   ]
-  },
-  {
-   "id": "b1e7f6995b",
-   "title": "Stage Applied Science - Traitement du signal & acoustique (H/F)",
-   "company": "Withings",
-   "location": "Issy-les-Moulineaux, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/withings/stage-applied-science-traitement-du-signal-acoustique-h-f-issy-les-moulineaux-3903",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 84,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "Capteurs",
-    "Python"
-   ]
-  },
-  {
-   "id": "cf75e8f787",
-   "title": "Junior Software Entwickler (m/w/d)",
-   "company": "Knowtion GmbH",
-   "location": "Karlsruhe",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/knowtion-gmbh/junior-software-entwickler-karlsruhe-451280",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 82,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++"
    ]
   },
   {
@@ -224,6 +267,24 @@
    ]
   },
   {
+   "id": "032a11a4ba",
+   "title": "Junior Ubuntu Software Engineer",
+   "company": "Canonical",
+   "location": "EMEA,  LATAM,  Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 76,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "IoT",
+    "Python",
+    "Flutter"
+   ]
+  },
+  {
    "id": "fd7cabb489",
    "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
    "company": "Zoox",
@@ -257,6 +318,23 @@
    ]
   },
   {
+   "id": "50a67b9e0e",
+   "title": "Computer Vision Intern - Monocular Depth Estimation",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/computer-vision-intern-monocular-depth-estimation-paris-307164",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 72,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs",
+    "Vision/OpenCV"
+   ]
+  },
+  {
    "id": "173c45f8ac",
    "title": "FPGA Engineer",
    "company": "The Exploration Company",
@@ -272,23 +350,6 @@
     "Microcontrôleurs",
     "Python",
     "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "50a67b9e0e",
-   "title": "Computer Vision Intern - Monocular Depth Estimation",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/computer-vision-intern-monocular-depth-estimation-paris-307164",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 72,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs",
-    "Vision/OpenCV"
    ]
   },
   {
@@ -327,23 +388,6 @@
    ]
   },
   {
-   "id": "ecdc4c0e64",
-   "title": "Werkstudent (m/w/d) - Embedded Systems",
-   "company": "BRC Solar GmbH",
-   "location": "Ettlingen",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/brc-solar-gmbh/werkstudent-embedded-systems-ettlingen-214357",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 66,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "IoT"
-   ]
-  },
-  {
    "id": "0a5a1f4796",
    "title": "Embedded Firmware Engineer",
    "company": "Flyzipline",
@@ -352,22 +396,6 @@
    "url": "https://www.zipline.com/open-roles/7989547003?gh_jid=7989547003",
    "source": "Greenhouse · flyzipline",
    "posted": "2026-11-25",
-   "score": 64,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
-   "id": "86887edab2",
-   "title": "Product Security Engineer (All Genders)",
-   "company": "Skdse",
-   "location": "Berlin; Munich, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/skdse/product-security-engineer-all-genders-berlin-munich-bavaria-98824",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
    "score": 64,
    "cat": "fw",
    "skills": [
@@ -491,6 +519,23 @@
    ]
   },
   {
+   "id": "122b185d4b",
+   "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
+   "company": "Canonical",
+   "location": "APAC",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/150365-go-golang-software-engineer-developer-tooling-and-containers",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 58,
+   "cat": "iot",
+   "skills": [
+    "C/C++",
+    "IoT",
+    "Python"
+   ]
+  },
+  {
    "id": "0c1d6aaef2",
    "title": "UAV Software and Controls Engineer",
    "company": "Se3",
@@ -507,22 +552,6 @@
    ]
   },
   {
-   "id": "fd5f123a56",
-   "title": "Post-doctorant(e) en Exécution dans le Désordre Prédictible  - CDD de 12 mois",
-   "company": "Institut Mines-Télécom",
-   "location": "PALAISEAU, Île-de-France, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorante-en-execution-dans-le-desordre-predictible-cdd-de-12-mois-palaiseau-464366",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "FPGA/VHDL"
-   ]
-  },
-  {
    "id": "9b76da3ee4",
    "title": "RF Test & Validation Intern",
    "company": "Signal Processing Engineer (RF Processing & Analytics)",
@@ -535,6 +564,22 @@
    "cat": "fw",
    "skills": [
     "Embarqué",
+    "Python"
+   ]
+  },
+  {
+   "id": "d4543afadf",
+   "title": "IT Operations Engineer",
+   "company": "Olix",
+   "location": "London, UK",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/it-operations-engineer-london-349574",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
     "Python"
    ]
   },
@@ -599,42 +644,12 @@
    ]
   },
   {
-   "id": "e1ec2ca07f",
-   "title": "Technical Consultant | Enterprise",
-   "company": "Ramp",
-   "location": "Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/168230-technical-consultant-enterprise",
-   "source": "Jobicy",
-   "posted": "2026-12-09",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "00a7c743be",
    "title": "VP of Design",
    "company": "Proton",
    "location": "Geneva, London, England, United Kingdom",
    "region": "eu",
    "url": "https://www.arbeitnow.ch/jobs/companies/proton/vp-of-design-geneva-london-england-united-kingdom-475201",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "9ff387d485",
-   "title": "Software- und Roboterprogrammierer im Sondermaschinenbau (m/w/d)",
-   "company": "MCW-Systemtechnik GmbH",
-   "location": "Wiesenfelden",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/mcw-systemtechnik-gmbh/software-und-roboterprogrammierer-im-sondermaschinenbau-wiesenfelden-315802",
    "source": "Arbeitnow",
    "posted": "2026-12-11",
    "score": 52,
@@ -660,12 +675,12 @@
    ]
   },
   {
-   "id": "20a10771da",
-   "title": "IT-Administrator (m/w/d)",
-   "company": "Knowtion GmbH",
-   "location": "Karlsruhe",
+   "id": "9ff387d485",
+   "title": "Software- und Roboterprogrammierer im Sondermaschinenbau (m/w/d)",
+   "company": "MCW-Systemtechnik GmbH",
+   "location": "Wiesenfelden",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/knowtion-gmbh/it-administrator-karlsruhe-44657",
+   "url": "https://www.arbeitnow.com/jobs/companies/mcw-systemtechnik-gmbh/software-und-roboterprogrammierer-im-sondermaschinenbau-wiesenfelden-315802",
    "source": "Arbeitnow",
    "posted": "2026-12-11",
    "score": 52,
@@ -721,6 +736,36 @@
    ]
   },
   {
+   "id": "f635fffe34",
+   "title": "Web Developer | Full Time (m/w/d)",
+   "company": "CONROO GmbH",
+   "location": "Berlin",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "ac306032b8",
+   "title": "Revenue Operations Analyst",
+   "company": "Fundingcircle",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/revenue-operations-analyst-london-126135",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "29c2341107",
    "title": "Partner Success Intern",
    "company": "Qonto",
@@ -759,6 +804,21 @@
    "url": "https://jobicy.com/jobs/161282-solutions-consultant-digital-assets-2",
    "source": "Jobicy",
    "posted": "2026-12-12",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "ba7c539306",
+   "title": "Software Engineer - Spark (APAC)",
+   "company": "Supabase",
+   "location": "APAC",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
    "score": 52,
    "cat": "fw",
    "skills": [
@@ -814,6 +874,39 @@
    ]
   },
   {
+   "id": "72c4bd715b",
+   "title": "Technical Program Manager - Embedded Software",
+   "company": "EnCharge AI",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/168810-technical-program-manager-embedded-software",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 50,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "f2d7d2483e",
+   "title": "Software Engineer - Python - Container Images",
+   "company": "Canonical",
+   "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/150364-software-engineer-python-container-images",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 50,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "Python"
+   ]
+  },
+  {
    "id": "69613eee75",
    "title": "Software Engineer, Vehicle Deployment",
    "company": "Zoox",
@@ -827,6 +920,38 @@
    "skills": [
     "Firmware",
     "Capteurs"
+   ]
+  },
+  {
+   "id": "be0d17d06e",
+   "title": "Working Student - Business Analyst Logistics",
+   "company": "Teampicnic",
+   "location": "Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-business-analyst-logistics-amsterdam-414076",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 48,
+   "cat": "cv",
+   "skills": [
+    "Edge AI",
+    "Python"
+   ]
+  },
+  {
+   "id": "3077f2de6c",
+   "title": "Working Student - Business Analyst Commercial",
+   "company": "Teampicnic",
+   "location": "Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-business-analyst-commercial-amsterdam-350415",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 48,
+   "cat": "cv",
+   "skills": [
+    "Edge AI",
+    "Python"
    ]
   },
   {
@@ -847,6 +972,23 @@
    ]
   },
   {
+   "id": "c1e15d3587",
+   "title": "Senior Software Engineer, Embedded",
+   "company": "Flipturn",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/161650-senior-software-engineer-embedded",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 48,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "Linux embarqué"
+   ]
+  },
+  {
    "id": "4726cc0205",
    "title": "Software Engineer, Lab Automation",
    "company": "Adaptyv",
@@ -860,68 +1002,6 @@
    "skills": [
     "Firmware",
     "Python"
-   ]
-  },
-  {
-   "id": "69d85ef270",
-   "title": "Mechatroniker:in für Kälte- und Klimatechnik (w/m/d)",
-   "company": "Enpal",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/enpal/mechatronikerin-fur-kalte-und-klimatechnik-berlin-127277",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 46,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh"
-   ]
-  },
-  {
-   "id": "3f5ad3fa71",
-   "title": "System modelling Engineer",
-   "company": "Vertical Compute",
-   "location": "Grenoble, Auvergne-Rhône-Alpes, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/vertical-compute/system-modelling-engineer-grenoble-48672",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 46,
-   "cat": "cv",
-   "skills": [
-    "C/C++",
-    "Edge AI",
-    "Python"
-   ]
-  },
-  {
-   "id": "1f1da2ae62",
-   "title": "Public Cloud Solution Architect",
-   "company": "Canonical",
-   "location": "LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/161108-public-cloud-solution-architect",
-   "source": "Jobicy",
-   "posted": "2026-12-11",
-   "score": 46,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
-   "id": "7fb8aaad5a",
-   "title": "Graduate HR Generalist - Americas",
-   "company": "Canonical",
-   "location": "LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/161093-graduate-hr-generalist-americas",
-   "source": "Jobicy",
-   "posted": "2026-12-11",
-   "score": 46,
-   "cat": "iot",
-   "skills": [
-    "IoT"
    ]
   },
   {
@@ -970,6 +1050,36 @@
    ]
   },
   {
+   "id": "83f4c88ac3",
+   "title": "Graduate HR Generalist - APAC",
+   "company": "Canonical",
+   "location": "APAC",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/150371-graduate-hr-generalist-apac",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
+   "id": "fd8983e0f1",
+   "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
+   "company": "Canonical",
+   "location": "APAC,  LATAM,  Canada,  China,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
    "id": "fcf39545ad",
    "title": "Embedded Systems Staff Engineer",
    "company": "Bugcrowd",
@@ -984,6 +1094,21 @@
     "Embarqué",
     "Firmware",
     "C/C++"
+   ]
+  },
+  {
+   "id": "3587af8e66",
+   "title": "Go-to-Market Associate (Enterprise AI)",
+   "company": "Spaitial",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/spaitial/go-to-market-associate-enterprise-ai-london-427894",
+   "source": "Arbeitnow",
+   "posted": "2026-12-13",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
    ]
   },
   {
@@ -1010,21 +1135,6 @@
    "url": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
    "source": "Greenhouse · flyzipline",
    "posted": "2026-11-25",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "9c3a2e8b5e",
-   "title": "Strategic Solutions Engineer, East",
-   "company": "Glean",
-   "location": "US Only",
-   "region": "world",
-   "url": "https://remoteOK.com/remote-jobs/remote-strategic-solutions-engineer-east-glean-1138745",
-   "source": "Remote OK",
-   "posted": "2026-12-08",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1059,6 +1169,23 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
+   ]
+  },
+  {
+   "id": "b0a48845af",
+   "title": "Forward Deployed Engineering Manager",
+   "company": "Auterion",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineering-manager-munich-261151",
+   "source": "Arbeitnow",
+   "posted": "2026-12-11",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "Capteurs"
    ]
   },
   {
@@ -1197,42 +1324,12 @@
    ]
   },
   {
-   "id": "881a8b6bb7",
-   "title": "Talent Partner - GTM",
-   "company": "Wearemove",
-   "location": "Germany",
+   "id": "0a10bac21c",
+   "title": "Medior SEO Consultant",
+   "company": "Vmlenterprisesolutions",
+   "location": "Amsterdam",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/wearemove/talent-partner-gtm-berlin-420493",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "2c5c6e0d59",
-   "title": "AI for Biology Fellowship Program",
-   "company": "Basecamp Research",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/basecamp-research/ai-for-biology-fellowship-program-london-68025",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "5c32620b4b",
-   "title": "Forward Deployed Engineer",
-   "company": "Honeycomb",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/honeycomb/forward-deployed-engineer-460473",
+   "url": "https://www.arbeitnow.nl/jobs/companies/vmlenterprisesolutions/medior-seo-consultant-amsterdam-375282",
    "source": "Arbeitnow",
    "posted": "2026-12-12",
    "score": 42,
@@ -1257,6 +1354,36 @@
    ]
   },
   {
+   "id": "acc9426a1d",
+   "title": "Talent Partner - GTM",
+   "company": "Wearemove",
+   "location": "Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/wearemove/talent-partner-gtm-amsterdam-406825",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "2c5c6e0d59",
+   "title": "AI for Biology Fellowship Program",
+   "company": "Basecamp Research",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/basecamp-research/ai-for-biology-fellowship-program-london-68025",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "fcc5ccb082",
    "title": "Creative Technologist (contract)",
    "company": "Instrument",
@@ -1272,18 +1399,35 @@
    ]
   },
   {
-   "id": "655cfa989f",
-   "title": "Projektingenieur / Projektleiter Gebäudeschadstoffe (m/w/d)",
-   "company": "SIERA",
-   "location": "Cologne",
+   "id": "70a6b4d58f",
+   "title": "Staff Application Security Engineer",
+   "company": "Samsara",
+   "location": "London, England, United Kingdom",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/siera/projektingenieur-projektleiter-gebaudeschadstoffe-cologne-340625",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-application-security-engineer-london-70536",
    "source": "Arbeitnow",
-   "posted": "2026-12-11",
+   "posted": "2026-12-13",
    "score": 40,
-   "cat": "hw",
+   "cat": "fw",
    "skills": [
-    "PCB/Altium"
+    "Firmware",
+    "IoT"
+   ]
+  },
+  {
+   "id": "7d117d33d0",
+   "title": "Project Manager - Ubuntu Embedded Systems",
+   "company": "Canonical",
+   "location": "APAC",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/150373-project-manager-ubuntu-embedded-systems",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 40,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "IoT"
    ]
   },
   {
@@ -1351,21 +1495,6 @@
    ]
   },
   {
-   "id": "8c23d3f7b6",
-   "title": "Alliances & Channels Leader",
-   "company": "Canonical",
-   "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/148714-alliances-channels-leader",
-   "source": "Jobicy",
-   "posted": "2026-12-10",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
    "id": "9e460c4848",
    "title": "Senior Firmware Engineer, Embedded Systems",
    "company": "Andurilindustries",
@@ -1412,6 +1541,22 @@
     "Firmware",
     "C/C++",
     "Python"
+   ]
+  },
+  {
+   "id": "97900ade4c",
+   "title": "Director, Onboard Core Software",
+   "company": "Motional",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/168798-director-onboard-core-software",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
    ]
   },
   {
@@ -1535,6 +1680,21 @@
    ]
   },
   {
+   "id": "216fc7ca61",
+   "title": "Digital Verification Engineer",
+   "company": "Kandou Ai",
+   "location": "Saint-Sulpice",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/kandou-ai/digital-verification-engineer-saint-sulpice-340996",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 34,
+   "cat": "hw",
+   "skills": [
+    "FPGA/VHDL"
+   ]
+  },
+  {
    "id": "4bf5b282f7",
    "title": "Robot Learning Engineer",
    "company": "Rohlik",
@@ -1550,18 +1710,33 @@
    ]
   },
   {
-   "id": "216fc7ca61",
-   "title": "Digital Verification Engineer",
-   "company": "Kandou Ai",
-   "location": "Saint-Sulpice",
+   "id": "9961e984dc",
+   "title": "Cloud Infrastructure Support Engineer",
+   "company": "Radiant",
+   "location": "London",
    "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/kandou-ai/digital-verification-engineer-saint-sulpice-340996",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/cloud-infrastructure-support-engineer-london-257869",
    "source": "Arbeitnow",
    "posted": "2026-12-12",
    "score": 34,
-   "cat": "hw",
+   "cat": "cv",
    "skills": [
-    "FPGA/VHDL"
+    "Edge AI"
+   ]
+  },
+  {
+   "id": "6adc01b54f",
+   "title": "AI Research Engineer",
+   "company": "prolific",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-ai-research-engineer-178054",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 34,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
    ]
   },
   {
@@ -1690,6 +1865,38 @@
    ]
   },
   {
+   "id": "16331939b1",
+   "title": "FPGA Engineering Manager",
+   "company": "Olix",
+   "location": "London, UK",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/fpga-engineering-manager-london-351828",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "9a76e83d6a",
+   "title": "Principal Engineer, Stack",
+   "company": "Parallel Wireless",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/168665-principal-engineer-stack",
+   "source": "Jobicy",
+   "posted": "2026-12-12",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Docker/Grafana"
+   ]
+  },
+  {
    "id": "937fe96c09",
    "title": "Senior Embedded Linux Platform Engineer",
    "company": "Flyzipline",
@@ -1734,6 +1941,41 @@
    "cat": "fw",
    "skills": [
     "Embarqué",
+    "Linux embarqué"
+   ]
+  },
+  {
+   "id": "261b870eee",
+   "title": "Principal Software Engineer - Remote Vehicle Assistance",
+   "company": "Motional",
+   "location": "Singapore",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/168721-principal-software-engineer-remote-vehicle-assistance",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 26,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Python"
+   ]
+  },
+  {
+   "id": "1e743df674",
+   "title": "Embedded Devices Software Solution Sales Director (Japan)",
+   "company": "Canonical",
+   "location": "Japan",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/155089-embedded-devices-software-solution-sales-director-japan",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 26,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FreeRTOS",
+    "IoT",
     "Linux embarqué"
    ]
   }
