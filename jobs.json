@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T19:55+00:00",
+ "updated": "2026-12-14T07:03+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 50,
+  "Arbeitnow": 49,
   "Remote OK": 3,
-  "Jobicy": 30,
+  "Jobicy": 31,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 22,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -15,26 +15,6 @@
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
-  {
-   "id": "e41d72cf63",
-   "title": "Software Developer: Android & IoT (m/w/d)",
-   "company": "MotionMiners GmbH",
-   "location": "Dortmund",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/motionminers-gmbh/software-developer-android-iot-dortmund-115677",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
-    "BLE Mesh",
-    "IoT",
-    "ESP32"
-   ]
-  },
   {
    "id": "620d5feb45",
    "title": "IoT Engineer",
@@ -73,6 +53,46 @@
     "IoT",
     "Docker/Grafana",
     "Linux embarqué"
+   ]
+  },
+  {
+   "id": "ff50aa7814",
+   "title": "IoT Embedded Systems Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Bern, Berne, Switzerland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-280446",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "STM32",
+    "Microcontrôleurs",
+    "BLE Mesh",
+    "IoT"
+   ]
+  },
+  {
+   "id": "258084061e",
+   "title": "Embedded Software Engineer - Real-Time Systems",
+   "company": "Quest Defense Systems &#038; Solutions, Inc.",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/161970-embedded-software-engineer-real-time-systems",
+   "source": "Jobicy",
+   "posted": "2026-12-14",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "FreeRTOS",
+    "C/C++",
+    "Python",
+    "FPGA/VHDL"
    ]
   },
   {
@@ -173,6 +193,25 @@
    ]
   },
   {
+   "id": "39036df00d",
+   "title": "Embedded Software Engineer - Multicore Platforms & Avionics Networking",
+   "company": "Quest Defense Systems &#038; Solutions, Inc.",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/161968-embedded-software-engineer-multicore-platforms-avionics-networking",
+   "source": "Jobicy",
+   "posted": "2026-12-14",
+   "score": 90,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Python",
+    "FPGA/VHDL"
+   ]
+  },
+  {
    "id": "b8ea4c809e",
    "title": "Embedded Software Designer",
    "company": "GradeMatch",
@@ -188,24 +227,6 @@
     "FreeRTOS",
     "C/C++",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "525fd49977",
-   "title": "Machine Learning Research Engineer – Visual Navigation",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/machine-learning-research-engineer-visual-navigation-lausanne-86040",
-   "source": "Arbeitnow",
-   "posted": "2026-12-08",
-   "score": 84,
-   "cat": "cv",
-   "skills": [
-    "Embarqué",
-    "Vision/OpenCV",
-    "Edge AI",
-    "Python"
    ]
   },
   {
@@ -368,24 +389,6 @@
    ]
   },
   {
-   "id": "363c74b710",
-   "title": "Embedded Software Engineer - Robotics Middleware",
-   "company": "Harmattan Ai",
-   "location": "Zurich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/embedded-software-engineer-robotics-middleware-zurich-367136",
-   "source": "Arbeitnow",
-   "posted": "2026-12-08",
-   "score": 66,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Linux embarqué",
-    "Python"
-   ]
-  },
-  {
    "id": "0a5a1f4796",
    "title": "Embedded Firmware Engineer",
    "company": "Flyzipline",
@@ -434,20 +437,19 @@
    ]
   },
   {
-   "id": "281adc9d8b",
-   "title": "Software Engineer, Autonomous Vehicles",
-   "company": "Helm.ai",
+   "id": "6558ae6f03",
+   "title": "Embedded Software Engineer – Flight Management System (FMS)",
+   "company": "Quest Defense Systems &#038; Solutions, Inc.",
    "location": "USA",
    "region": "world",
-   "url": "https://jobicy.com/jobs/168352-software-engineer-autonomous-vehicles",
+   "url": "https://jobicy.com/jobs/161966-embedded-software-engineer-flight-management-system-fms",
    "source": "Jobicy",
-   "posted": "2026-12-10",
-   "score": 60,
+   "posted": "2026-12-14",
+   "score": 64,
    "cat": "fw",
    "skills": [
     "Embarqué",
     "C/C++",
-    "Capteurs",
     "Python"
    ]
   },
@@ -689,21 +691,6 @@
    ]
   },
   {
-   "id": "9ff387d485",
-   "title": "Software- und Roboterprogrammierer im Sondermaschinenbau (m/w/d)",
-   "company": "MCW-Systemtechnik GmbH",
-   "location": "Wiesenfelden",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/mcw-systemtechnik-gmbh/software-und-roboterprogrammierer-im-sondermaschinenbau-wiesenfelden-315802",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "4a60573d61",
    "title": "Architecte électrique satellite (F/H)",
    "company": "HEMERIA",
@@ -888,6 +875,25 @@
    ]
   },
   {
+   "id": "94348c4083",
+   "title": "Senior Full Stack Engineer (m/w/d)",
+   "company": "SECAIR GmbH",
+   "location": "Berlin",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/secair-gmbh/full-stack-engineer-berlin-322910",
+   "source": "Arbeitnow",
+   "posted": "2026-12-13",
+   "score": 50,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "MQTT",
+    "Capteurs",
+    "Vision/OpenCV"
+   ]
+  },
+  {
    "id": "72c4bd715b",
    "title": "Technical Program Manager - Embedded Software",
    "company": "EnCharge AI",
@@ -918,6 +924,23 @@
    "skills": [
     "IoT",
     "Python"
+   ]
+  },
+  {
+   "id": "f40e111058",
+   "title": "Lead Embedded Software Verification &Validation Engineer - 50% travel required",
+   "company": "Quest Defense Systems &#038; Solutions, Inc.",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/161974-lead-embedded-software-verification-validation-engineer-50-travel-required",
+   "source": "Jobicy",
+   "posted": "2026-12-14",
+   "score": 50,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "FPGA/VHDL"
    ]
   },
   {
@@ -1000,6 +1023,22 @@
     "Embarqué",
     "Firmware",
     "Linux embarqué"
+   ]
+  },
+  {
+   "id": "9f10202312",
+   "title": "Software Engineer, Systems Architecture",
+   "company": "Valinor Enterprises, Inc.",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/161726-software-engineer-systems-architecture",
+   "source": "Jobicy",
+   "posted": "2026-12-14",
+   "score": 48,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs"
    ]
   },
   {
@@ -1171,38 +1210,6 @@
    ]
   },
   {
-   "id": "89153e0438",
-   "title": "Field Enablement Specialist | Housing",
-   "company": "EliseAI",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/168328-field-enablement-specialist-housing",
-   "source": "Jobicy",
-   "posted": "2026-12-10",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "b0a48845af",
-   "title": "Forward Deployed Engineering Manager",
-   "company": "Auterion",
-   "location": "Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineering-manager-munich-261151",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "Capteurs"
-   ]
-  },
-  {
    "id": "696556a6ea",
    "title": "Content Engineer, Developer Relations",
    "company": "Harness",
@@ -1368,12 +1375,12 @@
    ]
   },
   {
-   "id": "881a8b6bb7",
+   "id": "acc9426a1d",
    "title": "Talent Partner - GTM",
    "company": "Wearemove",
-   "location": "Germany",
+   "location": "Amsterdam",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/wearemove/talent-partner-gtm-berlin-420493",
+   "url": "https://www.arbeitnow.nl/jobs/companies/wearemove/talent-partner-gtm-amsterdam-406825",
    "source": "Arbeitnow",
    "posted": "2026-12-12",
    "score": 42,
@@ -1395,6 +1402,25 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
+   ]
+  },
+  {
+   "id": "d554a3106d",
+   "title": "Senior Mechatronics Engineer",
+   "company": "Loki",
+   "location": "Zürich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/loki/senior-mechatronics-engineer-zurich-180506",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "C/C++",
+    "Capteurs",
+    "Python",
+    "PCB/Altium"
    ]
   },
   {
@@ -1604,12 +1630,12 @@
    ]
   },
   {
-   "id": "c091ce1e85",
+   "id": "e85bd2b5bb",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-11",
    "score": 34,
@@ -1816,19 +1842,18 @@
    ]
   },
   {
-   "id": "1dac8c68de",
-   "title": "Staff Analytics Engineer",
-   "company": "Pleo",
-   "location": "Denmark,  Portugal,  Spain,  UK",
+   "id": "d25678bfdb",
+   "title": "Quantum Hardware Assembly Technician",
+   "company": "Quantware",
+   "location": "Delft",
    "region": "eu",
-   "url": "https://jobicy.com/jobs/168324-staff-analytics-engineer-4",
-   "source": "Jobicy",
-   "posted": "2026-12-10",
-   "score": 28,
-   "cat": "fw",
+   "url": "https://www.arbeitnow.nl/jobs/companies/quantware/quantum-hardware-assembly-technician-delft-471233",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 30,
+   "cat": "hw",
    "skills": [
-    "Embarqué",
-    "Python"
+    "PCB/Altium"
    ]
   },
   {
@@ -1845,22 +1870,6 @@
    "skills": [
     "Embarqué",
     "Python"
-   ]
-  },
-  {
-   "id": "692033e847",
-   "title": "Senior Software Engineer, Operations Tools & Al Enablement",
-   "company": "Serve Robotics",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/160721-senior-software-engineer-operations-tools-al-enablement",
-   "source": "Jobicy",
-   "posted": "2026-12-11",
-   "score": 28,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Vision/OpenCV"
    ]
   },
   {
