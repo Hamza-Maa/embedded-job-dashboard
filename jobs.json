@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-14T07:03+00:00",
+ "updated": "2026-12-14T22:37+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 49,
+  "Arbeitnow": 42,
   "Remote OK": 3,
-  "Jobicy": 31,
+  "Jobicy": 33,
   "Greenhouse · samsara": 0,
-  "Greenhouse · andurilindustries": 22,
+  "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
   "Greenhouse · flyzipline": 9,
   "Greenhouse · wiliot": "erreur: HTTPError",
@@ -268,24 +268,6 @@
    ]
   },
   {
-   "id": "656f2c0020",
-   "title": "Softwareentwickler Embedded Systems (m/w/d)",
-   "company": "MY Humancapital GmbH",
-   "location": "Dresden",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-54530",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 76,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
-    "Python"
-   ]
-  },
-  {
    "id": "032a11a4ba",
    "title": "Junior Ubuntu Software Engineer",
    "company": "Canonical",
@@ -354,37 +336,19 @@
    ]
   },
   {
-   "id": "173c45f8ac",
-   "title": "FPGA Engineer",
-   "company": "The Exploration Company",
-   "location": "Munich, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/fpga-engineer-munich-325912",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 72,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Microcontrôleurs",
-    "Python",
-    "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "9689acb5eb",
-   "title": "Développeur Logiciel (F/H)",
-   "company": "HEMERIA",
-   "location": "16000 Angoulême, Nouvelle-Aquitaine, France",
+   "id": "52a6f7c4e9",
+   "title": "Post-doctorat en conception d’accélérateurs de calcul pour IA embarquée sur FPGA",
+   "company": "Institut Mines-Télécom",
+   "location": "Brest, Bretagne, France",
    "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/developpeur-logiciel-f-h-16000-angouleme-20014",
+   "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorat-en-conception-daccelerateurs-de-calcul-pour-ia-embarquee-sur-fpga-brest-19648",
    "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 70,
-   "cat": "fw",
+   "posted": "2026-12-14",
+   "score": 66,
+   "cat": "hw",
    "skills": [
     "Embarqué",
-    "C/C++",
+    "FPGA/VHDL",
     "PCB/Altium"
    ]
   },
@@ -502,39 +466,6 @@
    ]
   },
   {
-   "id": "517f5a981a",
-   "title": "Architecte systèmes électroniques embarqués (F/H)",
-   "company": "HEMERIA",
-   "location": "Toulouse, Occitanie, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/architecte-systemes-electroniques-embarques-f-h-toulouse-405858",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 58,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs",
-    "PCB/Altium"
-   ]
-  },
-  {
-   "id": "29a2becaa5",
-   "title": "Embedded Software Entwickler (m/w/d)",
-   "company": "ANGEHEUERT GmbH",
-   "location": "Rostock",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/embedded-software-entwickler-rostock-264530",
-   "source": "Arbeitnow",
-   "posted": "2026-12-13",
-   "score": 58,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs"
-   ]
-  },
-  {
    "id": "122b185d4b",
    "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
    "company": "Canonical",
@@ -549,22 +480,6 @@
     "C/C++",
     "IoT",
     "Python"
-   ]
-  },
-  {
-   "id": "0c1d6aaef2",
-   "title": "UAV Software and Controls Engineer",
-   "company": "Se3",
-   "location": "Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/se3/uav-software-and-controls-engineer-munich-345101",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "Vision/OpenCV"
    ]
   },
   {
@@ -584,18 +499,19 @@
    ]
   },
   {
-   "id": "d4543afadf",
-   "title": "IT Operations Engineer",
-   "company": "Olix",
-   "location": "London, UK",
+   "id": "31c4dfaf8f",
+   "title": "Working Student (m/f/d) Robot Software Integration & Testing",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/it-operations-engineer-london-349574",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/working-student-robot-software-integration-testing-munich-bavaria-268253",
    "source": "Arbeitnow",
-   "posted": "2026-12-12",
+   "posted": "2026-12-14",
    "score": 56,
-   "cat": "fw",
+   "cat": "cv",
    "skills": [
-    "Firmware",
+    "C/C++",
+    "Vision/OpenCV",
     "Python"
    ]
   },
@@ -627,21 +543,6 @@
    "cat": "fw",
    "skills": [
     "Firmware"
-   ]
-  },
-  {
-   "id": "6e1cba2bd6",
-   "title": "Internal Auditor D2C (m/f/x)",
-   "company": "Work In Progress Textilhandels GmbH",
-   "location": "Basel",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/work-in-progress-textilhandels-gmbh/internal-auditor-d2c-basel-161126",
-   "source": "Arbeitnow",
-   "posted": "2026-12-09",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -691,22 +592,6 @@
    ]
   },
   {
-   "id": "4a60573d61",
-   "title": "Architecte électrique satellite (F/H)",
-   "company": "HEMERIA",
-   "location": "Toulouse, Occitanie, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/architecte-electrique-satellite-f-h-toulouse-169243",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "91b070471f",
    "title": "Systems Engineer",
    "company": "NETGEAR",
@@ -737,21 +622,6 @@
    ]
   },
   {
-   "id": "f635fffe34",
-   "title": "Web Developer | Full Time (m/w/d)",
-   "company": "CONROO GmbH",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "29c2341107",
    "title": "Partner Success Intern",
    "company": "Qonto",
@@ -767,12 +637,12 @@
    ]
   },
   {
-   "id": "ac306032b8",
-   "title": "Revenue Operations Analyst",
-   "company": "Fundingcircle",
-   "location": "London",
+   "id": "42d0909d70",
+   "title": "Open sollicitatie voor stage/afstudeerplek",
+   "company": "Benchmark",
+   "location": "Almelo, Overijssel, Nederland",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/revenue-operations-analyst-london-126135",
+   "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/open-sollicitatie-voor-stage-afstudeerplek-almelo-15856",
    "source": "Arbeitnow",
    "posted": "2026-12-12",
    "score": 52,
@@ -782,12 +652,27 @@
    ]
   },
   {
-   "id": "42d0909d70",
-   "title": "Open sollicitatie voor stage/afstudeerplek",
-   "company": "Benchmark",
-   "location": "Almelo, Overijssel, Nederland",
+   "id": "f635fffe34",
+   "title": "Web Developer | Full Time (m/w/d)",
+   "company": "CONROO GmbH",
+   "location": "Berlin",
    "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/open-sollicitatie-voor-stage-afstudeerplek-almelo-15856",
+   "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "ac306032b8",
+   "title": "Revenue Operations Analyst",
+   "company": "Fundingcircle",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/revenue-operations-analyst-london-126135",
    "source": "Arbeitnow",
    "posted": "2026-12-12",
    "score": 52,
@@ -827,19 +712,18 @@
    ]
   },
   {
-   "id": "b233712172",
-   "title": "Software Developer (Backend SaaS)",
-   "company": "Canonical",
-   "location": "LATAM,  Canada,  USA",
+   "id": "a5da8e912b",
+   "title": "Customer Solutions Engineer",
+   "company": "Popl Co",
+   "location": "USA",
    "region": "world",
-   "url": "https://jobicy.com/jobs/161191-software-developer-backend-saas",
+   "url": "https://jobicy.com/jobs/168871-customer-solutions-engineer-2",
    "source": "Jobicy",
-   "posted": "2026-12-11",
-   "score": 50,
-   "cat": "iot",
+   "posted": "2026-12-14",
+   "score": 52,
+   "cat": "fw",
    "skills": [
-    "IoT",
-    "Python"
+    "Embarqué"
    ]
   },
   {
@@ -1026,6 +910,22 @@
    ]
   },
   {
+   "id": "164c9f0d6e",
+   "title": "Embedded Software Entwickler (m/w/d)",
+   "company": "ANGEHEUERT GmbH",
+   "location": "Rostock, Mecklenburg-Vorpommern, Deutschland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/embedded-software-entwickler-rostock-140655",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 48,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs"
+   ]
+  },
+  {
    "id": "9f10202312",
    "title": "Software Engineer, Systems Architecture",
    "company": "Valinor Enterprises, Inc.",
@@ -1133,6 +1033,36 @@
    ]
   },
   {
+   "id": "d908c3bd4d",
+   "title": "Finance & Billing Support Specialist",
+   "company": "Samsara",
+   "location": "Mexico",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169051-finance-billing-support-specialist",
+   "source": "Jobicy",
+   "posted": "2026-12-14",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
+   "id": "169a8cf059",
+   "title": "Accounts Payable Specialist",
+   "company": "Samsara",
+   "location": "Mexico",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169045-accounts-payable-specialist-4",
+   "source": "Jobicy",
+   "posted": "2026-12-14",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
    "id": "fcf39545ad",
    "title": "Embedded Systems Staff Engineer",
    "company": "Bugcrowd",
@@ -1207,21 +1137,6 @@
    "cat": "fw",
    "skills": [
     "Firmware"
-   ]
-  },
-  {
-   "id": "696556a6ea",
-   "title": "Content Engineer, Developer Relations",
-   "company": "Harness",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/154965-content-engineer-developer-relations",
-   "source": "Jobicy",
-   "posted": "2026-12-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -1405,6 +1320,21 @@
    ]
   },
   {
+   "id": "96931305d0",
+   "title": "Data Scientist",
+   "company": "Trainline",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/data-scientist-london-156368",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "d554a3106d",
    "title": "Senior Mechatronics Engineer",
    "company": "Loki",
@@ -1421,6 +1351,36 @@
     "Capteurs",
     "Python",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "f4ce782fe8",
+   "title": "Process & Continuous Improvement Partner",
+   "company": "Monzo",
+   "location": "UK",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/168981-process-continuous-improvement-partner-2",
+   "source": "Jobicy",
+   "posted": "2026-12-14",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "cc3c98b350",
+   "title": "Software Engineer - Turso",
+   "company": "Supabase",
+   "location": "Anywhere",
+   "region": "remote",
+   "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
+   "source": "Jobicy",
+   "posted": "2026-12-14",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -1485,23 +1445,6 @@
    "skills": [
     "Embarqué",
     "Firmware"
-   ]
-  },
-  {
-   "id": "5078805768",
-   "title": "Senior Software Engineer Java (Fahrgastinformationssysteme)",
-   "company": "Coopers Group AG",
-   "location": "Bern",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-software-engineer-java-fahrgastinformationssysteme-bern-483071",
-   "source": "Arbeitnow",
-   "posted": "2026-12-09",
-   "score": 36,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "MQTT",
-    "Python"
    ]
   },
   {
@@ -1585,6 +1528,22 @@
    ]
   },
   {
+   "id": "f3a37ea0e4",
+   "title": "Senior Embedded Software Engineer (All genders)",
+   "company": "Skdse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-embedded-software-engineer-all-genders-munich-bavaria-437920",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
    "id": "81ef428e07",
    "title": "Real Estate & Property Law Specialist",
    "company": "Turing Enterprise Inc.",
@@ -1612,21 +1571,6 @@
    "cat": "fw",
    "skills": [
     "FreeRTOS"
-   ]
-  },
-  {
-   "id": "2094c37741",
-   "title": "Forward Deployed Engineer - Singapore",
-   "company": "Roboflow",
-   "location": "Singapore",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/161153-forward-deployed-engineer-singapore",
-   "source": "Jobicy",
-   "posted": "2026-12-11",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
    ]
   },
   {
@@ -1720,48 +1664,18 @@
    ]
   },
   {
-   "id": "4bf5b282f7",
-   "title": "Robot Learning Engineer",
-   "company": "Rohlik",
-   "location": "Berlin, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/rohlik/robot-learning-engineer-berlin-192746",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
+   "id": "766ed67f84",
+   "title": "Computer Vision Engineer, Space Special Programs",
+   "company": "Andurilindustries",
+   "location": "Chantilly, Virginia, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320698007?gh_jid=5320698007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-14",
    "score": 34,
    "cat": "cv",
    "skills": [
     "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "9961e984dc",
-   "title": "Cloud Infrastructure Support Engineer",
-   "company": "Radiant",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/radiant/cloud-infrastructure-support-engineer-london-257869",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Edge AI"
-   ]
-  },
-  {
-   "id": "6adc01b54f",
-   "title": "AI Research Engineer",
-   "company": "prolific",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-ai-research-engineer-178054",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Edge AI"
    ]
   },
   {
@@ -1835,6 +1749,21 @@
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5220410007?gh_jid=5220410007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-11",
+   "score": 30,
+   "cat": "hw",
+   "skills": [
+    "PCB/Altium"
+   ]
+  },
+  {
+   "id": "3ffa947e7e",
+   "title": "Elektronikentwickler:in mit Projektleitungserfahrung",
+   "company": "cross-ING AG",
+   "location": "Kreuzlingen, Thurgau, Schweiz",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/elektronikentwicklerin-mit-projektleitungserfahrung-kreuzlingen-427175",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
    "score": 30,
    "cat": "hw",
    "skills": [
