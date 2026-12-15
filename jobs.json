@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-14T22:37+00:00",
+ "updated": "2026-12-15T08:57+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 42,
+  "Arbeitnow": 45,
   "Remote OK": 3,
-  "Jobicy": 33,
+  "Jobicy": 31,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
   "Greenhouse · flyzipline": 9,
   "Greenhouse · wiliot": "erreur: HTTPError",
-  "Lever · zoox": 8,
+  "Lever · zoox": 7,
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
@@ -193,6 +193,25 @@
    ]
   },
   {
+   "id": "2934f8c6a8",
+   "title": "Software Production Support Engineer​ (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/software-production-support-engineer-gilching-455585",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 92,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "Microcontrôleurs",
+    "Linux embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "39036df00d",
    "title": "Embedded Software Engineer - Multicore Platforms & Avionics Networking",
    "company": "Quest Defense Systems &#038; Solutions, Inc.",
@@ -283,22 +302,6 @@
     "IoT",
     "Python",
     "Flutter"
-   ]
-  },
-  {
-   "id": "fd7cabb489",
-   "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
-   "company": "Zoox",
-   "location": "Foster City, CA",
-   "region": "world",
-   "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
-   "source": "Lever · zoox",
-   "posted": "2026-10-30",
-   "score": 74,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
    ]
   },
   {
@@ -516,6 +519,22 @@
    ]
   },
   {
+   "id": "6fab3a959b",
+   "title": "Systems & Infrastructure Engineer - Robotics (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Rostock, Mecklenburg-Vorpommern, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/systems-infrastructure-engineer-robotics-rostock-369384",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 54,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Linux embarqué"
+   ]
+  },
+  {
    "id": "a8f25d682b",
    "title": "Firmware Engineer Intern (Spring 2027) ",
    "company": "Flyzipline",
@@ -576,22 +595,6 @@
    ]
   },
   {
-   "id": "05d9888908",
-   "title": "Software Engineer (Golang), Fleet Delivery",
-   "company": "Mistral.ai",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/software-engineer-golang-fleet-delivery-paris-482479",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "91b070471f",
    "title": "Systems Engineer",
    "company": "NETGEAR",
@@ -622,21 +625,6 @@
    ]
   },
   {
-   "id": "29c2341107",
-   "title": "Partner Success Intern",
-   "company": "Qonto",
-   "location": "Paris, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/partner-success-intern-paris-50964",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "42d0909d70",
    "title": "Open sollicitatie voor stage/afstudeerplek",
    "company": "Benchmark",
@@ -652,27 +640,12 @@
    ]
   },
   {
-   "id": "f635fffe34",
-   "title": "Web Developer | Full Time (m/w/d)",
-   "company": "CONROO GmbH",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "ac306032b8",
-   "title": "Revenue Operations Analyst",
-   "company": "Fundingcircle",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/fundingcircle/revenue-operations-analyst-london-126135",
+   "id": "29c2341107",
+   "title": "Partner Success Intern",
+   "company": "Qonto",
+   "location": "Paris, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/partner-success-intern-paris-50964",
    "source": "Arbeitnow",
    "posted": "2026-12-12",
    "score": 52,
@@ -720,6 +693,21 @@
    "url": "https://jobicy.com/jobs/168871-customer-solutions-engineer-2",
    "source": "Jobicy",
    "posted": "2026-12-14",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "4727725572",
+   "title": "Solutions Engineer , Embedded Finance",
+   "company": "Airwallex",
+   "location": "NL - Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/airwallex/solutions-engineer-embedded-finance-amsterdam-316254",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
    "score": 52,
    "cat": "fw",
    "skills": [
@@ -1275,21 +1263,6 @@
    ]
   },
   {
-   "id": "5c6b5fc426",
-   "title": "Ingénieur en mécanique des fluides",
-   "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES",
-   "location": "Brest, Bretagne, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/ecole-nationale-superieure-de-techniques-avancees/ingenieur-en-mecanique-des-fluides-brest-174091",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "acc9426a1d",
    "title": "Talent Partner - GTM",
    "company": "Wearemove",
@@ -1305,29 +1278,14 @@
    ]
   },
   {
-   "id": "fcc5ccb082",
-   "title": "Creative Technologist (contract)",
-   "company": "Instrument",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/152886-creative-technologist-contract",
-   "source": "Jobicy",
-   "posted": "2026-12-12",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "96931305d0",
-   "title": "Data Scientist",
-   "company": "Trainline",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/data-scientist-london-156368",
+   "id": "5c6b5fc426",
+   "title": "Ingénieur en mécanique des fluides",
+   "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES",
+   "location": "Brest, Bretagne, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/ecole-nationale-superieure-de-techniques-avancees/ingenieur-en-mecanique-des-fluides-brest-174091",
    "source": "Arbeitnow",
-   "posted": "2026-12-14",
+   "posted": "2026-12-12",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1354,6 +1312,21 @@
    ]
   },
   {
+   "id": "96931305d0",
+   "title": "Data Scientist",
+   "company": "Trainline",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/data-scientist-london-156368",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "f4ce782fe8",
    "title": "Process & Continuous Improvement Partner",
    "company": "Monzo",
@@ -1377,6 +1350,36 @@
    "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
    "source": "Jobicy",
    "posted": "2026-12-14",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "402c2bc722",
+   "title": "Product Designer",
+   "company": "Allica Bank",
+   "location": "London Office",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/product-designer-london-431689",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "7d81ca4bdc",
+   "title": "🌐 Security & Legal Specialist - Customer Care",
+   "company": "Alan",
+   "location": "Anywhere in France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-legal-specialist-customer-care-anywhere-in-france-331372",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1574,12 +1577,12 @@
    ]
   },
   {
-   "id": "e85bd2b5bb",
+   "id": "c091ce1e85",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-11",
    "score": 34,
@@ -1676,6 +1679,36 @@
    "cat": "cv",
    "skills": [
     "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "427dfb6997",
+   "title": "Forward Deployed Engineer Data  (m/f/d)",
+   "company": "Zoi",
+   "location": "Berlin, Berlin, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/zoi/forward-deployed-engineer-data-berlin-480116",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 34,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
+   ]
+  },
+  {
+   "id": "36fc35a073",
+   "title": "Automotive MCU Chip Architect",
+   "company": "Hop",
+   "location": "Duesseldorf",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/hop/automotive-mcu-chip-architect-duesseldorf-179791",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 32,
+   "cat": "fw",
+   "skills": [
+    "Microcontrôleurs"
    ]
   },
   {
@@ -1783,38 +1816,6 @@
    "cat": "hw",
    "skills": [
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "d8d4267bc5",
-   "title": "Senior Software Engineer, Internal Tools & AI Automation",
-   "company": "TRM Labs",
-   "location": "Brazil,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
-   "source": "Jobicy",
-   "posted": "2026-12-11",
-   "score": 28,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Python"
-   ]
-  },
-  {
-   "id": "16331939b1",
-   "title": "FPGA Engineering Manager",
-   "company": "Olix",
-   "location": "London, UK",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/fpga-engineering-manager-london-351828",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 28,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "FPGA/VHDL"
    ]
   },
   {
