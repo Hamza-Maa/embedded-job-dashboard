@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T20:26+00:00",
+ "updated": "2026-12-16T23:26+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 42,
-  "Remote OK": 1,
-  "Jobicy": 38,
+  "Arbeitnow": 37,
+  "Remote OK": 2,
+  "Jobicy": 39,
   "Greenhouse · samsara": 0,
-  "Greenhouse · andurilindustries": 22,
+  "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
   "Greenhouse · flyzipline": 8,
   "Greenhouse · wiliot": "erreur: HTTPError",
@@ -568,21 +568,6 @@
    ]
   },
   {
-   "id": "4727725572",
-   "title": "Solutions Engineer , Embedded Finance",
-   "company": "Airwallex",
-   "location": "NL - Amsterdam",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/airwallex/solutions-engineer-embedded-finance-amsterdam-316254",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "52ccd3eede",
    "title": "Fuse - AI Engineer, People Operations",
    "company": "Silver.dev",
@@ -628,12 +613,12 @@
    ]
   },
   {
-   "id": "5e667799eb",
-   "title": "Software Engineer C# / Angular",
-   "company": "GradeMatch",
-   "location": "Noord Limburg, Limburg, Nederland",
+   "id": "c949832260",
+   "title": "Engineering - Internal AI Transformation",
+   "company": "Elevenlabs",
+   "location": "United Kingdom",
    "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/software-engineer-c-angular-noord-limburg-66759",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/engineering-internal-ai-transformation-united-kingdom-425636",
    "source": "Arbeitnow",
    "posted": "2026-12-16",
    "score": 52,
@@ -643,12 +628,12 @@
    ]
   },
   {
-   "id": "c949832260",
-   "title": "Engineering - Internal AI Transformation",
-   "company": "Elevenlabs",
-   "location": "United Kingdom",
+   "id": "5e667799eb",
+   "title": "Software Engineer C# / Angular",
+   "company": "GradeMatch",
+   "location": "Noord Limburg, Limburg, Nederland",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/engineering-internal-ai-transformation-united-kingdom-425636",
+   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/software-engineer-c-angular-noord-limburg-66759",
    "source": "Arbeitnow",
    "posted": "2026-12-16",
    "score": 52,
@@ -772,38 +757,6 @@
    ]
   },
   {
-   "id": "be0d17d06e",
-   "title": "Working Student - Business Analyst Logistics",
-   "company": "Teampicnic",
-   "location": "Amsterdam",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-business-analyst-logistics-amsterdam-414076",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 48,
-   "cat": "cv",
-   "skills": [
-    "Edge AI",
-    "Python"
-   ]
-  },
-  {
-   "id": "3077f2de6c",
-   "title": "Working Student - Business Analyst Commercial",
-   "company": "Teampicnic",
-   "location": "Amsterdam",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-business-analyst-commercial-amsterdam-350415",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 48,
-   "cat": "cv",
-   "skills": [
-    "Edge AI",
-    "Python"
-   ]
-  },
-  {
    "id": "c1e15d3587",
    "title": "Senior Software Engineer, Embedded",
    "company": "Flipturn",
@@ -916,12 +869,12 @@
    ]
   },
   {
-   "id": "ac3be69737",
-   "title": "Hardware Test Engineer",
-   "company": "Optics11",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "id": "6ef4bac187",
+   "title": "Product Analyst",
+   "company": "Motorway",
+   "location": "London",
    "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/optics11/hardware-test-engineer-amsterdam-202059",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/product-analyst-london-343311",
    "source": "Arbeitnow",
    "posted": "2026-12-16",
    "score": 46,
@@ -932,12 +885,12 @@
    ]
   },
   {
-   "id": "6ef4bac187",
-   "title": "Product Analyst",
-   "company": "Motorway",
-   "location": "London",
+   "id": "ac3be69737",
+   "title": "Hardware Test Engineer",
+   "company": "Optics11",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/product-analyst-london-343311",
+   "url": "https://www.arbeitnow.nl/jobs/companies/optics11/hardware-test-engineer-amsterdam-202059",
    "source": "Arbeitnow",
    "posted": "2026-12-16",
    "score": 46,
@@ -1117,21 +1070,6 @@
    ]
   },
   {
-   "id": "0a10bac21c",
-   "title": "Medior SEO Consultant",
-   "company": "Vmlenterprisesolutions",
-   "location": "Amsterdam",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/vmlenterprisesolutions/medior-seo-consultant-amsterdam-375282",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "d554a3106d",
    "title": "Senior Mechatronics Engineer",
    "company": "Loki",
@@ -1166,21 +1104,6 @@
    ]
   },
   {
-   "id": "178a979be4",
-   "title": "Software Engineer",
-   "company": "JWX",
-   "location": "Eindhoven, North Brabant, Netherlands",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/jwx/software-engineer-eindhoven-126645",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "0072a5624a",
    "title": "Working Student  – EMC/EMI Engineering (m/f/d)",
    "company": "Quantum-Systems GmbH",
@@ -1194,6 +1117,21 @@
    "skills": [
     "Linux embarqué",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "178a979be4",
+   "title": "Software Engineer",
+   "company": "JWX",
+   "location": "Eindhoven, North Brabant, Netherlands",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/jwx/software-engineer-eindhoven-126645",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -1272,6 +1210,22 @@
    ]
   },
   {
+   "id": "7d117d33d0",
+   "title": "Project Manager - Ubuntu Embedded Systems",
+   "company": "Canonical",
+   "location": "APAC",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/150373-project-manager-ubuntu-embedded-systems",
+   "source": "Jobicy",
+   "posted": "2026-12-13",
+   "score": 40,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "IoT"
+   ]
+  },
+  {
    "id": "f181fbb025",
    "title": "AI Software Engineer – Energy Billing",
    "company": "enshift AG",
@@ -1285,6 +1239,22 @@
    "skills": [
     "IoT",
     "Python"
+   ]
+  },
+  {
+   "id": "aeeacb4ec4",
+   "title": "Staff Application Security Engineer",
+   "company": "Samsara",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-application-security-engineer-258323",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 40,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "IoT"
    ]
   },
   {
@@ -1304,19 +1274,19 @@
    ]
   },
   {
-   "id": "aeeacb4ec4",
-   "title": "Staff Application Security Engineer",
-   "company": "Samsara",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-application-security-engineer-258323",
+   "id": "12a97a22f4",
+   "title": "Data Scientist",
+   "company": "Uncovr",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/uncovr/data-scientist-paris-446765",
    "source": "Arbeitnow",
    "posted": "2026-12-16",
-   "score": 40,
-   "cat": "fw",
+   "score": 38,
+   "cat": "cv",
    "skills": [
-    "Firmware",
-    "IoT"
+    "Vision/OpenCV",
+    "Python"
    ]
   },
   {
@@ -1337,19 +1307,18 @@
    ]
   },
   {
-   "id": "12a97a22f4",
-   "title": "Data Scientist",
-   "company": "Uncovr",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/uncovr/data-scientist-paris-446765",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 38,
-   "cat": "cv",
+   "id": "23efc1218b",
+   "title": "Enterprise Architect - Cloud Solutions",
+   "company": "Coalfire",
+   "location": "US Only",
+   "region": "world",
+   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
+   "source": "Remote OK",
+   "posted": "2026-12-10",
+   "score": 36,
+   "cat": "iot",
    "skills": [
-    "Vision/OpenCV",
-    "Python"
+    "IoT"
    ]
   },
   {
@@ -1679,21 +1648,6 @@
    ]
   },
   {
-   "id": "d25678bfdb",
-   "title": "Quantum Hardware Assembly Technician",
-   "company": "Quantware",
-   "location": "Delft",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/quantware/quantum-hardware-assembly-technician-delft-471233",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14",
-   "score": 30,
-   "cat": "hw",
-   "skills": [
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "093963af72",
    "title": "Electrical PCB Layout Engineer",
    "company": "Flyzipline",
@@ -1739,6 +1693,21 @@
    "skills": [
     "Firmware",
     "IoT"
+   ]
+  },
+  {
+   "id": "115b853da4",
+   "title": "PCB Design Engineer",
+   "company": "Andurilindustries",
+   "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329419007?gh_jid=5329419007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-16",
+   "score": 30,
+   "cat": "hw",
+   "skills": [
+    "PCB/Altium"
    ]
   },
   {
