@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T01:10+00:00",
+ "updated": "2026-12-16T05:14+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
   "Arbeitnow": 43,
-  "Remote OK": 3,
+  "Remote OK": 4,
   "Jobicy": 30,
   "Greenhouse · samsara": 0,
-  "Greenhouse · andurilindustries": 23,
+  "Greenhouse · andurilindustries": 22,
   "Greenhouse · skydio": "erreur: HTTPError",
   "Greenhouse · flyzipline": 8,
   "Greenhouse · wiliot": "erreur: HTTPError",
@@ -248,20 +248,20 @@
    ]
   },
   {
-   "id": "52a6f7c4e9",
-   "title": "Post-doctorat en conception d’accélérateurs de calcul pour IA embarquée sur FPGA",
-   "company": "Institut Mines-Télécom",
-   "location": "Brest, Bretagne, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/institut-mines-telecom/post-doctorat-en-conception-daccelerateurs-de-calcul-pour-ia-embarquee-sur-fpga-brest-19648",
+   "id": "128bb82472",
+   "title": "Machine Learning Engineer Intern - Computer Vision",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/machine-learning-engineer-intern-computer-vision-lausanne-175412",
    "source": "Arbeitnow",
-   "posted": "2026-12-14",
-   "score": 66,
-   "cat": "hw",
+   "posted": "2026-12-16",
+   "score": 72,
+   "cat": "fw",
    "skills": [
     "Embarqué",
-    "FPGA/VHDL",
-    "PCB/Altium"
+    "Capteurs",
+    "Vision/OpenCV"
    ]
   },
   {
@@ -343,22 +343,6 @@
    "skills": [
     "Embarqué",
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "3527565a98",
-   "title": "Software Engineer",
-   "company": "Benchmark",
-   "location": "Almelo, Overijssel, Nederland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/software-engineer-almelo-495422",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 60,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++"
    ]
   },
   {
@@ -524,21 +508,6 @@
    ]
   },
   {
-   "id": "42d0909d70",
-   "title": "Open sollicitatie voor stage/afstudeerplek",
-   "company": "Benchmark",
-   "location": "Almelo, Overijssel, Nederland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/open-sollicitatie-voor-stage-afstudeerplek-almelo-15856",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "d64fd9b03e",
    "title": "Solutions Consultant, Digital Assets",
    "company": "CertiK",
@@ -601,6 +570,21 @@
    ]
   },
   {
+   "id": "4727725572",
+   "title": "Solutions Engineer , Embedded Finance",
+   "company": "Airwallex",
+   "location": "NL - Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/airwallex/solutions-engineer-embedded-finance-amsterdam-316254",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "17d15b9853",
    "title": "Graduate Hardware Engineer",
    "company": "Octopus Energy Group",
@@ -616,13 +600,13 @@
    ]
   },
   {
-   "id": "4727725572",
-   "title": "Solutions Engineer , Embedded Finance",
-   "company": "Airwallex",
-   "location": "NL - Amsterdam",
+   "id": "9160c8eeb6",
+   "title": "Engineering - Internal AI Transformation",
+   "company": "ElevenLabs",
+   "location": "UK Only",
    "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/airwallex/solutions-engineer-embedded-finance-amsterdam-316254",
-   "source": "Arbeitnow",
+   "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
+   "source": "Remote OK",
    "posted": "2026-12-15",
    "score": 52,
    "cat": "fw",
@@ -996,6 +980,21 @@
    ]
   },
   {
+   "id": "45f8b69d45",
+   "title": "Customer Solutions Engineer",
+   "company": "Payter B.V.",
+   "location": "Rotterdam, Zuid-Holland, Nederland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/payter-bv/customer-solutions-engineer-rotterdam-209867",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "BLE Mesh"
+   ]
+  },
+  {
    "id": "fcf39545ad",
    "title": "Embedded Systems Staff Engineer",
    "company": "Bugcrowd",
@@ -1109,21 +1108,6 @@
    "location": "Costa Mesa, California, United States",
    "region": "world",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5043618007?gh_jid=5043618007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "58a2844b0c",
-   "title": "Embedded Software Engineer",
-   "company": "Andurilindustries",
-   "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5322046007?gh_jid=5322046007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-11",
    "score": 42,
@@ -1346,6 +1330,22 @@
    "cat": "iot",
    "skills": [
     "IoT",
+    "Python"
+   ]
+  },
+  {
+   "id": "12a97a22f4",
+   "title": "Data Scientist",
+   "company": "Uncovr",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/uncovr/data-scientist-paris-446765",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 38,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV",
     "Python"
    ]
   },
