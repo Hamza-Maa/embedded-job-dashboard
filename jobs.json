@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T08:02+00:00",
+ "updated": "2026-12-16T15:58+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 44,
-  "Remote OK": 4,
-  "Jobicy": 32,
+  "Arbeitnow": 48,
+  "Remote OK": 1,
+  "Jobicy": 38,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 22,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -131,25 +131,6 @@
     "Firmware",
     "IoT",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "2934f8c6a8",
-   "title": "Software Production Support Engineer​ (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/software-production-support-engineer-gilching-455585",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14",
-   "score": 92,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "Microcontrôleurs",
-    "Linux embarqué",
-    "Python"
    ]
   },
   {
@@ -330,6 +311,23 @@
    ]
   },
   {
+   "id": "50bedba508",
+   "title": "Build Software Engineer",
+   "company": "Reliable Robotics Corporation",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169351-build-software-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-16",
+   "score": 64,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Python"
+   ]
+  },
+  {
    "id": "c11807f63b",
    "title": "Ingénieur Vérification & Validation (F/H)",
    "company": "Kickmaker",
@@ -343,6 +341,23 @@
    "skills": [
     "Embarqué",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "3e221dd7cd",
+   "title": "Softwareentwickler Embedded Systeme (m/w/d)",
+   "company": "cigus GmbH",
+   "location": "Tettnang, Baden-Württemberg, Deutschland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/softwareentwickler-embedded-systeme-tettnang-373151",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 62,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FreeRTOS",
+    "Capteurs"
    ]
   },
   {
@@ -415,34 +430,51 @@
    ]
   },
   {
-   "id": "6fab3a959b",
-   "title": "Systems & Infrastructure Engineer - Robotics (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Rostock, Mecklenburg-Vorpommern, Germany",
+   "id": "143340e7e4",
+   "title": "Embedded Software Test Development Engineer (w/m/d)",
+   "company": "cigus GmbH",
+   "location": "Oberkochen, Baden-Württemberg, Deutschland",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/systems-infrastructure-engineer-robotics-rostock-369384",
+   "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/embedded-software-test-development-engineer-oberkochen-176214",
    "source": "Arbeitnow",
-   "posted": "2026-12-14",
-   "score": 54,
+   "posted": "2026-12-16",
+   "score": 56,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "Linux embarqué"
+    "Python"
    ]
   },
   {
-   "id": "cc941ccf21",
-   "title": "Business Development Representative (Remote, United States EST/CST)",
-   "company": "M-Files",
-   "location": "US Only",
-   "region": "world",
-   "url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
-   "source": "Remote OK",
-   "posted": "2026-12-09",
-   "score": 52,
+   "id": "daeae85766",
+   "title": "Observability Architect | France | Remote",
+   "company": "grafanalabs",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.fr/jobs/companies/grafanalabs/observability-architect-france-remote-305120",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 56,
    "cat": "fw",
    "skills": [
-    "Embarqué"
+    "Embarqué",
+    "Docker/Grafana"
+   ]
+  },
+  {
+   "id": "970b69e70c",
+   "title": "Forward Deployed Engineer, AI Adoption Acceleration",
+   "company": "Kong Inc.",
+   "location": "UK",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/169315-forward-deployed-engineer-ai-adoption-acceleration",
+   "source": "Jobicy",
+   "posted": "2026-12-16",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
    ]
   },
   {
@@ -568,21 +600,6 @@
    ]
   },
   {
-   "id": "9160c8eeb6",
-   "title": "Engineering - Internal AI Transformation",
-   "company": "ElevenLabs",
-   "location": "UK Only",
-   "region": "eu",
-   "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
-   "source": "Remote OK",
-   "posted": "2026-12-15",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "52ccd3eede",
    "title": "Fuse - AI Engineer, People Operations",
    "company": "Silver.dev",
@@ -625,6 +642,21 @@
    "cat": "fw",
    "skills": [
     "Firmware"
+   ]
+  },
+  {
+   "id": "c949832260",
+   "title": "Engineering - Internal AI Transformation",
+   "company": "Elevenlabs",
+   "location": "United Kingdom",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/engineering-internal-ai-transformation-united-kingdom-425636",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -722,6 +754,22 @@
     "Embarqué",
     "Firmware",
     "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "139ff209f5",
+   "title": "Software Engineer, Mission Systems",
+   "company": "Reliable Robotics Corporation",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169341-software-engineer-mission-systems",
+   "source": "Jobicy",
+   "posted": "2026-12-16",
+   "score": 50,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++"
    ]
   },
   {
@@ -841,19 +889,19 @@
    ]
   },
   {
-   "id": "4726cc0205",
-   "title": "Software Engineer, Lab Automation",
-   "company": "Adaptyv",
-   "location": "Lausanne",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/software-engineer-lab-automation-lausanne-287284",
+   "id": "0b53c4eea4",
+   "title": "Responsable Métrologie – Transport de Biologie H/F/X",
+   "company": "TopChrono",
+   "location": "Saint Ouen, Île-de-France, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/topchrono/responsable-metrologie-transport-de-biologie-saint-ouen-422505",
    "source": "Arbeitnow",
-   "posted": "2026-12-10",
-   "score": 46,
+   "posted": "2026-12-16",
+   "score": 48,
    "cat": "fw",
    "skills": [
-    "Firmware",
-    "Python"
+    "Embarqué",
+    "Capteurs"
    ]
   },
   {
@@ -940,6 +988,38 @@
    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/research-engineer-machine-learning-paris-58009",
    "source": "Arbeitnow",
    "posted": "2026-12-15",
+   "score": 46,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
+   ]
+  },
+  {
+   "id": "6ef4bac187",
+   "title": "Product Analyst",
+   "company": "Motorway",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/product-analyst-london-343311",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 46,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
+   ]
+  },
+  {
+   "id": "ac3be69737",
+   "title": "Hardware Test Engineer",
+   "company": "Optics11",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/optics11/hardware-test-engineer-amsterdam-202059",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
    "score": 46,
    "cat": "fw",
    "skills": [
@@ -1196,22 +1276,6 @@
    ]
   },
   {
-   "id": "0072a5624a",
-   "title": "Working Student  – EMC/EMI Engineering (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-emc-emi-engineering-gilching-237778",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Linux embarqué",
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "178a979be4",
    "title": "Software Engineer",
    "company": "JWX",
@@ -1227,18 +1291,19 @@
    ]
   },
   {
-   "id": "7d81ca4bdc",
-   "title": "🌐 Security & Legal Specialist - Customer Care",
-   "company": "Alan",
-   "location": "Anywhere in France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-legal-specialist-customer-care-anywhere-in-france-331372",
+   "id": "0072a5624a",
+   "title": "Working Student  – EMC/EMI Engineering (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-emc-emi-engineering-gilching-237778",
    "source": "Arbeitnow",
    "posted": "2026-12-15",
    "score": 42,
    "cat": "fw",
    "skills": [
-    "Embarqué"
+    "Linux embarqué",
+    "PCB/Altium"
    ]
   },
   {
@@ -1302,22 +1367,6 @@
    ]
   },
   {
-   "id": "7d117d33d0",
-   "title": "Project Manager - Ubuntu Embedded Systems",
-   "company": "Canonical",
-   "location": "APAC",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/150373-project-manager-ubuntu-embedded-systems",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 40,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "IoT"
-   ]
-  },
-  {
    "id": "f181fbb025",
    "title": "AI Software Engineer – Energy Billing",
    "company": "enshift AG",
@@ -1331,6 +1380,38 @@
    "skills": [
     "IoT",
     "Python"
+   ]
+  },
+  {
+   "id": "aeeacb4ec4",
+   "title": "Staff Application Security Engineer",
+   "company": "Samsara",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-application-security-engineer-258323",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 40,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "IoT"
+   ]
+  },
+  {
+   "id": "c2d52d2f22",
+   "title": "Machine Learning Specialist",
+   "company": "Growy Group BV",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/growy-group-bv/machine-learning-specialist-amsterdam-323421",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 40,
+   "cat": "cv",
+   "skills": [
+    "Capteurs",
+    "Vision/OpenCV"
    ]
   },
   {
@@ -1364,21 +1445,6 @@
     "BLE Mesh",
     "Capteurs",
     "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "23efc1218b",
-   "title": "Enterprise Architect - Cloud Solutions",
-   "company": "Coalfire",
-   "location": "US Only",
-   "region": "world",
-   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
-   "source": "Remote OK",
-   "posted": "2026-12-10",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
    ]
   },
   {
@@ -1430,22 +1496,6 @@
    ]
   },
   {
-   "id": "f3a37ea0e4",
-   "title": "Senior Embedded Software Engineer (All genders)",
-   "company": "Skdse",
-   "location": "Munich, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-embedded-software-engineer-all-genders-munich-bavaria-437920",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14",
-   "score": 36,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
    "id": "8b9aa07177",
    "title": "Senior Embedded Firmware Engineer",
    "company": "Flyzipline",
@@ -1470,6 +1520,22 @@
    "url": "https://www.zipline.com/open-roles/8042357003?gh_jid=8042357003",
    "source": "Greenhouse · flyzipline",
    "posted": "2026-12-15",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
+   "id": "824f2d4564",
+   "title": "Product Security Lead",
+   "company": "M Kopa",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/m-kopa/product-security-lead-london-440963",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
    "score": 36,
    "cat": "fw",
    "skills": [
@@ -1628,33 +1694,21 @@
    ]
   },
   {
-   "id": "427dfb6997",
-   "title": "Forward Deployed Engineer Data  (m/f/d)",
-   "company": "Zoi",
-   "location": "Berlin, Berlin, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/zoi/forward-deployed-engineer-data-berlin-480116",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Edge AI"
-   ]
-  },
-  {
-   "id": "36fc35a073",
-   "title": "Automotive MCU Chip Architect",
-   "company": "Hop",
-   "location": "Duesseldorf",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/hop/automotive-mcu-chip-architect-duesseldorf-179791",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
+   "id": "a3c86ee649",
+   "title": "Sr. Software Integration and Test Engineer",
+   "company": "Reliable Robotics Corporation",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169354-sr-software-integration-and-test-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-16",
    "score": 32,
    "cat": "fw",
    "skills": [
-    "Microcontrôleurs"
+    "Embarqué",
+    "C/C++",
+    "Capteurs",
+    "Python"
    ]
   },
   {
@@ -1765,19 +1819,36 @@
    ]
   },
   {
-   "id": "9a76e83d6a",
-   "title": "Principal Engineer, Stack",
-   "company": "Parallel Wireless",
+   "id": "fd71a93e1f",
+   "title": "Senior Product Manager - Retrieval",
+   "company": "ocadogroup",
+   "location": "Hatfield",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-product-manager-retrieval-hatfield-206692",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 30,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "IoT"
+   ]
+  },
+  {
+   "id": "323ed962c8",
+   "title": "Sr. Flight Software Engineer",
+   "company": "Reliable Robotics Corporation",
    "location": "USA",
    "region": "world",
-   "url": "https://jobicy.com/jobs/168665-principal-engineer-stack",
+   "url": "https://jobicy.com/jobs/169344-sr-flight-software-engineer",
    "source": "Jobicy",
-   "posted": "2026-12-12",
+   "posted": "2026-12-16",
    "score": 28,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "Docker/Grafana"
+    "C/C++",
+    "Capteurs"
    ]
   },
   {
@@ -1810,6 +1881,54 @@
    "skills": [
     "Embarqué",
     "Docker/Grafana"
+   ]
+  },
+  {
+   "id": "d04675c0b6",
+   "title": "Sr. FPGA Engineer, Certification",
+   "company": "Reliable Robotics Corporation",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169362-sr-fpga-engineer-certification",
+   "source": "Jobicy",
+   "posted": "2026-12-16",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "2018672ef4",
+   "title": "Sr. FPGA Verification Engineer, Radar",
+   "company": "Reliable Robotics Corporation",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169358-sr-fpga-verification-engineer-radar",
+   "source": "Jobicy",
+   "posted": "2026-12-16",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "8ece8dabce",
+   "title": "Sr. FPGA Design Engineer, Radar",
+   "company": "Reliable Robotics Corporation",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar",
+   "source": "Jobicy",
+   "posted": "2026-12-16",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "FPGA/VHDL"
    ]
   },
   {
