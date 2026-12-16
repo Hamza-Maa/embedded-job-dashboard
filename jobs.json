@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T05:14+00:00",
+ "updated": "2026-12-16T08:02+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 43,
+  "Arbeitnow": 44,
   "Remote OK": 4,
-  "Jobicy": 30,
+  "Jobicy": 32,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 22,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -415,23 +415,6 @@
    ]
   },
   {
-   "id": "31c4dfaf8f",
-   "title": "Working Student (m/f/d) Robot Software Integration & Testing",
-   "company": "Agilerobotsse",
-   "location": "Munich, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/working-student-robot-software-integration-testing-munich-bavaria-268253",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14",
-   "score": 56,
-   "cat": "cv",
-   "skills": [
-    "C/C++",
-    "Vision/OpenCV",
-    "Python"
-   ]
-  },
-  {
    "id": "6fab3a959b",
    "title": "Systems & Infrastructure Engineer - Robotics (m/f/d)",
    "company": "Quantum-Systems GmbH",
@@ -508,21 +491,6 @@
    ]
   },
   {
-   "id": "d64fd9b03e",
-   "title": "Solutions Consultant, Digital Assets",
-   "company": "CertiK",
-   "location": "Europe",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/161282-solutions-consultant-digital-assets-2",
-   "source": "Jobicy",
-   "posted": "2026-12-12",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "ba7c539306",
    "title": "Software Engineer - Spark (APAC)",
    "company": "Supabase",
@@ -553,6 +521,21 @@
    ]
   },
   {
+   "id": "4727725572",
+   "title": "Solutions Engineer , Embedded Finance",
+   "company": "Airwallex",
+   "location": "NL - Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/airwallex/solutions-engineer-embedded-finance-amsterdam-316254",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "ef6fb495f7",
    "title": "Graduate Product Test Engineer",
    "company": "Cirrus",
@@ -567,21 +550,6 @@
     "C/C++",
     "Python",
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "4727725572",
-   "title": "Solutions Engineer , Embedded Finance",
-   "company": "Airwallex",
-   "location": "NL - Amsterdam",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/airwallex/solutions-engineer-embedded-finance-amsterdam-316254",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -657,6 +625,21 @@
    "cat": "fw",
    "skills": [
     "Firmware"
+   ]
+  },
+  {
+   "id": "5e667799eb",
+   "title": "Software Engineer C# / Angular",
+   "company": "GradeMatch",
+   "location": "Noord Limburg, Limburg, Nederland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/software-engineer-c-angular-noord-limburg-66759",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -919,21 +902,6 @@
    ]
   },
   {
-   "id": "fd8983e0f1",
-   "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
-   "company": "Canonical",
-   "location": "APAC,  LATAM,  Canada,  China,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 46,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
    "id": "d908c3bd4d",
    "title": "Finance & Billing Support Specialist",
    "company": "Samsara",
@@ -1057,6 +1025,23 @@
    ]
   },
   {
+   "id": "7021a4062b",
+   "title": "Manufacturing Test Engineer",
+   "company": "Andurilindustries",
+   "location": "Sydney, Australia",
+   "region": "world",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/manufacturing-test-engineer-sydney-australia-144043",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Capteurs",
+    "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
    "id": "493789c370",
    "title": "Contract Student Worker  – Firmware Engineer (FW Core System Services)",
    "company": "Zoox",
@@ -1177,21 +1162,6 @@
    ]
   },
   {
-   "id": "acc9426a1d",
-   "title": "Talent Partner - GTM",
-   "company": "Wearemove",
-   "location": "Amsterdam",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/wearemove/talent-partner-gtm-amsterdam-406825",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "d554a3106d",
    "title": "Senior Mechatronics Engineer",
    "company": "Loki",
@@ -1302,6 +1272,36 @@
    ]
   },
   {
+   "id": "3881de0f21",
+   "title": "Application Security Engineer - Agents platform",
+   "company": "Elevenlabs",
+   "location": "Ireland,  UK",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/162296-application-security-engineer-agents-platform",
+   "source": "Jobicy",
+   "posted": "2026-12-16",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "ab12addb43",
+   "title": "Site Reliability Engineer",
+   "company": "Supabase",
+   "location": "Anywhere",
+   "region": "remote",
+   "url": "https://jobicy.com/jobs/155391-site-reliability-engineer-4",
+   "source": "Jobicy",
+   "posted": "2026-12-16",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "7d117d33d0",
    "title": "Project Manager - Ubuntu Embedded Systems",
    "company": "Canonical",
@@ -1347,6 +1347,23 @@
    "skills": [
     "Vision/OpenCV",
     "Python"
+   ]
+  },
+  {
+   "id": "d34efca1b7",
+   "title": "Strategy & Capture Director, Connected Warfare - Europe",
+   "company": "Andurilindustries",
+   "location": "Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/andurilindustries/strategy-capture-director-connected-warfare-europe-amsterdam-443220",
+   "source": "Arbeitnow",
+   "posted": "2026-12-16",
+   "score": 38,
+   "cat": "iot",
+   "skills": [
+    "BLE Mesh",
+    "Capteurs",
+    "Vision/OpenCV"
    ]
   },
   {
@@ -1756,6 +1773,38 @@
    "url": "https://jobicy.com/jobs/168665-principal-engineer-stack",
    "source": "Jobicy",
    "posted": "2026-12-12",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Docker/Grafana"
+   ]
+  },
+  {
+   "id": "882fa1ab05",
+   "title": "Staff Developer Advocate, Enterprise - EMEA",
+   "company": "Temporal Technologies",
+   "location": "Germany",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/162481-staff-developer-advocate-enterprise-emea",
+   "source": "Jobicy",
+   "posted": "2026-12-16",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
+   ]
+  },
+  {
+   "id": "615706bcba",
+   "title": "Senior Backend Engineer (f/m/x)",
+   "company": "CarOnSale",
+   "location": "Brazil",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/162438-senior-backend-engineer-f-m-x",
+   "source": "Jobicy",
+   "posted": "2026-12-16",
    "score": 28,
    "cat": "fw",
    "skills": [
