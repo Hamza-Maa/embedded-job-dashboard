@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-15T13:18+00:00",
+ "updated": "2026-12-16T01:10+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 35,
+  "Arbeitnow": 43,
   "Remote OK": 3,
-  "Jobicy": 29,
+  "Jobicy": 30,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
-  "Greenhouse · flyzipline": 9,
+  "Greenhouse · flyzipline": 8,
   "Greenhouse · wiliot": "erreur: HTTPError",
   "Lever · zoox": 7,
   "Lever · tile": "erreur: HTTPError"
@@ -96,63 +96,23 @@
    ]
   },
   {
-   "id": "0f3e251c90",
-   "title": "Embedded Software Engineer",
-   "company": "GradeMatch",
-   "location": "Sittard, Limburg, Nederland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-engineer-sittard-19853",
+   "id": "b42be1780b",
+   "title": "Ingénieur Mécatronique (F/H)",
+   "company": "Kickmaker",
+   "location": "Lyon",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/kickmaker/ingenieur-mecatronique-f-h-lyon-289451",
    "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 96,
+   "posted": "2026-12-15",
+   "score": 94,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "FreeRTOS",
-    "C/C++",
-    "Capteurs",
+    "STM32",
+    "Microcontrôleurs",
     "Linux embarqué",
-    "Python"
-   ]
-  },
-  {
-   "id": "a38362c3f4",
-   "title": "Embedded Software Engineer C++/C",
-   "company": "GradeMatch",
-   "location": "Venlo, Limburg, Nederland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-engineer-c-c-venlo-165476",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 96,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "FreeRTOS",
-    "C/C++",
-    "Capteurs",
-    "Linux embarqué",
-    "Python"
-   ]
-  },
-  {
-   "id": "698584bc64",
-   "title": "Embedded Software Engineer C/C++",
-   "company": "GradeMatch",
-   "location": "Sittard, Limburg, Nederland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-engineer-c-c-sittard-266906",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 96,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "FreeRTOS",
-    "C/C++",
-    "Capteurs",
-    "Linux embarqué",
-    "Python"
+    "Python",
+    "PCB/Altium"
    ]
   },
   {
@@ -174,6 +134,25 @@
    ]
   },
   {
+   "id": "2934f8c6a8",
+   "title": "Software Production Support Engineer​ (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/software-production-support-engineer-gilching-455585",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 92,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "Microcontrôleurs",
+    "Linux embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "39036df00d",
    "title": "Embedded Software Engineer - Multicore Platforms & Avionics Networking",
    "company": "Quest Defense Systems &#038; Solutions, Inc.",
@@ -190,24 +169,6 @@
     "C/C++",
     "Python",
     "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "b8ea4c809e",
-   "title": "Embedded Software Designer",
-   "company": "GradeMatch",
-   "location": "Eindhoven, Noord-Brabant, Nederland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/embedded-software-designer-eindhoven-348082",
-   "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 86,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "FreeRTOS",
-    "C/C++",
-    "Linux embarqué"
    ]
   },
   {
@@ -269,20 +230,21 @@
    ]
   },
   {
-   "id": "50a67b9e0e",
-   "title": "Computer Vision Intern - Monocular Depth Estimation",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/computer-vision-intern-monocular-depth-estimation-paris-307164",
+   "id": "664ca134ee",
+   "title": "Software Engineer - Perception (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/software-engineer-perception-gilching-181887",
    "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 72,
+   "posted": "2026-12-15",
+   "score": 76,
    "cat": "fw",
    "skills": [
     "Embarqué",
     "Capteurs",
-    "Vision/OpenCV"
+    "Vision/OpenCV",
+    "Python"
    ]
   },
   {
@@ -300,22 +262,6 @@
     "Embarqué",
     "FPGA/VHDL",
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "0a5a1f4796",
-   "title": "Embedded Firmware Engineer",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/7989547003?gh_jid=7989547003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-11-25",
-   "score": 64,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
    ]
   },
   {
@@ -368,6 +314,38 @@
    ]
   },
   {
+   "id": "0a5a1f4796",
+   "title": "Embedded Firmware Engineer",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/7989547003?gh_jid=7989547003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-15",
+   "score": 64,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
+   "id": "c11807f63b",
+   "title": "Ingénieur Vérification & Validation (F/H)",
+   "company": "Kickmaker",
+   "location": "Lyon",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/kickmaker/ingenieur-verification-validation-f-h-lyon-454630",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 62,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "PCB/Altium"
+   ]
+  },
+  {
    "id": "3527565a98",
    "title": "Software Engineer",
    "company": "Benchmark",
@@ -384,19 +362,39 @@
    ]
   },
   {
-   "id": "5e11e39124",
-   "title": "Software Integration Engineer (C++/Linux)",
-   "company": "Benchmark",
-   "location": "Almelo, Overijssel, Nederland",
+   "id": "df61191cd7",
+   "title": "Engineering Manager Embedded",
+   "company": "Qwello.eu",
+   "location": "Munich, Bavaria",
    "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/software-integration-engineer-c-linux-almelo-460444",
+   "url": "https://www.arbeitnow.com/jobs/companies/qwelloeu/engineering-manager-embedded-munich-bavaria-223404",
    "source": "Arbeitnow",
-   "posted": "2026-12-12",
+   "posted": "2026-12-15",
    "score": 60,
    "cat": "fw",
    "skills": [
+    "Embarqué",
     "Firmware",
-    "C/C++"
+    "C/C++",
+    "Linux embarqué",
+    "Python"
+   ]
+  },
+  {
+   "id": "b654053dbd",
+   "title": "Senior Firmware Engineer (m/f/d)",
+   "company": "Qant",
+   "location": "Stuttgart",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/qant/senior-firmware-engineer-stuttgart-330125",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 60,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "FreeRTOS"
    ]
   },
   {
@@ -433,22 +431,6 @@
    ]
   },
   {
-   "id": "9b76da3ee4",
-   "title": "RF Test & Validation Intern",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/rf-test-validation-intern-paris-291384",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Python"
-   ]
-  },
-  {
    "id": "31c4dfaf8f",
    "title": "Working Student (m/f/d) Robot Software Integration & Testing",
    "company": "Agilerobotsse",
@@ -466,33 +448,19 @@
    ]
   },
   {
-   "id": "a8f25d682b",
-   "title": "Firmware Engineer Intern (Spring 2027) ",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/8020863003?gh_jid=8020863003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-11-25",
-   "score": 52,
+   "id": "6fab3a959b",
+   "title": "Systems & Infrastructure Engineer - Robotics (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Rostock, Mecklenburg-Vorpommern, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/systems-infrastructure-engineer-robotics-rostock-369384",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 54,
    "cat": "fw",
    "skills": [
-    "Firmware"
-   ]
-  },
-  {
-   "id": "e158420c3d",
-   "title": "Firmware Engineer Intern (Summer 2027) ",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-11-25",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
+    "Embarqué",
+    "Linux embarqué"
    ]
   },
   {
@@ -616,6 +584,38 @@
    ]
   },
   {
+   "id": "ef6fb495f7",
+   "title": "Graduate Product Test Engineer",
+   "company": "Cirrus",
+   "location": "Edinburgh, Scotland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/graduate-product-test-engineer-edinburgh-scotland-264022",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 52,
+   "cat": "hw",
+   "skills": [
+    "C/C++",
+    "Python",
+    "PCB/Altium"
+   ]
+  },
+  {
+   "id": "17d15b9853",
+   "title": "Graduate Hardware Engineer",
+   "company": "Octopus Energy Group",
+   "location": "Slough (GB)",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/octopus-energy-group/graduate-hardware-engineer-slough-gb-460935",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
+   ]
+  },
+  {
    "id": "4727725572",
    "title": "Solutions Engineer , Embedded Finance",
    "company": "Airwallex",
@@ -628,6 +628,51 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
+   ]
+  },
+  {
+   "id": "52ccd3eede",
+   "title": "Fuse - AI Engineer, People Operations",
+   "company": "Silver.dev",
+   "location": "LATAM",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
+   "source": "Jobicy",
+   "posted": "2026-12-15",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "f5ae3bac65",
+   "title": "Finance Analyst",
+   "company": "Flex",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169150-finance-analyst",
+   "source": "Jobicy",
+   "posted": "2026-12-15",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "e158420c3d",
+   "title": "Firmware Engineer Intern (Summer 2027) ",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-15",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
    ]
   },
   {
@@ -761,6 +806,23 @@
    ]
   },
   {
+   "id": "330101952a",
+   "title": "Senior Project Manager",
+   "company": "Rocsys",
+   "location": "Rijswijk, Zuid-Holland, Netherlands",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/rocsys/senior-project-manager-rijswijk-278402",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 48,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Vision/OpenCV",
+    "PCB/Altium"
+   ]
+  },
+  {
    "id": "c1e15d3587",
    "title": "Senior Software Engineer, Embedded",
    "company": "Flipturn",
@@ -775,22 +837,6 @@
     "Embarqué",
     "Firmware",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "164c9f0d6e",
-   "title": "Embedded Software Entwickler (m/w/d)",
-   "company": "ANGEHEUERT GmbH",
-   "location": "Rostock, Mecklenburg-Vorpommern, Deutschland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/embedded-software-entwickler-rostock-140655",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14",
-   "score": 48,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs"
    ]
   },
   {
@@ -810,6 +856,24 @@
    ]
   },
   {
+   "id": "b38f2318ee",
+   "title": "Senior Linux Engineer (m/f/d)",
+   "company": "Qant",
+   "location": "Stuttgart",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/qant/senior-linux-engineer-stuttgart-365833",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 48,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Linux embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "4726cc0205",
    "title": "Software Engineer, Lab Automation",
    "company": "Adaptyv",
@@ -823,6 +887,21 @@
    "skills": [
     "Firmware",
     "Python"
+   ]
+  },
+  {
+   "id": "805e121eee",
+   "title": "Advocaat-medewerker Tech & Data",
+   "company": "VBK",
+   "location": "Utrecht, Utrecht, Nederland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/vbk/advocaat-medewerker-tech-data-utrecht-399383",
+   "source": "Arbeitnow",
+   "posted": "2026-12-12",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
    ]
   },
   {
@@ -901,6 +980,22 @@
    ]
   },
   {
+   "id": "65f08518d5",
+   "title": "Research Engineer, Machine Learning",
+   "company": "Mistral.ai",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/research-engineer-machine-learning-paris-58009",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 46,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "fcf39545ad",
    "title": "Embedded Systems Staff Engineer",
    "company": "Bugcrowd",
@@ -918,14 +1013,44 @@
    ]
   },
   {
-   "id": "3587af8e66",
-   "title": "Go-to-Market Associate (Enterprise AI)",
-   "company": "Spaitial",
+   "id": "4f3f27bd24",
+   "title": "IT Working Student",
+   "company": "Kertos",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/kertos/it-working-student-munich-311968",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
+   ]
+  },
+  {
+   "id": "67feae20a9",
+   "title": "Learning Solution Architect - AI Engineering",
+   "company": "Datacamp",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/datacamp/learning-solution-architect-ai-engineering-297003",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "2f4e8e7ca1",
+   "title": "Solution Architect",
+   "company": "Hawk",
    "location": "London",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/spaitial/go-to-market-associate-enterprise-ai-london-427894",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hawk/solution-architect-london-162386",
    "source": "Arbeitnow",
-   "posted": "2026-12-13",
+   "posted": "2026-12-15",
    "score": 44,
    "cat": "cv",
    "skills": [
@@ -941,36 +1066,6 @@
    "url": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68",
    "source": "Lever · zoox",
    "posted": "2026-11-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
-   ]
-  },
-  {
-   "id": "a91845f837",
-   "title": "Embedded Software Engineer, Validation",
-   "company": "Flyzipline",
-   "location": "Ann Arbor, Michigan, USA; South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-11-25",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "f6150650c9",
-   "title": "Metro Field Engineer",
-   "company": "ChargePoint",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/168090-metro-field-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-08",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1083,21 +1178,6 @@
    ]
   },
   {
-   "id": "69ed936cf8",
-   "title": "Mission Systems Firmware Engineer",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313371007?gh_jid=5313371007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
-   ]
-  },
-  {
    "id": "0a10bac21c",
    "title": "Medior SEO Consultant",
    "company": "Vmlenterprisesolutions",
@@ -1162,12 +1242,28 @@
    ]
   },
   {
-   "id": "402c2bc722",
-   "title": "Product Designer",
-   "company": "Allica Bank",
-   "location": "London Office",
+   "id": "0072a5624a",
+   "title": "Working Student  – EMC/EMI Engineering (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/product-designer-london-431689",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-emc-emi-engineering-gilching-237778",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Linux embarqué",
+    "PCB/Altium"
+   ]
+  },
+  {
+   "id": "178a979be4",
+   "title": "Software Engineer",
+   "company": "JWX",
+   "location": "Eindhoven, North Brabant, Netherlands",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/jwx/software-engineer-eindhoven-126645",
    "source": "Arbeitnow",
    "posted": "2026-12-15",
    "score": 42,
@@ -1192,19 +1288,33 @@
    ]
   },
   {
-   "id": "70a6b4d58f",
-   "title": "Staff Application Security Engineer",
-   "company": "Samsara",
-   "location": "London, England, United Kingdom",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-application-security-engineer-london-70536",
-   "source": "Arbeitnow",
-   "posted": "2026-12-13",
-   "score": 40,
+   "id": "69ed936cf8",
+   "title": "Mission Systems Firmware Engineer, Clearance Eligible",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313371007?gh_jid=5313371007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-15",
+   "score": 42,
    "cat": "fw",
    "skills": [
-    "Firmware",
-    "IoT"
+    "Firmware"
+   ]
+  },
+  {
+   "id": "a91845f837",
+   "title": "Embedded Software Engineer, Validation",
+   "company": "Flyzipline",
+   "location": "Ann Arbor, Michigan, USA; South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-15",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -1224,35 +1334,19 @@
    ]
   },
   {
-   "id": "8b9aa07177",
-   "title": "Senior Embedded Firmware Engineer",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/8042356003?gh_jid=8042356003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-11-25",
-   "score": 36,
-   "cat": "fw",
+   "id": "f181fbb025",
+   "title": "AI Software Engineer – Energy Billing",
+   "company": "enshift AG",
+   "location": "Baar",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/enshift-ag/ai-software-engineer-energy-billing-baar-376006",
+   "source": "Arbeitnow",
+   "posted": "2026-12-15",
+   "score": 40,
+   "cat": "iot",
    "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
-   "id": "c6a8fd4e7d",
-   "title": "Staff Embedded Firmware Engineer",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/8042357003?gh_jid=8042357003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-11-25",
-   "score": 36,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
+    "IoT",
+    "Python"
    ]
   },
   {
@@ -1303,23 +1397,6 @@
    ]
   },
   {
-   "id": "791299afc1",
-   "title": "Senior C++ Firmware Engineer (VNA & Test & Measurement)",
-   "company": "Benchmark",
-   "location": "Almelo, Overijssel, Nederland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/senior-c-firmware-engineer-vna-test-measurement-almelo-330709",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 36,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "C/C++",
-    "Python"
-   ]
-  },
-  {
    "id": "97900ade4c",
    "title": "Director, Onboard Core Software",
    "company": "Motional",
@@ -1328,6 +1405,54 @@
    "url": "https://jobicy.com/jobs/168798-director-onboard-core-software",
    "source": "Jobicy",
    "posted": "2026-12-13",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
+   "id": "f3a37ea0e4",
+   "title": "Senior Embedded Software Engineer (All genders)",
+   "company": "Skdse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-embedded-software-engineer-all-genders-munich-bavaria-437920",
+   "source": "Arbeitnow",
+   "posted": "2026-12-14",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
+   "id": "8b9aa07177",
+   "title": "Senior Embedded Firmware Engineer",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/8042356003?gh_jid=8042356003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-15",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
+   "id": "c6a8fd4e7d",
+   "title": "Staff Embedded Firmware Engineer",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/8042357003?gh_jid=8042357003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-15",
    "score": 36,
    "cat": "fw",
    "skills": [
@@ -1532,21 +1657,6 @@
    ]
   },
   {
-   "id": "093963af72",
-   "title": "Electrical PCB Layout Engineer",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/7810247003?gh_jid=7810247003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-11-25",
-   "score": 30,
-   "cat": "hw",
-   "skills": [
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "8ca2ca2683",
    "title": "Senior/Staff Wireless Systems Engineer",
    "company": "Zoox",
@@ -1623,6 +1733,21 @@
    ]
   },
   {
+   "id": "093963af72",
+   "title": "Electrical PCB Layout Engineer",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/7810247003?gh_jid=7810247003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-15",
+   "score": 30,
+   "cat": "hw",
+   "skills": [
+    "PCB/Altium"
+   ]
+  },
+  {
    "id": "9a76e83d6a",
    "title": "Principal Engineer, Stack",
    "company": "Parallel Wireless",
@@ -1636,38 +1761,6 @@
    "skills": [
     "Embarqué",
     "Docker/Grafana"
-   ]
-  },
-  {
-   "id": "937fe96c09",
-   "title": "Senior Embedded Linux Platform Engineer",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/7819740003?gh_jid=7819740003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-11-25",
-   "score": 26,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Linux embarqué"
-   ]
-  },
-  {
-   "id": "b19b23d32a",
-   "title": "Staff Embedded Linux Platform Engineer",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/8040816003?gh_jid=8040816003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-11-25",
-   "score": 26,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Linux embarqué"
    ]
   },
   {
@@ -1718,6 +1811,38 @@
     "Embarqué",
     "FreeRTOS",
     "IoT",
+    "Linux embarqué"
+   ]
+  },
+  {
+   "id": "937fe96c09",
+   "title": "Senior Embedded Linux Platform Engineer",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/7819740003?gh_jid=7819740003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-15",
+   "score": 26,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Linux embarqué"
+   ]
+  },
+  {
+   "id": "b19b23d32a",
+   "title": "Staff Embedded Linux Platform Engineer",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/8040816003?gh_jid=8040816003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-15",
+   "score": 26,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
     "Linux embarqué"
    ]
   }
