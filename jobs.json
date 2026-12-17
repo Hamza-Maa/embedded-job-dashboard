@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T11:40+00:00",
+ "updated": "2026-12-17T17:20+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 30,
+  "Arbeitnow": 34,
   "Remote OK": 0,
-  "Jobicy": 38,
+  "Jobicy": 39,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -145,6 +145,24 @@
     "Firmware",
     "FreeRTOS",
     "Microcontrôleurs",
+    "C/C++",
+    "Capteurs"
+   ]
+  },
+  {
+   "id": "ed92b9be0f",
+   "title": "Embedded Software Entwickler (m/w/d) > 5 Jahre Erfahrung",
+   "company": "Knowtion GmbH",
+   "location": "Karlsruhe",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/knowtion-gmbh/embedded-software-entwickler-5-jahre-erfahrung-karlsruhe-232577",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 78,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
     "C/C++",
     "Capteurs"
    ]
@@ -402,6 +420,38 @@
    ]
   },
   {
+   "id": "54448adb1f",
+   "title": "Solutions Engineer - Integrations",
+   "company": "Ryftpay",
+   "location": "Manchester",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ryftpay/solutions-engineer-integrations-manchester-18060",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
+   ]
+  },
+  {
+   "id": "890b89d89f",
+   "title": "Observability Architect | France | Remote",
+   "company": "Grafana Labs",
+   "location": "France",
+   "region": "fr",
+   "url": "https://jobicy.com/jobs/169567-observability-architect-france-remote",
+   "source": "Jobicy",
+   "posted": "2026-12-17",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Docker/Grafana"
+   ]
+  },
+  {
    "id": "25279a7113",
    "title": "DevOps Engineer (All genders)",
    "company": "Skdse",
@@ -431,6 +481,22 @@
    "skills": [
     "FPGA/VHDL",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "bb93b40cfc",
+   "title": "Software Engineer, Generalist",
+   "company": "Monumental",
+   "location": "Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/monumental/software-engineer-generalist-amsterdam-21578",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 54,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "Microcontrôleurs"
    ]
   },
   {
@@ -539,14 +605,14 @@
    ]
   },
   {
-   "id": "5e667799eb",
-   "title": "Software Engineer C# / Angular",
-   "company": "GradeMatch",
-   "location": "Noord Limburg, Limburg, Nederland",
+   "id": "78a3acbe11",
+   "title": "Software Engineering Internship Program (Summer 2027)",
+   "company": "Roku",
+   "location": "Cambridge",
    "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/software-engineer-c-angular-noord-limburg-66759",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/roku/software-engineering-internship-program-summer-2027-cambridge-289271",
    "source": "Arbeitnow",
-   "posted": "2026-12-16",
+   "posted": "2026-12-17",
    "score": 52,
    "cat": "fw",
    "skills": [
@@ -554,12 +620,12 @@
    ]
   },
   {
-   "id": "76b645c6e8",
-   "title": "Customer Value Partner, Enterprise",
-   "company": "Multiverse",
-   "location": "London",
+   "id": "4a1480d6e3",
+   "title": "AI Engineering Internship Program (Summer 2027)",
+   "company": "Roku",
+   "location": "Cambridge",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/multiverse/customer-value-partner-enterprise-london-163318",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/roku/ai-engineering-internship-program-summer-2027-cambridge-129685",
    "source": "Arbeitnow",
    "posted": "2026-12-17",
    "score": 52,
@@ -597,6 +663,21 @@
    "skills": [
     "Embarqué",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "76b645c6e8",
+   "title": "Customer Value Partner, Enterprise",
+   "company": "Multiverse",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/multiverse/customer-value-partner-enterprise-london-163318",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -747,37 +828,6 @@
    ]
   },
   {
-   "id": "3f1cdaaf42",
-   "title": "MLE, Data Enrichment",
-   "company": "Wayve",
-   "location": "London, United Kingdom",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/mle-data-enrichment-london-383359",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17",
-   "score": 48,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV",
-    "Python"
-   ]
-  },
-  {
-   "id": "83f4c88ac3",
-   "title": "Graduate HR Generalist - APAC",
-   "company": "Canonical",
-   "location": "APAC",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/150371-graduate-hr-generalist-apac",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 46,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
    "id": "d908c3bd4d",
    "title": "Finance & Billing Support Specialist",
    "company": "Samsara",
@@ -808,14 +858,14 @@
    ]
   },
   {
-   "id": "ac3be69737",
-   "title": "Hardware Test Engineer",
-   "company": "Optics11",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/optics11/hardware-test-engineer-amsterdam-202059",
+   "id": "8ad3b9ac1b",
+   "title": "Machine Learning Engineer for AI Engines",
+   "company": "Qonto",
+   "location": "Paris, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/machine-learning-engineer-for-ai-engines-paris-498538",
    "source": "Arbeitnow",
-   "posted": "2026-12-16",
+   "posted": "2026-12-17",
    "score": 46,
    "cat": "fw",
    "skills": [
@@ -1085,6 +1135,36 @@
    ]
   },
   {
+   "id": "587fdc07af",
+   "title": "SAP EWM Berater:in (m/w/d)",
+   "company": "NASS GmbH",
+   "location": "Hanover",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/nass-gmbh/sap-ewm-beraterin-hanover-318356",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "4695f3f04e",
+   "title": "Software Engineer, Agentic AI",
+   "company": "Roku",
+   "location": "Manchester",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/roku/software-engineer-agentic-ai-manchester-123520",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "a6b7db7b36",
    "title": "Forward Deployed Engineer",
    "company": "Harness: Open Positions & Job Opportunities",
@@ -1116,19 +1196,19 @@
    ]
   },
   {
-   "id": "c2d52d2f22",
-   "title": "Machine Learning Specialist",
-   "company": "Growy Group BV",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "id": "25916a3dd7",
+   "title": "Staff Software Engineer, Cloud Platform",
+   "company": "Samsara",
+   "location": "UK",
    "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/growy-group-bv/machine-learning-specialist-amsterdam-323421",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
+   "url": "https://jobicy.com/jobs/169660-staff-software-engineer-cloud-platform",
+   "source": "Jobicy",
+   "posted": "2026-12-17",
    "score": 40,
-   "cat": "cv",
+   "cat": "fw",
    "skills": [
-    "Capteurs",
-    "Vision/OpenCV"
+    "Firmware",
+    "IoT"
    ]
   },
   {
@@ -1145,23 +1225,6 @@
    "skills": [
     "Vision/OpenCV",
     "Python"
-   ]
-  },
-  {
-   "id": "d34efca1b7",
-   "title": "Strategy & Capture Director, Connected Warfare - Europe",
-   "company": "Andurilindustries",
-   "location": "Amsterdam",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/andurilindustries/strategy-capture-director-connected-warfare-europe-amsterdam-443220",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 38,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "Capteurs",
-    "Vision/OpenCV"
    ]
   },
   {
@@ -1375,6 +1438,21 @@
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320698007?gh_jid=5320698007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-14",
+   "score": 34,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "05992c50b8",
+   "title": "Enterprise BDR",
+   "company": "Ultralytics",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ultralytics/enterprise-bdr-london-111472",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
    "score": 34,
    "cat": "cv",
    "skills": [
@@ -1671,24 +1749,6 @@
    ]
   },
   {
-   "id": "1e743df674",
-   "title": "Embedded Devices Software Solution Sales Director (Japan)",
-   "company": "Canonical",
-   "location": "Japan",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/155089-embedded-devices-software-solution-sales-director-japan",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 26,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "FreeRTOS",
-    "IoT",
-    "Linux embarqué"
-   ]
-  },
-  {
    "id": "937fe96c09",
    "title": "Senior Embedded Linux Platform Engineer",
    "company": "Flyzipline",
@@ -1718,6 +1778,23 @@
    "skills": [
     "Embarqué",
     "Linux embarqué"
+   ]
+  },
+  {
+   "id": "c86782eb09",
+   "title": "Mid-Market Sales Engineer",
+   "company": "Samsara",
+   "location": "UK",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/169650-mid-market-sales-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-17",
+   "score": 26,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "Capteurs",
+    "Vision/OpenCV"
    ]
   }
  ]
