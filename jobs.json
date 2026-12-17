@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T23:26+00:00",
+ "updated": "2026-12-17T11:40+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 37,
-  "Remote OK": 2,
-  "Jobicy": 39,
+  "Arbeitnow": 30,
+  "Remote OK": 0,
+  "Jobicy": 38,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -15,26 +15,6 @@
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
-  {
-   "id": "620d5feb45",
-   "title": "IoT Engineer",
-   "company": "SkyCell AG",
-   "location": "Basel, Basel-Stadt, Switzerland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/skycell-ag/iot-engineer-basel-51932",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "FreeRTOS",
-    "C/C++",
-    "BLE Mesh",
-    "IoT"
-   ]
-  },
   {
    "id": "d83c91a088",
    "title": "Embedded & Desktop Linux Systems Engineer - Optimisation",
@@ -96,26 +76,6 @@
    ]
   },
   {
-   "id": "b42be1780b",
-   "title": "Ingénieur Mécatronique (F/H)",
-   "company": "Kickmaker",
-   "location": "Lyon",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/kickmaker/ingenieur-mecatronique-f-h-lyon-289451",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 94,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "STM32",
-    "Microcontrôleurs",
-    "Linux embarqué",
-    "Python",
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "9000051476",
    "title": "Embedded Linux Consultant - Japan",
    "company": "Canonical",
@@ -150,6 +110,23 @@
     "C/C++",
     "Python",
     "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "f043f8c08b",
+   "title": "Software Engineering Internship - London",
+   "company": "Samsara",
+   "location": "Bolton, England, United Kingdom",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/software-engineering-internship-london-bolton-423691",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 82,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "IoT",
+    "Edge AI"
    ]
   },
   {
@@ -188,24 +165,6 @@
     "IoT",
     "Python",
     "Flutter"
-   ]
-  },
-  {
-   "id": "664ca134ee",
-   "title": "Software Engineer - Perception (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/software-engineer-perception-gilching-181887",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 76,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs",
-    "Vision/OpenCV",
-    "Python"
    ]
   },
   {
@@ -327,22 +286,6 @@
    ]
   },
   {
-   "id": "c11807f63b",
-   "title": "Ingénieur Vérification & Validation (F/H)",
-   "company": "Kickmaker",
-   "location": "Lyon",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/kickmaker/ingenieur-verification-validation-f-h-lyon-454630",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 62,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "3e221dd7cd",
    "title": "Softwareentwickler Embedded Systeme (m/w/d)",
    "company": "cigus GmbH",
@@ -360,39 +303,38 @@
    ]
   },
   {
-   "id": "df61191cd7",
-   "title": "Engineering Manager Embedded",
-   "company": "Qwello.eu",
-   "location": "Munich, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/qwelloeu/engineering-manager-embedded-munich-bavaria-223404",
+   "id": "c0c9b6711f",
+   "title": "ArduPlane Engineer",
+   "company": "Alta Ares",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/arduplane-engineer-paris-258027",
    "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 60,
+   "posted": "2026-12-17",
+   "score": 62,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "Firmware",
-    "C/C++",
-    "Linux embarqué",
+    "Capteurs",
     "Python"
    ]
   },
   {
-   "id": "b654053dbd",
-   "title": "Senior Firmware Engineer (m/f/d)",
-   "company": "Qant",
-   "location": "Stuttgart",
+   "id": "25ebd6a16d",
+   "title": "Embedded Staff Engineer",
+   "company": "Priva",
+   "location": "De Lier, Zuid-Holland, Netherlands",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/qant/senior-firmware-engineer-stuttgart-330125",
+   "url": "https://www.arbeitnow.nl/jobs/companies/priva/embedded-staff-engineer-de-lier-102553",
    "source": "Arbeitnow",
-   "posted": "2026-12-15",
+   "posted": "2026-12-17",
    "score": 60,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "Firmware",
-    "FreeRTOS"
+    "C/C++",
+    "IoT",
+    "Linux embarqué"
    ]
   },
   {
@@ -409,23 +351,6 @@
    "skills": [
     "Firmware",
     "Capteurs"
-   ]
-  },
-  {
-   "id": "122b185d4b",
-   "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
-   "company": "Canonical",
-   "location": "APAC",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/150365-go-golang-software-engineer-developer-tooling-and-containers",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 58,
-   "cat": "iot",
-   "skills": [
-    "C/C++",
-    "IoT",
-    "Python"
    ]
   },
   {
@@ -493,18 +418,19 @@
    ]
   },
   {
-   "id": "00a7c743be",
-   "title": "VP of Design",
-   "company": "Proton",
-   "location": "Geneva, London, England, United Kingdom",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/proton/vp-of-design-geneva-london-england-united-kingdom-475201",
+   "id": "256da584e5",
+   "title": "Applied Scientist - Chip Design / Semiconductor",
+   "company": "Mistral.ai",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-chip-design-semiconductor-paris-270074",
    "source": "Arbeitnow",
-   "posted": "2026-12-11",
-   "score": 52,
-   "cat": "fw",
+   "posted": "2026-12-17",
+   "score": 54,
+   "cat": "hw",
    "skills": [
-    "Embarqué"
+    "FPGA/VHDL",
+    "PCB/Altium"
    ]
   },
   {
@@ -613,21 +539,6 @@
    ]
   },
   {
-   "id": "c949832260",
-   "title": "Engineering - Internal AI Transformation",
-   "company": "Elevenlabs",
-   "location": "United Kingdom",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/engineering-internal-ai-transformation-united-kingdom-425636",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "5e667799eb",
    "title": "Software Engineer C# / Angular",
    "company": "GradeMatch",
@@ -640,6 +551,52 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
+   ]
+  },
+  {
+   "id": "76b645c6e8",
+   "title": "Customer Value Partner, Enterprise",
+   "company": "Multiverse",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/multiverse/customer-value-partner-enterprise-london-163318",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "81843a9917",
+   "title": "Compensation & Benefits Expert",
+   "company": "Pennylane SAS",
+   "location": "All France (remote)",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/compensation-benefits-expert-paris-440056",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "4edecb5edc",
+   "title": "Responsable centre de compétences Hardware (F/H)",
+   "company": "HEMERIA",
+   "location": "Toulouse, Occitanie, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/responsable-centre-de-competences-hardware-f-h-toulouse-29444",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "PCB/Altium"
    ]
   },
   {
@@ -689,22 +646,6 @@
     "Embarqué",
     "Firmware",
     "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "f2d7d2483e",
-   "title": "Software Engineer - Python - Container Images",
-   "company": "Canonical",
-   "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/150364-software-engineer-python-container-images",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 50,
-   "cat": "iot",
-   "skills": [
-    "IoT",
-    "Python"
    ]
   },
   {
@@ -790,24 +731,6 @@
    ]
   },
   {
-   "id": "b38f2318ee",
-   "title": "Senior Linux Engineer (m/f/d)",
-   "company": "Qant",
-   "location": "Stuttgart",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/qant/senior-linux-engineer-stuttgart-365833",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 48,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Linux embarqué",
-    "Python"
-   ]
-  },
-  {
    "id": "0b53c4eea4",
    "title": "Responsable Métrologie – Transport de Biologie H/F/X",
    "company": "TopChrono",
@@ -821,6 +744,22 @@
    "skills": [
     "Embarqué",
     "Capteurs"
+   ]
+  },
+  {
+   "id": "3f1cdaaf42",
+   "title": "MLE, Data Enrichment",
+   "company": "Wayve",
+   "location": "London, United Kingdom",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/mle-data-enrichment-london-383359",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 48,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV",
+    "Python"
    ]
   },
   {
@@ -869,22 +808,6 @@
    ]
   },
   {
-   "id": "6ef4bac187",
-   "title": "Product Analyst",
-   "company": "Motorway",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/product-analyst-london-343311",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 46,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Python"
-   ]
-  },
-  {
    "id": "ac3be69737",
    "title": "Hardware Test Engineer",
    "company": "Optics11",
@@ -901,18 +824,18 @@
    ]
   },
   {
-   "id": "45f8b69d45",
-   "title": "Customer Solutions Engineer",
-   "company": "Payter B.V.",
-   "location": "Rotterdam, Zuid-Holland, Nederland",
+   "id": "464e5dd48e",
+   "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
+   "company": "Canonical",
+   "location": "APAC",
    "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/payter-bv/customer-solutions-engineer-rotterdam-209867",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
+   "url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore",
+   "source": "Jobicy",
+   "posted": "2026-12-17",
    "score": 46,
    "cat": "iot",
    "skills": [
-    "BLE Mesh"
+    "IoT"
    ]
   },
   {
@@ -933,35 +856,18 @@
    ]
   },
   {
-   "id": "4f3f27bd24",
-   "title": "IT Working Student",
-   "company": "Kertos",
-   "location": "Munich",
+   "id": "9cc69f2a88",
+   "title": "Product Management (Data) - Part-time (Temporary, up to 6 months)",
+   "company": "Vesper",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/kertos/it-working-student-munich-311968",
+   "url": "https://www.arbeitnow.nl/jobs/companies/vesper/product-management-data-part-time-temporary-up-to-6-months-amsterdam-136003",
    "source": "Arbeitnow",
-   "posted": "2026-12-15",
+   "posted": "2026-12-17",
    "score": 44,
    "cat": "cv",
    "skills": [
     "Edge AI"
-   ]
-  },
-  {
-   "id": "7021a4062b",
-   "title": "Manufacturing Test Engineer",
-   "company": "Andurilindustries",
-   "location": "Sydney, Australia",
-   "region": "world",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/manufacturing-test-engineer-sydney-australia-144043",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 44,
-   "cat": "cv",
-   "skills": [
-    "Capteurs",
-    "Vision/OpenCV",
-    "Python"
    ]
   },
   {
@@ -1104,37 +1010,6 @@
    ]
   },
   {
-   "id": "0072a5624a",
-   "title": "Working Student  – EMC/EMI Engineering (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/working-student-emc-emi-engineering-gilching-237778",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Linux embarqué",
-    "PCB/Altium"
-   ]
-  },
-  {
-   "id": "178a979be4",
-   "title": "Software Engineer",
-   "company": "JWX",
-   "location": "Eindhoven, North Brabant, Netherlands",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/jwx/software-engineer-eindhoven-126645",
-   "source": "Arbeitnow",
-   "posted": "2026-12-15",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "69ed936cf8",
    "title": "Mission Systems Firmware Engineer, Clearance Eligible",
    "company": "Andurilindustries",
@@ -1210,19 +1085,18 @@
    ]
   },
   {
-   "id": "7d117d33d0",
-   "title": "Project Manager - Ubuntu Embedded Systems",
-   "company": "Canonical",
-   "location": "APAC",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/150373-project-manager-ubuntu-embedded-systems",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 40,
+   "id": "a6b7db7b36",
+   "title": "Forward Deployed Engineer",
+   "company": "Harness: Open Positions & Job Opportunities",
+   "location": "Paris, Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/harness-open-positions-job-opportunities/forward-deployed-engineer-paris-paris-391380",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 42,
    "cat": "fw",
    "skills": [
-    "Embarqué",
-    "IoT"
+    "Embarqué"
    ]
   },
   {
@@ -1239,22 +1113,6 @@
    "skills": [
     "IoT",
     "Python"
-   ]
-  },
-  {
-   "id": "aeeacb4ec4",
-   "title": "Staff Application Security Engineer",
-   "company": "Samsara",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-application-security-engineer-258323",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 40,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "IoT"
    ]
   },
   {
@@ -1304,21 +1162,6 @@
     "BLE Mesh",
     "Capteurs",
     "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "23efc1218b",
-   "title": "Enterprise Architect - Cloud Solutions",
-   "company": "Coalfire",
-   "location": "US Only",
-   "region": "world",
-   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
-   "source": "Remote OK",
-   "posted": "2026-12-10",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
    ]
   },
   {
@@ -1402,34 +1245,35 @@
    ]
   },
   {
-   "id": "824f2d4564",
-   "title": "Product Security Lead",
-   "company": "M Kopa",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/m-kopa/product-security-lead-london-440963",
+   "id": "5cabdd204c",
+   "title": "Engineering Director - Software",
+   "company": "Alta Ares",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/engineering-director-software-paris-62632",
    "source": "Arbeitnow",
-   "posted": "2026-12-16",
+   "posted": "2026-12-17",
    "score": 36,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "Firmware"
+    "C/C++",
+    "Python"
    ]
   },
   {
-   "id": "81ef428e07",
-   "title": "Real Estate & Property Law Specialist",
-   "company": "Turing Enterprise Inc.",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://remoteOK.com/remote-jobs/remote-real-estate-property-law-specialist-turing-enterprise-inc-1138846",
-   "source": "Remote OK",
-   "posted": "2026-12-10",
-   "score": 34,
-   "cat": "cv",
+   "id": "0077c2caaf",
+   "title": "Group Financial Controller",
+   "company": "Canonical",
+   "location": "EMEA,  UK",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/146021-group-financial-controller",
+   "source": "Jobicy",
+   "posted": "2026-12-17",
+   "score": 36,
+   "cat": "iot",
    "skills": [
-    "Edge AI"
+    "IoT"
    ]
   },
   {
@@ -1448,12 +1292,12 @@
    ]
   },
   {
-   "id": "c091ce1e85",
+   "id": "e85bd2b5bb",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-11",
    "score": 34,
@@ -1520,21 +1364,6 @@
    "cat": "cv",
    "skills": [
     "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "216fc7ca61",
-   "title": "Digital Verification Engineer",
-   "company": "Kandou Ai",
-   "location": "Saint-Sulpice",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/kandou-ai/digital-verification-engineer-saint-sulpice-340996",
-   "source": "Arbeitnow",
-   "posted": "2026-12-12",
-   "score": 34,
-   "cat": "hw",
-   "skills": [
-    "FPGA/VHDL"
    ]
   },
   {
@@ -1680,22 +1509,6 @@
    ]
   },
   {
-   "id": "fd71a93e1f",
-   "title": "Senior Product Manager - Retrieval",
-   "company": "ocadogroup",
-   "location": "Hatfield",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-product-manager-retrieval-hatfield-206692",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 30,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "IoT"
-   ]
-  },
-  {
    "id": "115b853da4",
    "title": "PCB Design Engineer",
    "company": "Andurilindustries",
@@ -1805,6 +1618,23 @@
    "skills": [
     "Firmware",
     "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "a0eb9ea7f2",
+   "title": "Senior Control Systems Engineer",
+   "company": "Cambridge Aerospace",
+   "location": "Cambridge",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/senior-control-systems-engineer-cambridge-141723",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Capteurs"
    ]
   },
   {
