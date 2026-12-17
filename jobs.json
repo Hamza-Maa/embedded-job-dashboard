@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:20+00:00",
+ "updated": "2026-12-17T21:11+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
@@ -11,7 +11,7 @@
   "Greenhouse · skydio": "erreur: HTTPError",
   "Greenhouse · flyzipline": 8,
   "Greenhouse · wiliot": "erreur: HTTPError",
-  "Lever · zoox": 7,
+  "Lever · zoox": 8,
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
@@ -271,22 +271,6 @@
    ]
   },
   {
-   "id": "0a5a1f4796",
-   "title": "Embedded Firmware Engineer",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/7989547003?gh_jid=7989547003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-12-15",
-   "score": 64,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
    "id": "50bedba508",
    "title": "Build Software Engineer",
    "company": "Reliable Robotics Corporation",
@@ -304,20 +288,19 @@
    ]
   },
   {
-   "id": "3e221dd7cd",
-   "title": "Softwareentwickler Embedded Systeme (m/w/d)",
-   "company": "cigus GmbH",
-   "location": "Tettnang, Baden-Württemberg, Deutschland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/softwareentwickler-embedded-systeme-tettnang-373151",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 62,
+   "id": "0a5a1f4796",
+   "title": "Embedded Firmware Engineer",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/7989547003?gh_jid=7989547003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-17",
+   "score": 64,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "FreeRTOS",
-    "Capteurs"
+    "Firmware"
    ]
   },
   {
@@ -369,22 +352,6 @@
    "skills": [
     "Firmware",
     "Capteurs"
-   ]
-  },
-  {
-   "id": "143340e7e4",
-   "title": "Embedded Software Test Development Engineer (w/m/d)",
-   "company": "cigus GmbH",
-   "location": "Oberkochen, Baden-Württemberg, Deutschland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/embedded-software-test-development-engineer-oberkochen-176214",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Python"
    ]
   },
   {
@@ -449,6 +416,24 @@
    "skills": [
     "Embarqué",
     "Docker/Grafana"
+   ]
+  },
+  {
+   "id": "2affccda98",
+   "title": "Senior/Staff Embedded Software Engineer",
+   "company": "Zoox",
+   "location": "Foster City, CA",
+   "region": "world",
+   "url": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4",
+   "source": "Lever · zoox",
+   "posted": "2026-12-17",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "Capteurs",
+    "FPGA/VHDL"
    ]
   },
   {
@@ -590,21 +575,6 @@
    ]
   },
   {
-   "id": "e158420c3d",
-   "title": "Firmware Engineer Intern (Summer 2027) ",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-12-15",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
-   ]
-  },
-  {
    "id": "78a3acbe11",
    "title": "Software Engineering Internship Program (Summer 2027)",
    "company": "Roku",
@@ -678,6 +648,21 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
+   ]
+  },
+  {
+   "id": "e158420c3d",
+   "title": "Firmware Engineer Intern (Summer 2027) ",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-17",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
    ]
   },
   {
@@ -1075,21 +1060,6 @@
    ]
   },
   {
-   "id": "a91845f837",
-   "title": "Embedded Software Engineer, Validation",
-   "company": "Flyzipline",
-   "location": "Ann Arbor, Michigan, USA; South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-12-15",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "4dc97eb9af",
    "title": "Solutions Architect, CustomerLake",
    "company": "databricks",
@@ -1135,18 +1105,34 @@
    ]
   },
   {
-   "id": "587fdc07af",
-   "title": "SAP EWM Berater:in (m/w/d)",
-   "company": "NASS GmbH",
-   "location": "Hanover",
+   "id": "60940b608e",
+   "title": "Product Owner",
+   "company": "Apollo",
+   "location": "London",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/nass-gmbh/sap-ewm-beraterin-hanover-318356",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/apollo/product-owner-london-68746",
    "source": "Arbeitnow",
    "posted": "2026-12-17",
    "score": 42,
    "cat": "fw",
    "skills": [
     "Embarqué"
+   ]
+  },
+  {
+   "id": "3cd3c5855e",
+   "title": "OT SIEM Engineer (Microsoft Sentinel)",
+   "company": "Cypher Consulting Europe",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cypher-consulting-europe/ot-siem-engineer-microsoft-sentinel-london-300351",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 42,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "Capteurs"
    ]
   },
   {
@@ -1165,6 +1151,21 @@
    ]
   },
   {
+   "id": "587fdc07af",
+   "title": "SAP EWM Berater:in (m/w/d)",
+   "company": "NASS GmbH",
+   "location": "Hanover",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/nass-gmbh/sap-ewm-beraterin-hanover-318356",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "a6b7db7b36",
    "title": "Forward Deployed Engineer",
    "company": "Harness: Open Positions & Job Opportunities",
@@ -1172,6 +1173,21 @@
    "region": "fr",
    "url": "https://www.arbeitnow.fr/jobs/companies/harness-open-positions-job-opportunities/forward-deployed-engineer-paris-paris-391380",
    "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "a91845f837",
+   "title": "Embedded Software Engineer, Validation",
+   "company": "Flyzipline",
+   "location": "Ann Arbor, Michigan, USA; South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
+   "source": "Greenhouse · flyzipline",
    "posted": "2026-12-17",
    "score": 42,
    "cat": "fw",
@@ -1276,38 +1292,6 @@
    ]
   },
   {
-   "id": "8b9aa07177",
-   "title": "Senior Embedded Firmware Engineer",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/8042356003?gh_jid=8042356003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-12-15",
-   "score": 36,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
-   "id": "c6a8fd4e7d",
-   "title": "Staff Embedded Firmware Engineer",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/8042357003?gh_jid=8042357003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-12-15",
-   "score": 36,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
    "id": "5cabdd204c",
    "title": "Engineering Director - Software",
    "company": "Alta Ares",
@@ -1337,6 +1321,38 @@
    "cat": "iot",
    "skills": [
     "IoT"
+   ]
+  },
+  {
+   "id": "8b9aa07177",
+   "title": "Senior Embedded Firmware Engineer",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/8042356003?gh_jid=8042356003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-17",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
+   "id": "c6a8fd4e7d",
+   "title": "Staff Embedded Firmware Engineer",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/8042357003?gh_jid=8042357003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-17",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
    ]
   },
   {
@@ -1555,21 +1571,6 @@
    ]
   },
   {
-   "id": "093963af72",
-   "title": "Electrical PCB Layout Engineer",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/7810247003?gh_jid=7810247003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-12-15",
-   "score": 30,
-   "cat": "hw",
-   "skills": [
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "dcba25d928",
    "title": "Data Governance Lead (H/F)",
    "company": "Getlink",
@@ -1595,6 +1596,21 @@
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329419007?gh_jid=5329419007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-16",
+   "score": 30,
+   "cat": "hw",
+   "skills": [
+    "PCB/Altium"
+   ]
+  },
+  {
+   "id": "093963af72",
+   "title": "Electrical PCB Layout Engineer",
+   "company": "Flyzipline",
+   "location": "South San Francisco, California, USA",
+   "region": "world",
+   "url": "https://www.zipline.com/open-roles/7810247003?gh_jid=7810247003",
+   "source": "Greenhouse · flyzipline",
+   "posted": "2026-12-17",
    "score": 30,
    "cat": "hw",
    "skills": [
@@ -1749,6 +1765,23 @@
    ]
   },
   {
+   "id": "c86782eb09",
+   "title": "Mid-Market Sales Engineer",
+   "company": "Samsara",
+   "location": "UK",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/169650-mid-market-sales-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-17",
+   "score": 26,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "Capteurs",
+    "Vision/OpenCV"
+   ]
+  },
+  {
    "id": "937fe96c09",
    "title": "Senior Embedded Linux Platform Engineer",
    "company": "Flyzipline",
@@ -1756,7 +1789,7 @@
    "region": "world",
    "url": "https://www.zipline.com/open-roles/7819740003?gh_jid=7819740003",
    "source": "Greenhouse · flyzipline",
-   "posted": "2026-12-15",
+   "posted": "2026-12-17",
    "score": 26,
    "cat": "fw",
    "skills": [
@@ -1772,29 +1805,12 @@
    "region": "world",
    "url": "https://www.zipline.com/open-roles/8040816003?gh_jid=8040816003",
    "source": "Greenhouse · flyzipline",
-   "posted": "2026-12-15",
+   "posted": "2026-12-17",
    "score": 26,
    "cat": "fw",
    "skills": [
     "Embarqué",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "c86782eb09",
-   "title": "Mid-Market Sales Engineer",
-   "company": "Samsara",
-   "location": "UK",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/169650-mid-market-sales-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-17",
-   "score": 26,
-   "cat": "iot",
-   "skills": [
-    "IoT",
-    "Capteurs",
-    "Vision/OpenCV"
    ]
   }
  ]
