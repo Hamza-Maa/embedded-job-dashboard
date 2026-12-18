@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-17T21:11+00:00",
+ "updated": "2026-12-18T11:18+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 34,
+  "Arbeitnow": 47,
   "Remote OK": 0,
-  "Jobicy": 39,
+  "Jobicy": 40,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
   "Greenhouse · flyzipline": 8,
   "Greenhouse · wiliot": "erreur: HTTPError",
-  "Lever · zoox": 8,
+  "Lever · zoox": 7,
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
@@ -33,26 +33,6 @@
     "IoT",
     "Docker/Grafana",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "ff50aa7814",
-   "title": "IoT Embedded Systems Engineer",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Bern, Berne, Switzerland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-280446",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "STM32",
-    "Microcontrôleurs",
-    "BLE Mesh",
-    "IoT"
    ]
   },
   {
@@ -113,20 +93,58 @@
    ]
   },
   {
-   "id": "f043f8c08b",
-   "title": "Software Engineering Internship - London",
-   "company": "Samsara",
-   "location": "Bolton, England, United Kingdom",
+   "id": "3ed8de2c4a",
+   "title": "Software Engineering Intern – Infotainment HMI Systems (April - September 2027)",
+   "company": "Rivianvw.tech",
+   "location": "Berlin",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/software-engineering-internship-london-bolton-423691",
+   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineering-intern-infotainment-hmi-systems-april-september-2027-berlin-300433",
    "source": "Arbeitnow",
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
+   "score": 84,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Microcontrôleurs",
+    "C/C++",
+    "Linux embarqué"
+   ]
+  },
+  {
+   "id": "788f0e21c8",
+   "title": "Field Application Engineer - AI Software & Hardware",
+   "company": "tenstorrent",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/tenstorrent/field-application-engineer-ai-software-hardware-munich-391967",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 84,
+   "cat": "cv",
+   "skills": [
+    "Embarqué",
+    "Vision/OpenCV",
+    "Edge AI",
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "f8116516fe",
+   "title": "Software Integration Engineer",
+   "company": "PlusAI",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/162959-software-integration-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-18",
    "score": 82,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "IoT",
-    "Edge AI"
+    "Microcontrôleurs",
+    "C/C++",
+    "Capteurs",
+    "Python"
    ]
   },
   {
@@ -147,6 +165,25 @@
     "Microcontrôleurs",
     "C/C++",
     "Capteurs"
+   ]
+  },
+  {
+   "id": "0a70547c3d",
+   "title": "Electrical Engineer",
+   "company": "Enactintelligence",
+   "location": "Zürich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/enactintelligence/electrical-engineer-zurich-175035",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 80,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Capteurs",
+    "FPGA/VHDL",
+    "PCB/Altium"
    ]
   },
   {
@@ -186,6 +223,24 @@
    ]
   },
   {
+   "id": "7bffcd41a9",
+   "title": "Software Engineering Intern – Build & Developer Infrastructure (April - September 2027)",
+   "company": "Rivianvw.tech",
+   "location": "Berlin",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineering-intern-build-developer-infrastructure-april-september-2027-berlin-114120",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 76,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Linux embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "0c0fcf6fad",
    "title": "Doctorant",
    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES",
@@ -219,6 +274,77 @@
     "Embarqué",
     "Capteurs",
     "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "832a09ce02",
+   "title": "Modelling Engineer",
+   "company": "Fractile",
+   "location": "London, UK",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/fractile/modelling-engineer-london-9134",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 72,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++"
+   ]
+  },
+  {
+   "id": "2d58b5b937",
+   "title": "Software Integration Engineering Intern (April 2027 - September 2027)",
+   "company": "Rivianvw.tech",
+   "location": "Berlin",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-integration-engineering-intern-april-2027-september-2027-berlin-407593",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 68,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Docker/Grafana",
+    "Python"
+   ]
+  },
+  {
+   "id": "d5a035a239",
+   "title": "DevXP Intern (April - September 2027)",
+   "company": "Rivianvw.tech",
+   "location": "Berlin",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/devxp-intern-april-september-2027-berlin-8244",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 68,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "C/C++",
+    "Docker/Grafana",
+    "Python"
+   ]
+  },
+  {
+   "id": "135b742259",
+   "title": "Software Verification Engineer",
+   "company": "Quest Defense Systems &#038; Solutions, Inc.",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/162734-software-verification-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-18",
+   "score": 66,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FreeRTOS",
+    "Capteurs",
+    "Python"
    ]
   },
   {
@@ -321,6 +447,42 @@
    ]
   },
   {
+   "id": "55cdd9d706",
+   "title": "Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)",
+   "company": "Skydio",
+   "location": "Zurich, Switzerland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/skydio/autonomy-engineer-intern-simulation-robotics-2027-zurich-98157",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 62,
+   "cat": "cv",
+   "skills": [
+    "C/C++",
+    "Capteurs",
+    "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
+   "id": "42a9375d03",
+   "title": "Senior Systems Software Engineer",
+   "company": "Fractile",
+   "location": "London, UK",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/fractile/senior-systems-software-engineer-london-64371",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 62,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "FreeRTOS",
+    "Linux embarqué"
+   ]
+  },
+  {
    "id": "25ebd6a16d",
    "title": "Embedded Staff Engineer",
    "company": "Priva",
@@ -336,38 +498,6 @@
     "C/C++",
     "IoT",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "d0ad7bb109",
-   "title": "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
-   "company": "Zoox",
-   "location": "Foster City, CA",
-   "region": "world",
-   "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
-   "source": "Lever · zoox",
-   "posted": "2026-11-02",
-   "score": 58,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "Capteurs"
-   ]
-  },
-  {
-   "id": "daeae85766",
-   "title": "Observability Architect | France | Remote",
-   "company": "grafanalabs",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.fr/jobs/companies/grafanalabs/observability-architect-france-remote-305120",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Docker/Grafana"
    ]
   },
   {
@@ -437,22 +567,6 @@
    ]
   },
   {
-   "id": "25279a7113",
-   "title": "DevOps Engineer (All genders)",
-   "company": "Skdse",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/skdse/devops-engineer-all-genders-berlin-496169",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 54,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "Microcontrôleurs"
-   ]
-  },
-  {
    "id": "256da584e5",
    "title": "Applied Scientist - Chip Design / Semiconductor",
    "company": "Mistral.ai",
@@ -515,21 +629,6 @@
    ]
   },
   {
-   "id": "ba7c539306",
-   "title": "Software Engineer - Spark (APAC)",
-   "company": "Supabase",
-   "location": "APAC",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "a5da8e912b",
    "title": "Customer Solutions Engineer",
    "company": "Popl Co",
@@ -575,36 +674,6 @@
    ]
   },
   {
-   "id": "78a3acbe11",
-   "title": "Software Engineering Internship Program (Summer 2027)",
-   "company": "Roku",
-   "location": "Cambridge",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/roku/software-engineering-internship-program-summer-2027-cambridge-289271",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "4a1480d6e3",
-   "title": "AI Engineering Internship Program (Summer 2027)",
-   "company": "Roku",
-   "location": "Cambridge",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/roku/ai-engineering-internship-program-summer-2027-cambridge-129685",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "81843a9917",
    "title": "Compensation & Benefits Expert",
    "company": "Pennylane SAS",
@@ -636,12 +705,27 @@
    ]
   },
   {
-   "id": "76b645c6e8",
-   "title": "Customer Value Partner, Enterprise",
-   "company": "Multiverse",
-   "location": "London",
+   "id": "78a3acbe11",
+   "title": "Software Engineering Internship Program (Summer 2027)",
+   "company": "Roku",
+   "location": "Cambridge",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/multiverse/customer-value-partner-enterprise-london-163318",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/roku/software-engineering-internship-program-summer-2027-cambridge-289271",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "4a1480d6e3",
+   "title": "AI Engineering Internship Program (Summer 2027)",
+   "company": "Roku",
+   "location": "Cambridge",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/roku/ai-engineering-internship-program-summer-2027-cambridge-129685",
    "source": "Arbeitnow",
    "posted": "2026-12-17",
    "score": 52,
@@ -663,6 +747,21 @@
    "cat": "fw",
    "skills": [
     "Firmware"
+   ]
+  },
+  {
+   "id": "c4b33f3028",
+   "title": "Stage : Chargé(e) missions IA",
+   "company": "Sogeclair",
+   "location": "Toulouse, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/sogeclair/stage-chargee-missions-ia-toulouse-320408",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -797,19 +896,67 @@
    ]
   },
   {
-   "id": "0b53c4eea4",
-   "title": "Responsable Métrologie – Transport de Biologie H/F/X",
-   "company": "TopChrono",
-   "location": "Saint Ouen, Île-de-France, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/topchrono/responsable-metrologie-transport-de-biologie-saint-ouen-422505",
+   "id": "d766869162",
+   "title": "PhD Research Intern",
+   "company": "Niantic Spatial",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-research-intern-london-76973",
    "source": "Arbeitnow",
-   "posted": "2026-12-16",
+   "posted": "2026-12-18",
    "score": 48,
-   "cat": "fw",
+   "cat": "cv",
    "skills": [
-    "Embarqué",
-    "Capteurs"
+    "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
+   "id": "2666f2ddc3",
+   "title": "PhD Reconstruction Research Intern",
+   "company": "Niantic Spatial",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-reconstruction-research-intern-london-130157",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 48,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
+   "id": "bd91ec30c6",
+   "title": "PhD Localization Research Intern",
+   "company": "Niantic Spatial",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-localization-research-intern-london-64255",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 48,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
+   "id": "e8ef9c22e6",
+   "title": "PhD R&D Semantics Intern",
+   "company": "Niantic Spatial",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-rd-semantics-intern-london-118965",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 48,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV",
+    "Python"
    ]
   },
   {
@@ -899,6 +1046,36 @@
    "url": "https://www.arbeitnow.nl/jobs/companies/vesper/product-management-data-part-time-temporary-up-to-6-months-amsterdam-136003",
    "source": "Arbeitnow",
    "posted": "2026-12-17",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
+   ]
+  },
+  {
+   "id": "3777e4bfdd",
+   "title": "Associate",
+   "company": "Faculty",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/associate-london-359747",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
+   ]
+  },
+  {
+   "id": "91a109c63d",
+   "title": "AI deployment engineer (UK)",
+   "company": "Writer",
+   "location": "London, UK",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/writer/ai-deployment-engineer-uk-london-171914",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
    "score": 44,
    "cat": "cv",
    "skills": [
@@ -1011,25 +1188,6 @@
    ]
   },
   {
-   "id": "d554a3106d",
-   "title": "Senior Mechatronics Engineer",
-   "company": "Loki",
-   "location": "Zürich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/loki/senior-mechatronics-engineer-zurich-180506",
-   "source": "Arbeitnow",
-   "posted": "2026-12-14",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "C/C++",
-    "Capteurs",
-    "Python",
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "cc3c98b350",
    "title": "Software Engineer - Turso",
    "company": "Supabase",
@@ -1060,12 +1218,12 @@
    ]
   },
   {
-   "id": "4dc97eb9af",
+   "id": "7151ce7ccb",
    "title": "Solutions Architect, CustomerLake",
    "company": "databricks",
-   "location": "Berlin; Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-customerlake-berlin-munich-388409",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/databricks/solutions-architect-customerlake-paris-491846",
    "source": "Arbeitnow",
    "posted": "2026-12-16",
    "score": 42,
@@ -1098,6 +1256,51 @@
    "url": "https://jobicy.com/jobs/155391-site-reliability-engineer-4",
    "source": "Jobicy",
    "posted": "2026-12-16",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "587fdc07af",
+   "title": "SAP EWM Berater:in (m/w/d)",
+   "company": "NASS GmbH",
+   "location": "Hanover",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/nass-gmbh/sap-ewm-beraterin-hanover-318356",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "e111d67894",
+   "title": "Country Launcher",
+   "company": "Ramp",
+   "location": "London, UK",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ramp/country-launcher-london-284332",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "a6b7db7b36",
+   "title": "Forward Deployed Engineer",
+   "company": "Harness: Open Positions & Job Opportunities",
+   "location": "Paris, Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/harness-open-positions-job-opportunities/forward-deployed-engineer-paris-paris-391380",
+   "source": "Arbeitnow",
+   "posted": "2026-12-17",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1151,36 +1354,6 @@
    ]
   },
   {
-   "id": "587fdc07af",
-   "title": "SAP EWM Berater:in (m/w/d)",
-   "company": "NASS GmbH",
-   "location": "Hanover",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/nass-gmbh/sap-ewm-beraterin-hanover-318356",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "a6b7db7b36",
-   "title": "Forward Deployed Engineer",
-   "company": "Harness: Open Positions & Job Opportunities",
-   "location": "Paris, Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/harness-open-positions-job-opportunities/forward-deployed-engineer-paris-paris-391380",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "a91845f837",
    "title": "Embedded Software Engineer, Validation",
    "company": "Flyzipline",
@@ -1189,6 +1362,66 @@
    "url": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
    "source": "Greenhouse · flyzipline",
    "posted": "2026-12-17",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "5d0dc7850c",
+   "title": "Responsable d'équipe commerciale sédentaire (H/F)",
+   "company": "Auto1Group",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/responsable-dequipe-commerciale-sedentaire-h-f-460688",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "57c3aef79f",
+   "title": "Operations analyst - SIPP",
+   "company": "Seccl",
+   "location": "Edinburgh",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/operations-analyst-sipp-edinburgh-160459",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "4a8ddfe427",
+   "title": "Customer success analyst",
+   "company": "Seccl",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/customer-success-analyst-london-93131",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "695eb977b5",
+   "title": "Customer Solutions Engineer – Payments",
+   "company": "Zuora",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/149199-customer-solutions-engineer-payments",
+   "source": "Jobicy",
+   "posted": "2026-12-18",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1225,22 +1458,6 @@
    "skills": [
     "Firmware",
     "IoT"
-   ]
-  },
-  {
-   "id": "12a97a22f4",
-   "title": "Data Scientist",
-   "company": "Uncovr",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/uncovr/data-scientist-paris-446765",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 38,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV",
-    "Python"
    ]
   },
   {
@@ -1371,12 +1588,12 @@
    ]
   },
   {
-   "id": "e85bd2b5bb",
+   "id": "c091ce1e85",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-11",
    "score": 34,
@@ -1461,18 +1678,34 @@
    ]
   },
   {
-   "id": "05992c50b8",
-   "title": "Enterprise BDR",
-   "company": "Ultralytics",
-   "location": "London",
+   "id": "d500db0612",
+   "title": "Full-Stack Engineer (AI-Native) (m/f/d)",
+   "company": "ZAUBAR",
+   "location": "Berlin",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ultralytics/enterprise-bdr-london-111472",
+   "url": "https://www.arbeitnow.com/jobs/companies/zaubar/senior-full-stack-engineer-ai-native-berlin-141111",
    "source": "Arbeitnow",
    "posted": "2026-12-17",
    "score": 34,
    "cat": "cv",
    "skills": [
     "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "de438bb743",
+   "title": "Quality Manager - Manufacturing Operations",
+   "company": "Fractile",
+   "location": "London, UK",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/fractile/quality-manager-manufacturing-operations-london-491858",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 34,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "PCB/Altium"
    ]
   },
   {
@@ -1568,23 +1801,6 @@
    "cat": "hw",
    "skills": [
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "dcba25d928",
-   "title": "Data Governance Lead (H/F)",
-   "company": "Getlink",
-   "location": "Coquelles, Hauts-de-France, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/getlink/data-governance-lead-h-f-coquelles-479840",
-   "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 30,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "IoT",
-    "Capteurs"
    ]
   },
   {
@@ -1715,20 +1931,35 @@
    ]
   },
   {
-   "id": "a0eb9ea7f2",
-   "title": "Senior Control Systems Engineer",
-   "company": "Cambridge Aerospace",
-   "location": "Cambridge",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cambridge-aerospace/senior-control-systems-engineer-cambridge-141723",
+   "id": "49f18be40b",
+   "title": "Senior Observability Architect | Germany | Remote",
+   "company": "grafanalabs",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/grafanalabs/senior-observability-architect-germany-remote-371648",
    "source": "Arbeitnow",
-   "posted": "2026-12-17",
+   "posted": "2026-12-18",
    "score": 28,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "C/C++",
-    "Capteurs"
+    "Docker/Grafana"
+   ]
+  },
+  {
+   "id": "15bb2f5a4a",
+   "title": "Senior Observability Architect | UK | Remote",
+   "company": "grafanalabs",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/grafanalabs/senior-observability-architect-uk-remote-438132",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Docker/Grafana"
    ]
   },
   {
@@ -1745,23 +1976,6 @@
    "skills": [
     "Embarqué",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "261b870eee",
-   "title": "Principal Software Engineer - Remote Vehicle Assistance",
-   "company": "Motional",
-   "location": "Singapore",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/168721-principal-software-engineer-remote-vehicle-assistance",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 26,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Python"
    ]
   },
   {
