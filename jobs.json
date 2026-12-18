@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-18T16:56+00:00",
+ "updated": "2026-12-18T21:08+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 44,
+  "Arbeitnow": 48,
   "Remote OK": 0,
-  "Jobicy": 36,
+  "Jobicy": 34,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
   "Greenhouse · flyzipline": 8,
   "Greenhouse · wiliot": "erreur: HTTPError",
-  "Lever · zoox": 7,
+  "Lever · zoox": 8,
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
@@ -245,24 +245,6 @@
    ]
   },
   {
-   "id": "ed92b9be0f",
-   "title": "Embedded Software Entwickler (m/w/d) > 5 Jahre Erfahrung",
-   "company": "Knowtion GmbH",
-   "location": "Karlsruhe",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/knowtion-gmbh/embedded-software-entwickler-5-jahre-erfahrung-karlsruhe-232577",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17",
-   "score": 78,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
-    "Capteurs"
-   ]
-  },
-  {
    "id": "032a11a4ba",
    "title": "Junior Ubuntu Software Engineer",
    "company": "Canonical",
@@ -278,6 +260,24 @@
     "IoT",
     "Python",
     "Flutter"
+   ]
+  },
+  {
+   "id": "7116906c37",
+   "title": "Softwareentwickler Embedded Systems (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Dresden",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-6891",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 76,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Python"
    ]
   },
   {
@@ -469,23 +469,6 @@
    ]
   },
   {
-   "id": "6558ae6f03",
-   "title": "Embedded Software Engineer – Flight Management System (FMS)",
-   "company": "Quest Defense Systems &#038; Solutions, Inc.",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/161966-embedded-software-engineer-flight-management-system-fms",
-   "source": "Jobicy",
-   "posted": "2026-12-14",
-   "score": 64,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Python"
-   ]
-  },
-  {
    "id": "50bedba508",
    "title": "Build Software Engineer",
    "company": "Reliable Robotics Corporation",
@@ -537,7 +520,7 @@
   },
   {
    "id": "fd0493f672",
-   "title": "Head of Product Security (a)",
+   "title": "Head of Industrial Product Security (a)",
    "company": "cyberunity AG",
    "location": "Zürich",
    "region": "eu",
@@ -689,6 +672,23 @@
    ]
   },
   {
+   "id": "63f806f8dd",
+   "title": "Forward Deployed Engineer, Applied AI",
+   "company": "Se3",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/se3/forward-deployed-engineer-applied-ai-munich-47196",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 54,
+   "cat": "cv",
+   "skills": [
+    "Capteurs",
+    "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
    "id": "1bba737ba6",
    "title": "2027 Firmware Engineer Intern",
    "company": "Andurilindustries",
@@ -795,6 +795,21 @@
    ]
   },
   {
+   "id": "5c8e45791f",
+   "title": "Responsable Méthodes & Amélioration continue H/F",
+   "company": "Lowit",
+   "location": "Lyon",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/lowit/responsable-methodes-amelioration-continue-h-f-lyon-23508",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "c4b33f3028",
    "title": "Stage : Chargé(e) missions IA",
    "company": "Sogeclair",
@@ -889,6 +904,22 @@
    "skills": [
     "Embarqué",
     "C/C++"
+   ]
+  },
+  {
+   "id": "7587681f88",
+   "title": "UI/UX Software Engineer",
+   "company": "Se3",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/se3/ui-ux-software-engineer-munich-86585",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 50,
+   "cat": "cv",
+   "skills": [
+    "Capteurs",
+    "Vision/OpenCV"
    ]
   },
   {
@@ -1005,21 +1036,6 @@
    ]
   },
   {
-   "id": "d908c3bd4d",
-   "title": "Finance & Billing Support Specialist",
-   "company": "Samsara",
-   "location": "Mexico",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/169051-finance-billing-support-specialist",
-   "source": "Jobicy",
-   "posted": "2026-12-14",
-   "score": 46,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
    "id": "8ad3b9ac1b",
    "title": "Machine Learning Engineer for AI Engines",
    "company": "Qonto",
@@ -1048,6 +1064,22 @@
    "cat": "iot",
    "skills": [
     "IoT"
+   ]
+  },
+  {
+   "id": "e3833bb5dc",
+   "title": "Werkstudent Softwareentwicklung (w/m/d) - Startup für sichere KI",
+   "company": "Edgeless Systems GmbH",
+   "location": "Bochum",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/edgeless-systems-gmbh/werkstudent-softwareentwicklung-startup-fur-sichere-ki-bochum-441478",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 46,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "Python"
    ]
   },
   {
@@ -1083,6 +1115,36 @@
    ]
   },
   {
+   "id": "dce7ef8048",
+   "title": "Graduate ASIC Physical Design Engineer",
+   "company": "Optiverus",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/graduate-asic-physical-design-engineer-london-424212",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 44,
+   "cat": "hw",
+   "skills": [
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "7e9d5d11db",
+   "title": "Graduate ASIC Front-End Design Engineer",
+   "company": "Optiverus",
+   "location": "Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/graduate-asic-front-end-design-engineer-amsterdam-368147",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 44,
+   "cat": "hw",
+   "skills": [
+    "FPGA/VHDL"
+   ]
+  },
+  {
    "id": "3777e4bfdd",
    "title": "Associate",
    "company": "Faculty",
@@ -1110,6 +1172,22 @@
    "cat": "cv",
    "skills": [
     "Edge AI"
+   ]
+  },
+  {
+   "id": "e5bcef3596",
+   "title": "Chassis Structures Engineer",
+   "company": "Zoox",
+   "location": "Foster City, CA",
+   "region": "world",
+   "url": "https://jobs.lever.co/zoox/41551642-a9ed-40d3-b537-9751f2038153",
+   "source": "Lever · zoox",
+   "posted": "2026-12-18",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV",
+    "PCB/Altium"
    ]
   },
   {
@@ -1263,21 +1341,6 @@
    ]
   },
   {
-   "id": "587fdc07af",
-   "title": "SAP EWM Berater:in (m/w/d)",
-   "company": "NASS GmbH",
-   "location": "Hanover",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/nass-gmbh/sap-ewm-beraterin-hanover-318356",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "a6b7db7b36",
    "title": "Forward Deployed Engineer",
    "company": "Harness: Open Positions & Job Opportunities",
@@ -1314,36 +1377,6 @@
    "location": "Remote",
    "region": "remote",
    "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/responsable-dequipe-commerciale-sedentaire-h-f-460688",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "57c3aef79f",
-   "title": "Operations analyst - SIPP",
-   "company": "Seccl",
-   "location": "Edinburgh",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/operations-analyst-sipp-edinburgh-160459",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "4a8ddfe427",
-   "title": "Customer success analyst",
-   "company": "Seccl",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/customer-success-analyst-london-93131",
    "source": "Arbeitnow",
    "posted": "2026-12-18",
    "score": 42,
@@ -1397,6 +1430,38 @@
    "skills": [
     "Firmware",
     "IoT"
+   ]
+  },
+  {
+   "id": "b9930b3ee4",
+   "title": "UAV / Robotics Integration Field Engineer - Hardware",
+   "company": "Se3",
+   "location": "Undisclosed test site 35km from Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/se3/uav-robotics-integration-field-engineer-hardware-erding-269358",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 40,
+   "cat": "cv",
+   "skills": [
+    "Capteurs",
+    "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "669434b012",
+   "title": "Robotics & Calibration Engineer",
+   "company": "CDDS AG",
+   "location": "Zürich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 40,
+   "cat": "cv",
+   "skills": [
+    "Capteurs",
+    "Vision/OpenCV"
    ]
   },
   {
@@ -1610,21 +1675,6 @@
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320698007?gh_jid=5320698007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-14",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "d500db0612",
-   "title": "Full-Stack Engineer (AI-Native) (m/f/d)",
-   "company": "ZAUBAR",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/zaubar/senior-full-stack-engineer-ai-native-berlin-141111",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17",
    "score": 34,
    "cat": "cv",
    "skills": [
