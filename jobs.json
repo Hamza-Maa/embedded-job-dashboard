@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T16:03+00:00",
+ "updated": "2026-12-19T20:15+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 45,
+  "Arbeitnow": 46,
   "Remote OK": 0,
   "Jobicy": 37,
   "Greenhouse · samsara": 0,
@@ -73,6 +73,26 @@
     "Microcontrôleurs",
     "BLE Mesh",
     "IoT"
+   ]
+  },
+  {
+   "id": "e05924a57c",
+   "title": "Instrumentation Development Embedded Engineer",
+   "company": "Proxima Fusion GmbH",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/instrumentation-development-embedded-engineer-munich-458897",
+   "source": "Arbeitnow",
+   "posted": "2026-12-19",
+   "score": 96,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Capteurs",
+    "Python",
+    "FPGA/VHDL"
    ]
   },
   {
@@ -166,24 +186,6 @@
     "Microcontrôleurs",
     "C/C++",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "788f0e21c8",
-   "title": "Field Application Engineer - AI Software & Hardware",
-   "company": "tenstorrent",
-   "location": "Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/tenstorrent/field-application-engineer-ai-software-hardware-munich-391967",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 84,
-   "cat": "cv",
-   "skills": [
-    "Embarqué",
-    "Vision/OpenCV",
-    "Edge AI",
-    "FPGA/VHDL"
    ]
   },
   {
@@ -983,6 +985,22 @@
    ]
   },
   {
+   "id": "a9a639b8fb",
+   "title": "AI Infrastructure Engineer",
+   "company": "Delos Data",
+   "location": "Cambridge",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/delos-data/ai-infrastructure-engineer-cambridge-431201",
+   "source": "Arbeitnow",
+   "posted": "2026-12-19",
+   "score": 46,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "c1d5fb284b",
    "title": "Field Scoping Specialist",
    "company": "Motive",
@@ -1104,22 +1122,6 @@
    ]
   },
   {
-   "id": "487809b0dd",
-   "title": "Graduate Validation Engineer",
-   "company": "Cirrus",
-   "location": "Edinburgh, Scotland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/graduate-validation-engineer-edinburgh-scotland-495817",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 44,
-   "cat": "hw",
-   "skills": [
-    "Python",
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "5c1c66fb99",
    "title": "Research Engineer,  Robotics",
    "company": "Mistral.ai",
@@ -1134,6 +1136,22 @@
     "Capteurs",
     "Vision/OpenCV",
     "Python"
+   ]
+  },
+  {
+   "id": "487809b0dd",
+   "title": "Graduate Validation Engineer",
+   "company": "Cirrus",
+   "location": "Edinburgh, Scotland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/graduate-validation-engineer-edinburgh-scotland-495817",
+   "source": "Arbeitnow",
+   "posted": "2026-12-19",
+   "score": 44,
+   "cat": "hw",
+   "skills": [
+    "Python",
+    "PCB/Altium"
    ]
   },
   {
