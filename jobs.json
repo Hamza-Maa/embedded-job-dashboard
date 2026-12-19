@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T10:46+00:00",
+ "updated": "2026-12-19T16:03+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 43,
+  "Arbeitnow": 45,
   "Remote OK": 0,
-  "Jobicy": 34,
+  "Jobicy": 37,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -620,6 +620,22 @@
    ]
   },
   {
+   "id": "11bc64ea39",
+   "title": "AI Deployment Strategist - Mexico",
+   "company": "Axion",
+   "location": "Mexico",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170016-ai-deployment-strategist-mexico",
+   "source": "Jobicy",
+   "posted": "2026-12-19",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Edge AI"
+   ]
+  },
+  {
    "id": "bb93b40cfc",
    "title": "Software Engineer, Generalist",
    "company": "Monumental",
@@ -967,6 +983,21 @@
    ]
   },
   {
+   "id": "c1d5fb284b",
+   "title": "Field Scoping Specialist",
+   "company": "Motive",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169988-field-scoping-specialist",
+   "source": "Jobicy",
+   "posted": "2026-12-19",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
    "id": "a6d142e919",
    "title": "Technical & Reporting Accountant",
    "company": "Canonical",
@@ -1073,6 +1104,22 @@
    ]
   },
   {
+   "id": "487809b0dd",
+   "title": "Graduate Validation Engineer",
+   "company": "Cirrus",
+   "location": "Edinburgh, Scotland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/graduate-validation-engineer-edinburgh-scotland-495817",
+   "source": "Arbeitnow",
+   "posted": "2026-12-19",
+   "score": 44,
+   "cat": "hw",
+   "skills": [
+    "Python",
+    "PCB/Altium"
+   ]
+  },
+  {
    "id": "5c1c66fb99",
    "title": "Research Engineer,  Robotics",
    "company": "Mistral.ai",
@@ -1087,22 +1134,6 @@
     "Capteurs",
     "Vision/OpenCV",
     "Python"
-   ]
-  },
-  {
-   "id": "487809b0dd",
-   "title": "Graduate Validation Engineer",
-   "company": "Cirrus",
-   "location": "Edinburgh, Scotland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/graduate-validation-engineer-edinburgh-scotland-495817",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 44,
-   "cat": "hw",
-   "skills": [
-    "Python",
-    "PCB/Altium"
    ]
   },
   {
@@ -1301,6 +1332,23 @@
    ]
   },
   {
+   "id": "9c6d30b5ec",
+   "title": "Senior Firmware Engineer II (AI Native)",
+   "company": "Life360",
+   "location": "Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/169996-senior-firmware-engineer-ii-ai-native",
+   "source": "Jobicy",
+   "posted": "2026-12-19",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "Capteurs"
+   ]
+  },
+  {
    "id": "25916a3dd7",
    "title": "Staff Software Engineer, Cloud Platform",
    "company": "Samsara",
@@ -1346,6 +1394,22 @@
    "skills": [
     "Capteurs",
     "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "28c89a867e",
+   "title": "ML Engineer",
+   "company": "Epicgames",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/ml-engineer-london-131855",
+   "source": "Arbeitnow",
+   "posted": "2026-12-19",
+   "score": 38,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV",
+    "Python"
    ]
   },
   {
@@ -1805,6 +1869,22 @@
    ]
   },
   {
+   "id": "ce23e53077",
+   "title": "Senior Observability Architect | Germany | Remote",
+   "company": "grafanalabs",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.nl/jobs/companies/grafanalabs/senior-observability-architect-germany-remote-150235",
+   "source": "Arbeitnow",
+   "posted": "2026-12-18",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Docker/Grafana"
+   ]
+  },
+  {
    "id": "5aa5f5b651",
    "title": "Principal Silicon Logical Design Engineer",
    "company": "Graphcore",
@@ -1821,19 +1901,19 @@
    ]
   },
   {
-   "id": "ce23e53077",
-   "title": "Senior Observability Architect | Germany | Remote",
-   "company": "grafanalabs",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.nl/jobs/companies/grafanalabs/senior-observability-architect-germany-remote-150235",
+   "id": "aa575e7fb1",
+   "title": "Senior AI Engineer",
+   "company": "Rivia",
+   "location": "Zurich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/rivia/senior-ai-engineer-zurich-100860",
    "source": "Arbeitnow",
-   "posted": "2026-12-18",
+   "posted": "2026-12-19",
    "score": 28,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "Docker/Grafana"
+    "Edge AI"
    ]
   },
   {
