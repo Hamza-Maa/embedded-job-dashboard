@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T16:20+00:00",
+ "updated": "2026-12-20T20:34+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
   "Arbeitnow": 37,
   "Remote OK": 0,
-  "Jobicy": 32,
+  "Jobicy": 33,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -92,25 +92,6 @@
     "C/C++",
     "Python",
     "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "20cf72777e",
-   "title": "(Junior) Radar Software Engineer for Drone Systems (m/w/d)",
-   "company": "Alpineeagle",
-   "location": "Karlsruhe, Baden-Württemberg, München, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/junior-radar-software-engineer-for-drone-systems-karlsruhe-baden-wurttemberg-munchen-bavaria-196663",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 84,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Capteurs",
-    "Edge AI",
-    "Python"
    ]
   },
   {
@@ -204,23 +185,6 @@
     "Embarqué",
     "Capteurs",
     "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "71d6831311",
-   "title": "Working Student Mechanical Engineering - Drone Defense (m/w/d)",
-   "company": "Alpineeagle",
-   "location": "Karlsruhe, Baden-Württemberg",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/working-student-mechanical-engineering-drone-defense-karlsruhe-baden-wurttemberg-436129",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 70,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs",
-    "Linux embarqué"
    ]
   },
   {
@@ -596,6 +560,37 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
+   ]
+  },
+  {
+   "id": "0ba56583f9",
+   "title": "Software Engineer - Physical Reasoning",
+   "company": "Flink",
+   "location": "Zürich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-physical-reasoning-zurich-245519",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20",
+   "score": 52,
+   "cat": "cv",
+   "skills": [
+    "C/C++",
+    "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "586e25bd7f",
+   "title": "Physical Security Systems Administrator",
+   "company": "Bogaard Group International",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170188-physical-security-systems-administrator",
+   "source": "Jobicy",
+   "posted": "2026-12-20",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
    ]
   },
   {
@@ -1330,6 +1325,22 @@
     "Embarqué",
     "FreeRTOS",
     "C/C++"
+   ]
+  },
+  {
+   "id": "b68d3828c3",
+   "title": "Product Test Engineer",
+   "company": "Cirruslogic",
+   "location": "Edinburgh",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cirruslogic/product-test-engineer-edinburgh-273622",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20",
+   "score": 36,
+   "cat": "hw",
+   "skills": [
+    "Capteurs",
+    "PCB/Altium"
    ]
   },
   {
