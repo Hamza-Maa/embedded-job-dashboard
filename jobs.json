@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T10:49+00:00",
+ "updated": "2026-12-20T16:20+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 38,
+  "Arbeitnow": 37,
   "Remote OK": 0,
-  "Jobicy": 34,
+  "Jobicy": 32,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -92,25 +92,6 @@
     "C/C++",
     "Python",
     "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "c0168e71c1",
-   "title": "(Junior) Embedded Software Engineer – Platform (m/w/d)",
-   "company": "Alpineeagle",
-   "location": "Karlsruhe, Baden-Württemberg, München, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/junior-embedded-software-engineer-platform-karlsruhe-baden-wurttemberg-munchen-bavaria-338074",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 90,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Linux embarqué",
-    "Edge AI",
-    "Python"
    ]
   },
   {
@@ -650,23 +631,6 @@
    ]
   },
   {
-   "id": "72c4bd715b",
-   "title": "Technical Program Manager - Embedded Software",
-   "company": "EnCharge AI",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/168810-technical-program-manager-embedded-software",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 50,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "FPGA/VHDL"
-   ]
-  },
-  {
    "id": "f40e111058",
    "title": "Lead Embedded Software Verification &Validation Engineer - 50% travel required",
    "company": "Quest Defense Systems &#038; Solutions, Inc.",
@@ -745,6 +709,22 @@
    "skills": [
     "Embarqué",
     "Capteurs"
+   ]
+  },
+  {
+   "id": "ba76da4928",
+   "title": "Co-Founder & CTO | AI & ML Startup",
+   "company": "Founders Factory",
+   "location": "Berlin",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/founders-factory/co-founder-cto-ai-ml-startup-berlin-189973",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20",
+   "score": 48,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV",
+    "Edge AI"
    ]
   },
   {
@@ -1068,21 +1048,6 @@
    ]
   },
   {
-   "id": "98ae751fdc",
-   "title": "Assistant General Counsel – Product",
-   "company": "Payward",
-   "location": "United Kingdom",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/assistant-general-counsel-product-london-397758",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "9c6d30b5ec",
    "title": "Senior Firmware Engineer II (AI Native)",
    "company": "Life360",
@@ -1294,22 +1259,6 @@
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5186084007?gh_jid=5186084007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-11",
-   "score": 36,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
-   "id": "97900ade4c",
-   "title": "Director, Onboard Core Software",
-   "company": "Motional",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/168798-director-onboard-core-software",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
    "score": 36,
    "cat": "fw",
    "skills": [
