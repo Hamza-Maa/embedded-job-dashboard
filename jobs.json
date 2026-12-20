@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T20:15+00:00",
+ "updated": "2026-12-20T10:49+00:00",
  "sample": false,
  "sources": {
-  "Remotive": 0,
-  "Arbeitnow": 46,
+  "Remotive": 1,
+  "Arbeitnow": 38,
   "Remote OK": 0,
-  "Jobicy": 37,
+  "Jobicy": 34,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -15,26 +15,6 @@
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
-  {
-   "id": "d83c91a088",
-   "title": "Embedded & Desktop Linux Systems Engineer - Optimisation",
-   "company": "Canonical",
-   "location": "EMEA,  LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/161660-embedded-desktop-linux-systems-engineer-optimisation-2",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
-    "IoT",
-    "Docker/Grafana",
-    "Linux embarqué"
-   ]
-  },
   {
    "id": "258084061e",
    "title": "Embedded Software Engineer - Real-Time Systems",
@@ -96,24 +76,6 @@
    ]
   },
   {
-   "id": "9000051476",
-   "title": "Embedded Linux Consultant - Japan",
-   "company": "Canonical",
-   "location": "Japan",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/150361-embedded-linux-consultant-japan",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 92,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "IoT",
-    "Linux embarqué"
-   ]
-  },
-  {
    "id": "39036df00d",
    "title": "Embedded Software Engineer - Multicore Platforms & Avionics Networking",
    "company": "Quest Defense Systems &#038; Solutions, Inc.",
@@ -168,24 +130,6 @@
     "Capteurs",
     "Edge AI",
     "Python"
-   ]
-  },
-  {
-   "id": "3ed8de2c4a",
-   "title": "Software Engineering Intern – Infotainment HMI Systems (April - September 2027)",
-   "company": "Rivianvw.tech",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineering-intern-infotainment-hmi-systems-april-september-2027-berlin-300433",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 84,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Microcontrôleurs",
-    "C/C++",
-    "Linux embarqué"
    ]
   },
   {
@@ -247,24 +191,6 @@
    ]
   },
   {
-   "id": "032a11a4ba",
-   "title": "Junior Ubuntu Software Engineer",
-   "company": "Canonical",
-   "location": "EMEA,  LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 76,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "IoT",
-    "Python",
-    "Flutter"
-   ]
-  },
-  {
    "id": "7116906c37",
    "title": "Softwareentwickler Embedded Systems (m/w/d)",
    "company": "MY Humancapital GmbH",
@@ -279,24 +205,6 @@
     "Embarqué",
     "Firmware",
     "C/C++",
-    "Python"
-   ]
-  },
-  {
-   "id": "7bffcd41a9",
-   "title": "Software Engineering Intern – Build & Developer Infrastructure (April - September 2027)",
-   "company": "Rivianvw.tech",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineering-intern-build-developer-infrastructure-april-september-2027-berlin-114120",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 76,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Linux embarqué",
     "Python"
    ]
   },
@@ -348,42 +256,6 @@
    "skills": [
     "Embarqué",
     "BLE Mesh"
-   ]
-  },
-  {
-   "id": "2d58b5b937",
-   "title": "Software Integration Engineering Intern (April 2027 - September 2027)",
-   "company": "Rivianvw.tech",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-integration-engineering-intern-april-2027-september-2027-berlin-407593",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 68,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Docker/Grafana",
-    "Python"
-   ]
-  },
-  {
-   "id": "d5a035a239",
-   "title": "DevXP Intern (April - September 2027)",
-   "company": "Rivianvw.tech",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/devxp-intern-april-september-2027-berlin-8244",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 68,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "C/C++",
-    "Docker/Grafana",
-    "Python"
    ]
   },
   {
@@ -487,23 +359,6 @@
    ]
   },
   {
-   "id": "fd0493f672",
-   "title": "Head of Industrial Product Security (a)",
-   "company": "cyberunity AG",
-   "location": "Zürich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 62,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "IoT"
-   ]
-  },
-  {
    "id": "55cdd9d706",
    "title": "Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)",
    "company": "Skydio",
@@ -519,6 +374,23 @@
     "Capteurs",
     "Vision/OpenCV",
     "Python"
+   ]
+  },
+  {
+   "id": "fd0493f672",
+   "title": "Head of Industrial Product Security (a)",
+   "company": "cyberunity AG",
+   "location": "Zürich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20",
+   "score": 62,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "IoT"
    ]
   },
   {
@@ -606,22 +478,6 @@
    ]
   },
   {
-   "id": "b46618a9c9",
-   "title": "Graduate Validation and Characterization Engineer",
-   "company": "Cirrus",
-   "location": "Edinburgh, Scotland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/graduate-validation-and-characterization-engineer-edinburgh-scotland-158795",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Python"
-   ]
-  },
-  {
    "id": "11bc64ea39",
    "title": "AI Deployment Strategist - Mexico",
    "company": "Axion",
@@ -702,36 +558,6 @@
    ]
   },
   {
-   "id": "52ccd3eede",
-   "title": "Fuse - AI Engineer, People Operations",
-   "company": "Silver.dev",
-   "location": "LATAM",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
-   "source": "Jobicy",
-   "posted": "2026-12-15",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "f5ae3bac65",
-   "title": "Finance Analyst",
-   "company": "Flex",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/169150-finance-analyst",
-   "source": "Jobicy",
-   "posted": "2026-12-15",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "e158420c3d",
    "title": "Firmware Engineer Intern (Summer 2027) ",
    "company": "Flyzipline",
@@ -762,18 +588,18 @@
    ]
   },
   {
-   "id": "c4b33f3028",
-   "title": "Stage : Chargé(e) missions IA",
-   "company": "Sogeclair",
-   "location": "Toulouse, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sogeclair/stage-chargee-missions-ia-toulouse-320408",
+   "id": "88885195e1",
+   "title": "Reliability Engineer",
+   "company": "Wingtra 2",
+   "location": "Zürich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/reliability-engineer-zurich-241832",
    "source": "Arbeitnow",
-   "posted": "2026-12-18",
+   "posted": "2026-12-19",
    "score": 52,
    "cat": "fw",
    "skills": [
-    "Embarqué"
+    "Firmware"
    ]
   },
   {
@@ -789,21 +615,6 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
-   ]
-  },
-  {
-   "id": "88885195e1",
-   "title": "Reliability Engineer",
-   "company": "Wingtra 2",
-   "location": "Zürich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/reliability-engineer-zurich-241832",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
    ]
   },
   {
@@ -921,23 +732,6 @@
    ]
   },
   {
-   "id": "c1e15d3587",
-   "title": "Senior Software Engineer, Embedded",
-   "company": "Flipturn",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/161650-senior-software-engineer-embedded",
-   "source": "Jobicy",
-   "posted": "2026-12-13",
-   "score": 48,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "Linux embarqué"
-   ]
-  },
-  {
    "id": "9f10202312",
    "title": "Software Engineer, Systems Architecture",
    "company": "Valinor Enterprises, Inc.",
@@ -951,21 +745,6 @@
    "skills": [
     "Embarqué",
     "Capteurs"
-   ]
-  },
-  {
-   "id": "464e5dd48e",
-   "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
-   "company": "Canonical",
-   "location": "APAC",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore",
-   "source": "Jobicy",
-   "posted": "2026-12-17",
-   "score": 46,
-   "cat": "iot",
-   "skills": [
-    "IoT"
    ]
   },
   {
@@ -1046,6 +825,21 @@
    ]
   },
   {
+   "id": "2d62c5b8f9",
+   "title": "Accountant",
+   "company": "Canonical",
+   "location": "EMEA",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/155841-accountant-5",
+   "source": "Jobicy",
+   "posted": "2026-12-20",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
    "id": "9cc69f2a88",
    "title": "Product Management (Data) - Part-time (Temporary, up to 6 months)",
    "company": "Vesper",
@@ -1107,21 +901,6 @@
    ]
   },
   {
-   "id": "9faf598c8e",
-   "title": "Talent Acquisition Partner",
-   "company": "Ultralytics",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ultralytics/talent-acquisition-partner-london-459010",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 44,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
-   ]
-  },
-  {
    "id": "5c1c66fb99",
    "title": "Research Engineer,  Robotics",
    "company": "Mistral.ai",
@@ -1139,19 +918,18 @@
    ]
   },
   {
-   "id": "487809b0dd",
-   "title": "Graduate Validation Engineer",
-   "company": "Cirrus",
-   "location": "Edinburgh, Scotland",
+   "id": "9faf598c8e",
+   "title": "Talent Acquisition Partner",
+   "company": "Ultralytics",
+   "location": "London",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/graduate-validation-engineer-edinburgh-scotland-495817",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ultralytics/talent-acquisition-partner-london-459010",
    "source": "Arbeitnow",
    "posted": "2026-12-19",
    "score": 44,
-   "cat": "hw",
+   "cat": "cv",
    "skills": [
-    "Python",
-    "PCB/Altium"
+    "Vision/OpenCV"
    ]
   },
   {
@@ -1260,36 +1038,6 @@
    ]
   },
   {
-   "id": "3881de0f21",
-   "title": "Application Security Engineer - Agents platform",
-   "company": "Elevenlabs",
-   "location": "Ireland,  UK",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/162296-application-security-engineer-agents-platform",
-   "source": "Jobicy",
-   "posted": "2026-12-16",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "ab12addb43",
-   "title": "Site Reliability Engineer",
-   "company": "Supabase",
-   "location": "Anywhere",
-   "region": "remote",
-   "url": "https://jobicy.com/jobs/155391-site-reliability-engineer-4",
-   "source": "Jobicy",
-   "posted": "2026-12-16",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "a91845f837",
    "title": "Embedded Software Engineer, Validation",
    "company": "Flyzipline",
@@ -1298,21 +1046,6 @@
    "url": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
    "source": "Greenhouse · flyzipline",
    "posted": "2026-12-17",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "5d0dc7850c",
-   "title": "Responsable d'équipe commerciale sédentaire (H/F)",
-   "company": "Auto1Group",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.fr/jobs/companies/auto1group/responsable-dequipe-commerciale-sedentaire-h-f-460688",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1367,6 +1100,81 @@
    ]
   },
   {
+   "id": "4ba4c4aace",
+   "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
+   "company": "Nebius",
+   "location": "Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
+   ]
+  },
+  {
+   "id": "589c8229be",
+   "title": "Care Navigator (Community-Based & Field Navigation) - New York",
+   "company": "Mom&#8217;s Meals",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170067-care-navigator-community-based-field-navigation-new-york-2",
+   "source": "Jobicy",
+   "posted": "2026-12-20",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "80d8d1e236",
+   "title": "Forward Deployed Engineer - Software Engineer - Mexico",
+   "company": "Elevenlabs",
+   "location": "Mexico",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/155938-forward-deployed-engineer-software-engineer-mexico",
+   "source": "Jobicy",
+   "posted": "2026-12-20",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "40635366d7",
+   "title": "Forward Deployed Engineer - Software Engineer - Argentina",
+   "company": "Elevenlabs",
+   "location": "Argentina",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/155937-forward-deployed-engineer-software-engineer-argentina",
+   "source": "Jobicy",
+   "posted": "2026-12-20",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "8a376323fc",
+   "title": "Forward Deployed Engineer - Software Engineer - USA",
+   "company": "Elevenlabs",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/155802-forward-deployed-engineer-software-engineer-usa",
+   "source": "Jobicy",
+   "posted": "2026-12-20",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "25916a3dd7",
    "title": "Staff Software Engineer, Cloud Platform",
    "company": "Samsara",
@@ -1412,6 +1220,21 @@
    "skills": [
     "Capteurs",
     "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "7a07d21563",
+   "title": "Hardware Test Engineer (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/hardware-test-engineer-munich-bavaria-330523",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20",
+   "score": 40,
+   "cat": "hw",
+   "skills": [
+    "PCB/Altium"
    ]
   },
   {
@@ -1495,21 +1318,6 @@
    ]
   },
   {
-   "id": "0077c2caaf",
-   "title": "Group Financial Controller",
-   "company": "Canonical",
-   "location": "EMEA,  UK",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/146021-group-financial-controller",
-   "source": "Jobicy",
-   "posted": "2026-12-17",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
    "id": "8b9aa07177",
    "title": "Senior Embedded Firmware Engineer",
    "company": "Flyzipline",
@@ -1573,6 +1381,21 @@
     "Embarqué",
     "FreeRTOS",
     "C/C++"
+   ]
+  },
+  {
+   "id": "2368cdf45e",
+   "title": "Alliances & Channels Leader",
+   "company": "Canonical",
+   "location": "EMEA,  LATAM,  Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/155848-alliances-channels-leader-3",
+   "source": "Jobicy",
+   "posted": "2026-12-20",
+   "score": 36,
+   "cat": "iot",
+   "skills": [
+    "IoT"
    ]
   },
   {
@@ -1681,18 +1504,18 @@
    ]
   },
   {
-   "id": "c3bd251717",
-   "title": "Legal Solutions Engineer UK",
-   "company": "LEGALFLY",
-   "location": "London, Greater London, United Kingdom",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/legalfly/legal-solutions-engineer-uk-london-225816",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
+   "id": "afac634a4b",
+   "title": "Forward Deployed Engineer",
+   "company": "Roboflow",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/155803-forward-deployed-engineer-7",
+   "source": "Jobicy",
+   "posted": "2026-12-20",
    "score": 34,
    "cat": "cv",
    "skills": [
-    "Edge AI"
+    "Vision/OpenCV"
    ]
   },
   {
@@ -1903,22 +1726,6 @@
    ]
   },
   {
-   "id": "5aa5f5b651",
-   "title": "Principal Silicon Logical Design Engineer",
-   "company": "Graphcore",
-   "location": "Bristol; Cambridge",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/principal-silicon-logical-design-engineer-bristol-cambridge-223086",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 28,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "FPGA/VHDL"
-   ]
-  },
-  {
    "id": "aa575e7fb1",
    "title": "Senior AI Engineer",
    "company": "Rivia",
@@ -1997,6 +1804,23 @@
    "skills": [
     "Embarqué",
     "Linux embarqué"
+   ]
+  },
+  {
+   "id": "005f29c985",
+   "title": "Senior React Full-stack Developer",
+   "company": "Lemon.io",
+   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+   "region": "world",
+   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "source": "Remotive",
+   "posted": "2026-12-18",
+   "score": 26,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Python"
    ]
   }
  ]
