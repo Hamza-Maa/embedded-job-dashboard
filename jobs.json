@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T20:28+00:00",
+ "updated": "2026-12-21T23:34+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 32,
+  "Arbeitnow": 34,
   "Remote OK": 0,
   "Jobicy": 30,
   "Greenhouse · samsara": 0,
@@ -707,6 +707,23 @@
    ]
   },
   {
+   "id": "f497cd9488",
+   "title": "Test & Development Engineer",
+   "company": "Halo",
+   "location": "Bristol, UK",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/halo/test-development-engineer-bristol-50831",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Capteurs",
+    "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
    "id": "493789c370",
    "title": "Contract Student Worker  – Firmware Engineer (FW Core System Services)",
    "company": "Zoox",
@@ -1183,12 +1200,12 @@
    ]
   },
   {
-   "id": "c091ce1e85",
+   "id": "e85bd2b5bb",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-11",
    "score": 34,
@@ -1281,6 +1298,21 @@
    "url": "https://jobicy.com/jobs/155803-forward-deployed-engineer-7",
    "source": "Jobicy",
    "posted": "2026-12-20",
+   "score": 34,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "052d2d7b9a",
+   "title": "3D Computer Vision Research Engineer, Geospatial Visual Localization",
+   "company": "Niantic Spatial",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/3d-computer-vision-research-engineer-geospatial-visual-localization-london-14552",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
    "score": 34,
    "cat": "cv",
    "skills": [
