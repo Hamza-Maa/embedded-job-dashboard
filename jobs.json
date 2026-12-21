@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T12:57+00:00",
+ "updated": "2026-12-21T20:28+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 36,
+  "Arbeitnow": 32,
   "Remote OK": 0,
-  "Jobicy": 29,
+  "Jobicy": 30,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -131,6 +131,24 @@
    ]
   },
   {
+   "id": "a579a6f860",
+   "title": "Embedded Engineer",
+   "company": "Aim Solutions",
+   "location": "Headquarter",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/aim-solutions/embedded-engineer-eindhoven-402996",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 78,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Python",
+    "FPGA/VHDL"
+   ]
+  },
+  {
    "id": "d8cf417554",
    "title": "Forward Deployed Engineer",
    "company": "Auterion",
@@ -151,21 +169,21 @@
    ]
   },
   {
-   "id": "a579a6f860",
-   "title": "Embedded Engineer",
-   "company": "Aim Solutions",
-   "location": "Headquarter",
+   "id": "28f3dcd425",
+   "title": "(Senior) Software Engineer - Device Connectivity (Go) (m/f/d)",
+   "company": "1KOMMA5˚",
+   "location": "Berlin",
    "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/aim-solutions/embedded-engineer-eindhoven-402996",
+   "url": "https://www.arbeitnow.com/jobs/companies/1komma50/senior-software-engineer-device-connectivity-go-berlin-228572",
    "source": "Arbeitnow",
    "posted": "2026-12-21",
-   "score": 78,
+   "score": 70,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "C/C++",
-    "Python",
-    "FPGA/VHDL"
+    "Firmware",
+    "IoT",
+    "MQTT"
    ]
   },
   {
@@ -232,23 +250,6 @@
    "skills": [
     "Embarqué",
     "Firmware"
-   ]
-  },
-  {
-   "id": "50bedba508",
-   "title": "Build Software Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/169351-build-software-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-16",
-   "score": 64,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Python"
    ]
   },
   {
@@ -319,24 +320,6 @@
    ]
   },
   {
-   "id": "25ebd6a16d",
-   "title": "Embedded Staff Engineer",
-   "company": "Priva",
-   "location": "De Lier, Zuid-Holland, Netherlands",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/priva/embedded-staff-engineer-de-lier-102553",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17",
-   "score": 60,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "IoT",
-    "Linux embarqué"
-   ]
-  },
-  {
    "id": "7adf1e8c59",
    "title": "Leiter:in Competence Center AI (80–100 %)",
    "company": "cross-ING AG",
@@ -350,22 +333,6 @@
    "skills": [
     "Embarqué",
     "Capteurs"
-   ]
-  },
-  {
-   "id": "890b89d89f",
-   "title": "Observability Architect | France | Remote",
-   "company": "Grafana Labs",
-   "location": "France",
-   "region": "fr",
-   "url": "https://jobicy.com/jobs/169567-observability-architect-france-remote",
-   "source": "Jobicy",
-   "posted": "2026-12-17",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Docker/Grafana"
    ]
   },
   {
@@ -403,6 +370,22 @@
    ]
   },
   {
+   "id": "e4011bcfd9",
+   "title": "Manufacturing Test & Validation Engineer",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/manufacturing-test-validation-engineer-paris-227967",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "bb93b40cfc",
    "title": "Software Engineer, Generalist",
    "company": "Monumental",
@@ -416,23 +399,6 @@
    "skills": [
     "Firmware",
     "Microcontrôleurs"
-   ]
-  },
-  {
-   "id": "63f806f8dd",
-   "title": "Forward Deployed Engineer, Applied AI",
-   "company": "Se3",
-   "location": "Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/se3/forward-deployed-engineer-applied-ai-munich-47196",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 54,
-   "cat": "cv",
-   "skills": [
-    "Capteurs",
-    "Vision/OpenCV",
-    "Python"
    ]
   },
   {
@@ -478,21 +444,6 @@
    "cat": "fw",
    "skills": [
     "Firmware"
-   ]
-  },
-  {
-   "id": "474b6378a5",
-   "title": "Test Engineer für automatisiertes Testing - Digital Key (m/w/d) in Ingolstadt",
-   "company": "Technica Engineering GmbH",
-   "location": "Gaimersheim, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/technica-engineering-gmbh/test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -542,6 +493,21 @@
    ]
   },
   {
+   "id": "4f17d57e33",
+   "title": "Solution Architect - 8295",
+   "company": "Peregrine",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/peregrine/solution-architect-8295-9626",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "3be5cc598f",
    "title": "COO/DG (H/F) DNVB/e-commerce",
    "company": "JOLT",
@@ -549,6 +515,36 @@
    "region": "fr",
    "url": "https://www.arbeitnow.fr/jobs/companies/jolt/coo-dg-h-f-dnvb-e-commerce-toulouse-123597",
    "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "b88a2c707a",
+   "title": "Data Science PhD Intern",
+   "company": "Instacart",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170237-data-science-phd-intern",
+   "source": "Jobicy",
+   "posted": "2026-12-21",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "3ed71fe1a4",
+   "title": "Ads Counsel",
+   "company": "Instacart",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170226-ads-counsel",
+   "source": "Jobicy",
    "posted": "2026-12-21",
    "score": 52,
    "cat": "fw",
@@ -589,38 +585,6 @@
    ]
   },
   {
-   "id": "139ff209f5",
-   "title": "Software Engineer, Mission Systems",
-   "company": "Reliable Robotics Corporation",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/169341-software-engineer-mission-systems",
-   "source": "Jobicy",
-   "posted": "2026-12-16",
-   "score": 50,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++"
-   ]
-  },
-  {
-   "id": "7587681f88",
-   "title": "UI/UX Software Engineer",
-   "company": "Se3",
-   "location": "Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/se3/ui-ux-software-engineer-munich-86585",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 50,
-   "cat": "cv",
-   "skills": [
-    "Capteurs",
-    "Vision/OpenCV"
-   ]
-  },
-  {
    "id": "ba76da4928",
    "title": "Co-Founder & CTO | AI & ML Startup",
    "company": "Founders Factory",
@@ -634,22 +598,6 @@
    "skills": [
     "Vision/OpenCV",
     "Edge AI"
-   ]
-  },
-  {
-   "id": "a9a639b8fb",
-   "title": "AI Infrastructure Engineer",
-   "company": "Delos Data",
-   "location": "Cambridge",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/delos-data/ai-infrastructure-engineer-cambridge-431201",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 46,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Python"
    ]
   },
   {
@@ -710,21 +658,6 @@
    "cat": "iot",
    "skills": [
     "IoT"
-   ]
-  },
-  {
-   "id": "9cc69f2a88",
-   "title": "Product Management (Data) - Part-time (Temporary, up to 6 months)",
-   "company": "Vesper",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/vesper/product-management-data-part-time-temporary-up-to-6-months-amsterdam-136003",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17",
-   "score": 44,
-   "cat": "cv",
-   "skills": [
-    "Edge AI"
    ]
   },
   {
@@ -1016,6 +949,21 @@
    ]
   },
   {
+   "id": "daad2fc7af",
+   "title": "Software Engineer - Wallets",
+   "company": "Rain",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170281-software-engineer-wallets",
+   "source": "Jobicy",
+   "posted": "2026-12-21",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "1d79182e2f",
    "title": "Billing Subject Matter Expert- Support",
    "company": "Elation Health",
@@ -1044,22 +992,6 @@
    "skills": [
     "Firmware",
     "IoT"
-   ]
-  },
-  {
-   "id": "b9930b3ee4",
-   "title": "UAV / Robotics Integration Field Engineer - Hardware",
-   "company": "Se3",
-   "location": "Undisclosed test site 35km from Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/se3/uav-robotics-integration-field-engineer-hardware-erding-269358",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 40,
-   "cat": "cv",
-   "skills": [
-    "Capteurs",
-    "Vision/OpenCV"
    ]
   },
   {
@@ -1187,40 +1119,6 @@
    "skills": [
     "Embarqué",
     "Firmware"
-   ]
-  },
-  {
-   "id": "632704ee81",
-   "title": "Senior Software Engineer",
-   "company": "Keyfactorinc",
-   "location": "Aachen",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/keyfactorinc/senior-software-engineer-aachen-492743",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 36,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Python"
-   ]
-  },
-  {
-   "id": "bedcf76ef4",
-   "title": "Senior BMS Software Engineer (all genders)",
-   "company": "væridion",
-   "location": "Munich HQ",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-bms-software-engineer-all-genders-munich-89627",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 36,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "FreeRTOS",
-    "C/C++"
    ]
   },
   {
@@ -1390,12 +1288,12 @@
    ]
   },
   {
-   "id": "b934a98605",
-   "title": "Business Development Representative - German Speaking (all genders)",
-   "company": "Kertos",
-   "location": "Munich",
+   "id": "8dcf5a1438",
+   "title": "Site Reliability Engineer",
+   "company": "Deepl",
+   "location": "London",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/kertos/business-development-representative-german-speaking-all-genders-munich-169422",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/deepl/site-reliability-engineer-london-318547",
    "source": "Arbeitnow",
    "posted": "2026-12-21",
    "score": 34,
@@ -1422,21 +1320,18 @@
    ]
   },
   {
-   "id": "a3c86ee649",
-   "title": "Sr. Software Integration and Test Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/169354-sr-software-integration-and-test-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-16",
-   "score": 32,
-   "cat": "fw",
+   "id": "b934a98605",
+   "title": "Business Development Representative - German Speaking (all genders)",
+   "company": "Kertos",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/kertos/business-development-representative-german-speaking-all-genders-munich-169422",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 34,
+   "cat": "cv",
    "skills": [
-    "Embarqué",
-    "C/C++",
-    "Capteurs",
-    "Python"
+    "Edge AI"
    ]
   },
   {
@@ -1532,23 +1427,6 @@
    ]
   },
   {
-   "id": "323ed962c8",
-   "title": "Sr. Flight Software Engineer",
-   "company": "Reliable Robotics Corporation",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/169344-sr-flight-software-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-16",
-   "score": 28,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Capteurs"
-   ]
-  },
-  {
    "id": "d04675c0b6",
    "title": "Sr. FPGA Engineer, Certification",
    "company": "Reliable Robotics Corporation",
@@ -1610,6 +1488,70 @@
    "skills": [
     "Embarqué",
     "Edge AI"
+   ]
+  },
+  {
+   "id": "7d87ae2d3b",
+   "title": "Lead Data Scientist H/F",
+   "company": "Volta Medical",
+   "location": "Marseille",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/volta-medical/lead-data-scientist-h-f-marseille-256267",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Edge AI"
+   ]
+  },
+  {
+   "id": "0b3a39f8fa",
+   "title": "Senior Observability Architect | UK | Remote",
+   "company": "Grafana Labs",
+   "location": "UK",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/170267-senior-observability-architect-uk-remote",
+   "source": "Jobicy",
+   "posted": "2026-12-21",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Docker/Grafana"
+   ]
+  },
+  {
+   "id": "32e2bdce46",
+   "title": "Senior Observability Architect | Netherlands | Remote",
+   "company": "Grafana Labs",
+   "location": "Netherlands",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/170264-senior-observability-architect-netherlands-remote",
+   "source": "Jobicy",
+   "posted": "2026-12-21",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Docker/Grafana"
+   ]
+  },
+  {
+   "id": "b3427190b8",
+   "title": "Senior Observability Architect | Germany | Remote",
+   "company": "Grafana Labs",
+   "location": "Germany",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/170260-senior-observability-architect-germany-remote",
+   "source": "Jobicy",
+   "posted": "2026-12-21",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Docker/Grafana"
    ]
   },
   {
