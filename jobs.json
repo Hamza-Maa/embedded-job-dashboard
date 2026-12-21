@@ -1,40 +1,20 @@
 {
- "updated": "2026-12-20T20:34+00:00",
+ "updated": "2026-12-21T12:57+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 37,
+  "Arbeitnow": 36,
   "Remote OK": 0,
-  "Jobicy": 33,
+  "Jobicy": 29,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
   "Greenhouse · flyzipline": 8,
   "Greenhouse · wiliot": "erreur: HTTPError",
-  "Lever · zoox": 8,
+  "Lever · zoox": 7,
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
-  {
-   "id": "258084061e",
-   "title": "Embedded Software Engineer - Real-Time Systems",
-   "company": "Quest Defense Systems &#038; Solutions, Inc.",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/161970-embedded-software-engineer-real-time-systems",
-   "source": "Jobicy",
-   "posted": "2026-12-14",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "FreeRTOS",
-    "C/C++",
-    "Python",
-    "FPGA/VHDL"
-   ]
-  },
   {
    "id": "d2d9544467",
    "title": "IoT Embedded Systems Engineer",
@@ -76,25 +56,6 @@
    ]
   },
   {
-   "id": "39036df00d",
-   "title": "Embedded Software Engineer - Multicore Platforms & Avionics Networking",
-   "company": "Quest Defense Systems &#038; Solutions, Inc.",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/161968-embedded-software-engineer-multicore-platforms-avionics-networking",
-   "source": "Jobicy",
-   "posted": "2026-12-14",
-   "score": 90,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
-    "Python",
-    "FPGA/VHDL"
-   ]
-  },
-  {
    "id": "f8116516fe",
    "title": "Software Integration Engineer",
    "company": "PlusAI",
@@ -111,6 +72,23 @@
     "C/C++",
     "Capteurs",
     "Python"
+   ]
+  },
+  {
+   "id": "85a7f60edc",
+   "title": "Field Hardware Engineer",
+   "company": "Geotab",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/163564-field-hardware-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-21",
+   "score": 82,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "IoT",
+    "Vision/OpenCV"
    ]
   },
   {
@@ -153,38 +131,41 @@
    ]
   },
   {
-   "id": "7116906c37",
-   "title": "Softwareentwickler Embedded Systems (m/w/d)",
-   "company": "MY Humancapital GmbH",
-   "location": "Dresden",
+   "id": "d8cf417554",
+   "title": "Forward Deployed Engineer",
+   "company": "Auterion",
+   "location": "Munich",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-6891",
+   "url": "https://www.arbeitnow.com/jobs/companies/auterion/forward-deployed-engineer-munich-449268",
    "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 76,
+   "posted": "2026-12-21",
+   "score": 78,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "Firmware",
     "C/C++",
+    "Capteurs",
+    "Docker/Grafana",
+    "Vision/OpenCV",
     "Python"
    ]
   },
   {
-   "id": "128bb82472",
-   "title": "Machine Learning Engineer Intern - Computer Vision",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
+   "id": "a579a6f860",
+   "title": "Embedded Engineer",
+   "company": "Aim Solutions",
+   "location": "Headquarter",
    "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/machine-learning-engineer-intern-computer-vision-lausanne-175412",
+   "url": "https://www.arbeitnow.nl/jobs/companies/aim-solutions/embedded-engineer-eindhoven-402996",
    "source": "Arbeitnow",
-   "posted": "2026-12-16",
-   "score": 72,
+   "posted": "2026-12-21",
+   "score": 78,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "Capteurs",
-    "Vision/OpenCV"
+    "C/C++",
+    "Python",
+    "FPGA/VHDL"
    ]
   },
   {
@@ -200,23 +181,6 @@
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "BLE Mesh"
-   ]
-  },
-  {
-   "id": "253dc144e4",
-   "title": "EW Network & Embedded Software Engineer (All Genders)",
-   "company": "Skdse",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/skdse/ew-network-embedded-software-engineer-all-genders-berlin-94741",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 66,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
     "BLE Mesh"
    ]
   },
@@ -304,6 +268,22 @@
    ]
   },
   {
+   "id": "50cb314420",
+   "title": "Security Systems Solutions Engineer",
+   "company": "Bogaard Group International",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/163465-security-systems-solutions-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-21",
+   "score": 64,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
    "id": "55cdd9d706",
    "title": "Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)",
    "company": "Skydio",
@@ -370,22 +350,6 @@
    "skills": [
     "Embarqué",
     "Capteurs"
-   ]
-  },
-  {
-   "id": "970b69e70c",
-   "title": "Forward Deployed Engineer, AI Adoption Acceleration",
-   "company": "Kong Inc.",
-   "location": "UK",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/169315-forward-deployed-engineer-ai-adoption-acceleration",
-   "source": "Jobicy",
-   "posted": "2026-12-16",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Python"
    ]
   },
   {
@@ -472,22 +436,6 @@
    ]
   },
   {
-   "id": "d5c8028487",
-   "title": "Applied Scientist - Chip Design / Semiconductor",
-   "company": "Mistral.ai",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-chip-design-semiconductor-paris-205790",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 54,
-   "cat": "hw",
-   "skills": [
-    "FPGA/VHDL",
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "1bba737ba6",
    "title": "2027 Firmware Engineer Intern",
    "company": "Andurilindustries",
@@ -515,21 +463,6 @@
    "cat": "fw",
    "skills": [
     "Firmware"
-   ]
-  },
-  {
-   "id": "5c8e45791f",
-   "title": "Responsable Méthodes & Amélioration continue H/F",
-   "company": "Lowit",
-   "location": "Lyon",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/lowit/responsable-methodes-amelioration-continue-h-f-lyon-23508",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -579,6 +512,21 @@
    ]
   },
   {
+   "id": "5b17c425e3",
+   "title": "Software Engineer Fullstack - Stage de fin d'études Paris - Theodo FinTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-fintech-441171",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "586e25bd7f",
    "title": "Physical Security Systems Administrator",
    "company": "Bogaard Group International",
@@ -591,6 +539,21 @@
    "cat": "fw",
    "skills": [
     "Firmware"
+   ]
+  },
+  {
+   "id": "3be5cc598f",
+   "title": "COO/DG (H/F) DNVB/e-commerce",
+   "company": "JOLT",
+   "location": "Toulouse",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jolt/coo-dg-h-f-dnvb-e-commerce-toulouse-123597",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -626,23 +589,6 @@
    ]
   },
   {
-   "id": "f40e111058",
-   "title": "Lead Embedded Software Verification &Validation Engineer - 50% travel required",
-   "company": "Quest Defense Systems &#038; Solutions, Inc.",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/161974-lead-embedded-software-verification-validation-engineer-50-travel-required",
-   "source": "Jobicy",
-   "posted": "2026-12-14",
-   "score": 50,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "FPGA/VHDL"
-   ]
-  },
-  {
    "id": "139ff209f5",
    "title": "Software Engineer, Mission Systems",
    "company": "Reliable Robotics Corporation",
@@ -675,38 +621,6 @@
    ]
   },
   {
-   "id": "69613eee75",
-   "title": "Software Engineer, Vehicle Deployment",
-   "company": "Zoox",
-   "location": "Foster City, CA",
-   "region": "world",
-   "url": "https://jobs.lever.co/zoox/15b6716e-5b08-4e04-a0c7-00532b82fa69",
-   "source": "Lever · zoox",
-   "posted": "2026-11-05",
-   "score": 48,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "Capteurs"
-   ]
-  },
-  {
-   "id": "9f10202312",
-   "title": "Software Engineer, Systems Architecture",
-   "company": "Valinor Enterprises, Inc.",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/161726-software-engineer-systems-architecture",
-   "source": "Jobicy",
-   "posted": "2026-12-14",
-   "score": 48,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs"
-   ]
-  },
-  {
    "id": "ba76da4928",
    "title": "Co-Founder & CTO | AI & ML Startup",
    "company": "Founders Factory",
@@ -720,22 +634,6 @@
    "skills": [
     "Vision/OpenCV",
     "Edge AI"
-   ]
-  },
-  {
-   "id": "e3833bb5dc",
-   "title": "Werkstudent Softwareentwicklung (w/m/d) - Startup für sichere KI",
-   "company": "Edgeless Systems GmbH",
-   "location": "Bochum",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/edgeless-systems-gmbh/werkstudent-softwareentwicklung-startup-fur-sichere-ki-bochum-441478",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 46,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "Python"
    ]
   },
   {
@@ -873,38 +771,6 @@
    "skills": [
     "Vision/OpenCV",
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "5c1c66fb99",
-   "title": "Research Engineer,  Robotics",
-   "company": "Mistral.ai",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/research-engineer-robotics-paris-143465",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 44,
-   "cat": "cv",
-   "skills": [
-    "Capteurs",
-    "Vision/OpenCV",
-    "Python"
-   ]
-  },
-  {
-   "id": "9faf598c8e",
-   "title": "Talent Acquisition Partner",
-   "company": "Ultralytics",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ultralytics/talent-acquisition-partner-london-459010",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 44,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
    ]
   },
   {
@@ -1075,6 +941,21 @@
    ]
   },
   {
+   "id": "08da7562b7",
+   "title": "Software Engineer Fullstack - CDI Paris - Theodo FinTech",
+   "company": "Theodo",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-fintech-478738",
+   "source": "Arbeitnow",
+   "posted": "2026-12-20",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "589c8229be",
    "title": "Care Navigator (Community-Based & Field Navigation) - New York",
    "company": "Mom&#8217;s Meals",
@@ -1135,6 +1016,21 @@
    ]
   },
   {
+   "id": "1d79182e2f",
+   "title": "Billing Subject Matter Expert- Support",
+   "company": "Elation Health",
+   "location": "Canada",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/156069-billing-subject-matter-expert-support",
+   "source": "Jobicy",
+   "posted": "2026-12-21",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "25916a3dd7",
    "title": "Staff Software Engineer, Cloud Platform",
    "company": "Samsara",
@@ -1148,22 +1044,6 @@
    "skills": [
     "Firmware",
     "IoT"
-   ]
-  },
-  {
-   "id": "669434b012",
-   "title": "Robotics & Calibration Engineer",
-   "company": "CDDS AG",
-   "location": "Zürich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 40,
-   "cat": "cv",
-   "skills": [
-    "Capteurs",
-    "Vision/OpenCV"
    ]
   },
   {
@@ -1198,19 +1078,19 @@
    ]
   },
   {
-   "id": "28c89a867e",
-   "title": "ML Engineer",
-   "company": "Epicgames",
-   "location": "London",
+   "id": "669434b012",
+   "title": "Robotics Sensors Engineer",
+   "company": "CDDS AG",
+   "location": "Zürich",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/ml-engineer-london-131855",
+   "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404",
    "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 38,
+   "posted": "2026-12-21",
+   "score": 40,
    "cat": "cv",
    "skills": [
-    "Vision/OpenCV",
-    "Python"
+    "Capteurs",
+    "Vision/OpenCV"
    ]
   },
   {
@@ -1227,6 +1107,22 @@
    "skills": [
     "Embarqué",
     "Edge AI"
+   ]
+  },
+  {
+   "id": "9d3f7db80d",
+   "title": "Customer Engineer, APAC",
+   "company": "Cresta",
+   "location": "APAC",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/150935-customer-engineer-apac",
+   "source": "Jobicy",
+   "posted": "2026-12-21",
+   "score": 38,
+   "cat": "cv",
+   "skills": [
+    "Edge AI",
+    "Python"
    ]
   },
   {
@@ -1359,6 +1255,21 @@
    ]
   },
   {
+   "id": "8c90210851",
+   "title": "CENTRALE LYON - Post-Doctoral Position Ferroelectric-Based Ternary Computing: From Circuit Design to System-Level Integration Scientific Context",
+   "company": "CENTRALE LYON",
+   "location": "Ecully, Auvergne-Rhône-Alpes, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-post-doctoral-position-ferroelectric-based-ternary-computing-from-circuit-design-to-system-level-integration-scientific-context-ecull-55698",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 36,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
    "id": "f36661cf80",
    "title": "Software Systems Engineer - Software Health and Complexity",
    "company": "Zoox",
@@ -1475,6 +1386,38 @@
    "score": 34,
    "cat": "cv",
    "skills": [
+    "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "b934a98605",
+   "title": "Business Development Representative - German Speaking (all genders)",
+   "company": "Kertos",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/kertos/business-development-representative-german-speaking-all-genders-munich-169422",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 34,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
+   ]
+  },
+  {
+   "id": "a820ac633d",
+   "title": "Senior AI - Computer Vision Engineer - UK",
+   "company": "Xyz Reality",
+   "location": "London Office",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-ai-computer-vision-engineer-uk-london-474947",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 34,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs",
     "Vision/OpenCV"
    ]
   },
@@ -1606,38 +1549,6 @@
    ]
   },
   {
-   "id": "882fa1ab05",
-   "title": "Staff Developer Advocate, Enterprise - EMEA",
-   "company": "Temporal Technologies",
-   "location": "Germany",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/162481-staff-developer-advocate-enterprise-emea",
-   "source": "Jobicy",
-   "posted": "2026-12-16",
-   "score": 28,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Python"
-   ]
-  },
-  {
-   "id": "615706bcba",
-   "title": "Senior Backend Engineer (f/m/x)",
-   "company": "CarOnSale",
-   "location": "Brazil",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/162438-senior-backend-engineer-f-m-x",
-   "source": "Jobicy",
-   "posted": "2026-12-16",
-   "score": 28,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Docker/Grafana"
-   ]
-  },
-  {
    "id": "d04675c0b6",
    "title": "Sr. FPGA Engineer, Certification",
    "company": "Reliable Robotics Corporation",
@@ -1715,23 +1626,6 @@
    "skills": [
     "Embarqué",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "c86782eb09",
-   "title": "Mid-Market Sales Engineer",
-   "company": "Samsara",
-   "location": "UK",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/169650-mid-market-sales-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-17",
-   "score": 26,
-   "cat": "iot",
-   "skills": [
-    "IoT",
-    "Capteurs",
-    "Vision/OpenCV"
    ]
   },
   {
