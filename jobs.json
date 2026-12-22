@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T23:34+00:00",
+ "updated": "2026-12-22T12:41+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
   "Arbeitnow": 34,
   "Remote OK": 0,
-  "Jobicy": 30,
+  "Jobicy": 31,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -33,45 +33,6 @@
     "Microcontrôleurs",
     "BLE Mesh",
     "IoT"
-   ]
-  },
-  {
-   "id": "e05924a57c",
-   "title": "Instrumentation Development Embedded Engineer",
-   "company": "Proxima Fusion GmbH",
-   "location": "Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/instrumentation-development-embedded-engineer-munich-458897",
-   "source": "Arbeitnow",
-   "posted": "2026-12-19",
-   "score": 96,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
-    "Capteurs",
-    "Python",
-    "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "f8116516fe",
-   "title": "Software Integration Engineer",
-   "company": "PlusAI",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/162959-software-integration-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-18",
-   "score": 82,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Microcontrôleurs",
-    "C/C++",
-    "Capteurs",
-    "Python"
    ]
   },
   {
@@ -203,21 +164,19 @@
    ]
   },
   {
-   "id": "135b742259",
-   "title": "Software Verification Engineer",
-   "company": "Quest Defense Systems &#038; Solutions, Inc.",
+   "id": "794b638036",
+   "title": "Named Technical Support Engineer",
+   "company": "Roboflow",
    "location": "USA",
    "region": "world",
-   "url": "https://jobicy.com/jobs/162734-software-verification-engineer",
+   "url": "https://jobicy.com/jobs/153634-named-technical-support-engineer",
    "source": "Jobicy",
-   "posted": "2026-12-18",
+   "posted": "2026-12-22",
    "score": 66,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "FreeRTOS",
-    "Capteurs",
-    "Python"
+    "Vision/OpenCV"
    ]
   },
   {
@@ -336,6 +295,25 @@
    ]
   },
   {
+   "id": "25dd8e6d1a",
+   "title": "Senior Embedded Software Engineer",
+   "company": "CesiumAstro",
+   "location": "Munich, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-embedded-software-engineer-munich-germany-334722",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Microcontrôleurs",
+    "C/C++",
+    "FPGA/VHDL",
+    "PCB/Altium"
+   ]
+  },
+  {
    "id": "2affccda98",
    "title": "Senior/Staff Embedded Software Engineer",
    "company": "Zoox",
@@ -383,22 +361,6 @@
    "skills": [
     "Embarqué",
     "Python"
-   ]
-  },
-  {
-   "id": "bb93b40cfc",
-   "title": "Software Engineer, Generalist",
-   "company": "Monumental",
-   "location": "Amsterdam",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/monumental/software-engineer-generalist-amsterdam-21578",
-   "source": "Arbeitnow",
-   "posted": "2026-12-17",
-   "score": 54,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "Microcontrôleurs"
    ]
   },
   {
@@ -493,12 +455,12 @@
    ]
   },
   {
-   "id": "4f17d57e33",
-   "title": "Solution Architect - 8295",
-   "company": "Peregrine",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/peregrine/solution-architect-8295-9626",
+   "id": "3be5cc598f",
+   "title": "COO/DG (H/F) DNVB/e-commerce",
+   "company": "JOLT",
+   "location": "Toulouse",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jolt/coo-dg-h-f-dnvb-e-commerce-toulouse-123597",
    "source": "Arbeitnow",
    "posted": "2026-12-21",
    "score": 52,
@@ -508,12 +470,12 @@
    ]
   },
   {
-   "id": "3be5cc598f",
-   "title": "COO/DG (H/F) DNVB/e-commerce",
-   "company": "JOLT",
-   "location": "Toulouse",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jolt/coo-dg-h-f-dnvb-e-commerce-toulouse-123597",
+   "id": "4f17d57e33",
+   "title": "Solution Architect - 8295",
+   "company": "Peregrine",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/peregrine/solution-architect-8295-9626",
    "source": "Arbeitnow",
    "posted": "2026-12-21",
    "score": 52,
@@ -553,6 +515,38 @@
    ]
   },
   {
+   "id": "a3bd6648e0",
+   "title": "Customer operations",
+   "company": "Watershed",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/watershed/customer-operations-london-181426",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "44c620b5ec",
+   "title": "Devices & IOT Field Engineering Manager (Americas)",
+   "company": "Canonical",
+   "location": "LATAM,  Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/151016-devices-iot-field-engineering-manager-americas-2",
+   "source": "Jobicy",
+   "posted": "2026-12-22",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "IoT",
+    "Linux embarqué"
+   ]
+  },
+  {
    "id": "00cfac9419",
    "title": "Flight Software Engineer, Embedded C/C++, Air Dominance & Strike",
    "company": "Andurilindustries",
@@ -585,19 +579,19 @@
    ]
   },
   {
-   "id": "ba76da4928",
-   "title": "Co-Founder & CTO | AI & ML Startup",
-   "company": "Founders Factory",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/founders-factory/co-founder-cto-ai-ml-startup-berlin-189973",
-   "source": "Arbeitnow",
-   "posted": "2026-12-20",
-   "score": 48,
-   "cat": "cv",
+   "id": "395147b548",
+   "title": "Distributed Systems Testing Software Engineer, Python / Go",
+   "company": "Canonical",
+   "location": "Anywhere",
+   "region": "remote",
+   "url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
+   "source": "Jobicy",
+   "posted": "2026-12-22",
+   "score": 50,
+   "cat": "iot",
    "skills": [
-    "Vision/OpenCV",
-    "Edge AI"
+    "IoT",
+    "Python"
    ]
   },
   {
@@ -654,6 +648,21 @@
    "url": "https://jobicy.com/jobs/155841-accountant-5",
    "source": "Jobicy",
    "posted": "2026-12-20",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
+   "id": "9d43f6f690",
+   "title": "Associate Linux Support Engineer",
+   "company": "Canonical",
+   "location": "Anywhere",
+   "region": "remote",
+   "url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-22",
    "score": 46,
    "cat": "iot",
    "skills": [
@@ -721,6 +730,21 @@
     "Capteurs",
     "Vision/OpenCV",
     "Python"
+   ]
+  },
+  {
+   "id": "a35d4f8f23",
+   "title": "Software Engineer in Test (f/m/d)",
+   "company": "thinkcellsoftware",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-302545",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV"
    ]
   },
   {
@@ -837,21 +861,6 @@
    "url": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
    "source": "Greenhouse · flyzipline",
    "posted": "2026-12-17",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "695eb977b5",
-   "title": "Customer Solutions Engineer – Payments",
-   "company": "Zuora",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/149199-customer-solutions-engineer-payments",
-   "source": "Jobicy",
-   "posted": "2026-12-18",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1012,21 +1021,6 @@
    ]
   },
   {
-   "id": "7a07d21563",
-   "title": "Hardware Test Engineer (m/f/d)",
-   "company": "Agilerobotsse",
-   "location": "Munich, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/hardware-test-engineer-munich-bavaria-330523",
-   "source": "Arbeitnow",
-   "posted": "2026-12-20",
-   "score": 40,
-   "cat": "hw",
-   "skills": [
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "669434b012",
    "title": "Robotics Sensors Engineer",
    "company": "CDDS AG",
@@ -1072,6 +1066,22 @@
    "skills": [
     "Edge AI",
     "Python"
+   ]
+  },
+  {
+   "id": "1b822deb61",
+   "title": "Lead Communications Architect",
+   "company": "CesiumAstro",
+   "location": "Munich, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/lead-communications-architect-munich-germany-308656",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 38,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FPGA/VHDL"
    ]
   },
   {
@@ -1155,21 +1165,6 @@
    ]
   },
   {
-   "id": "2368cdf45e",
-   "title": "Alliances & Channels Leader",
-   "company": "Canonical",
-   "location": "EMEA,  LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/155848-alliances-channels-leader-3",
-   "source": "Jobicy",
-   "posted": "2026-12-20",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
    "id": "8c90210851",
    "title": "CENTRALE LYON - Post-Doctoral Position Ferroelectric-Based Ternary Computing: From Circuit Design to System-Level Integration Scientific Context",
    "company": "CENTRALE LYON",
@@ -1178,6 +1173,21 @@
    "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-post-doctoral-position-ferroelectric-based-ternary-computing-from-circuit-design-to-system-level-integration-scientific-context-ecull-55698",
    "source": "Arbeitnow",
    "posted": "2026-12-21",
+   "score": 36,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
+   "id": "bbbb20c724",
+   "title": "Alliances & Channels Leader",
+   "company": "Canonical",
+   "location": "Anywhere",
+   "region": "remote",
+   "url": "https://jobicy.com/jobs/151015-alliances-channels-leader-2",
+   "source": "Jobicy",
+   "posted": "2026-12-22",
    "score": 36,
    "cat": "iot",
    "skills": [
@@ -1200,12 +1210,12 @@
    ]
   },
   {
-   "id": "e85bd2b5bb",
+   "id": "c091ce1e85",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-11",
    "score": 34,
