@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T18:17+00:00",
+ "updated": "2026-12-22T21:57+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 36,
+  "Arbeitnow": 38,
   "Remote OK": 0,
   "Jobicy": 36,
   "Greenhouse · samsara": 0,
@@ -11,7 +11,7 @@
   "Greenhouse · skydio": "erreur: HTTPError",
   "Greenhouse · flyzipline": 8,
   "Greenhouse · wiliot": "erreur: HTTPError",
-  "Lever · zoox": 7,
+  "Lever · zoox": 9,
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
@@ -33,6 +33,25 @@
     "C/C++",
     "BLE Mesh",
     "Capteurs"
+   ]
+  },
+  {
+   "id": "0235a64306",
+   "title": "Software Developer (m/w/d) Embedded Systems",
+   "company": "encontec GmbH",
+   "location": "Backnang, Baden-Württemberg, Deutschland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/encontec-gmbh/software-developer-embedded-systems-backnang-109517",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 96,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FreeRTOS",
+    "Docker/Grafana",
+    "Linux embarqué",
+    "FPGA/VHDL"
    ]
   },
   {
@@ -378,6 +397,22 @@
    ]
   },
   {
+   "id": "e4011bcfd9",
+   "title": "Manufacturing Test & Validation Engineer",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/manufacturing-test-validation-engineer-paris-227967",
+   "source": "Arbeitnow",
+   "posted": "2026-12-21",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "76e574bc4e",
    "title": "Software Engineer II - Embedded Platform",
    "company": "Hudl",
@@ -500,21 +535,6 @@
    ]
   },
   {
-   "id": "4f17d57e33",
-   "title": "Solution Architect - 8295",
-   "company": "Peregrine",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/peregrine/solution-architect-8295-9626",
-   "source": "Arbeitnow",
-   "posted": "2026-12-21",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "b88a2c707a",
    "title": "Data Science PhD Intern",
    "company": "Instacart",
@@ -538,6 +558,21 @@
    "url": "https://jobicy.com/jobs/170226-ads-counsel",
    "source": "Jobicy",
    "posted": "2026-12-21",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "adcd973413",
+   "title": "Founding Deployment Strategist - London",
+   "company": "ClaimSorted",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/claimsorted/founding-deployment-strategist-london-363289",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
    "score": 52,
    "cat": "fw",
    "skills": [
@@ -1111,6 +1146,23 @@
    ]
   },
   {
+   "id": "cf82ec537b",
+   "title": "Senior Full Stack Developer (m/w/d) 50-100%",
+   "company": "Swissprime Technologies AG",
+   "location": "Horgen",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swissprime-technologies-ag/senior-full-stack-developer-50-100-horgen-295463",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 42,
+   "cat": "iot",
+   "skills": [
+    "BLE Mesh",
+    "IoT",
+    "MQTT"
+   ]
+  },
+  {
    "id": "a9064e79e5",
    "title": "Mission Integration Engineer, Mobile",
    "company": "webAI",
@@ -1123,6 +1175,36 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
+   ]
+  },
+  {
+   "id": "bb9bcb5e10",
+   "title": "Electrical Integration Engineer - Diagnostic and System Validation",
+   "company": "Zoox",
+   "location": "Foster City, CA",
+   "region": "world",
+   "url": "https://jobs.lever.co/zoox/96b83ac2-8729-4b0b-af38-a865725a68b7",
+   "source": "Lever · zoox",
+   "posted": "2026-12-22",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
+   ]
+  },
+  {
+   "id": "e302aac735",
+   "title": "Electrical Integration Engineer - Diagnostics Development",
+   "company": "Zoox",
+   "location": "Foster City, CA",
+   "region": "world",
+   "url": "https://jobs.lever.co/zoox/3df75a6f-5655-4054-bbe2-686c82b18659",
+   "source": "Lever · zoox",
+   "posted": "2026-12-22",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
    ]
   },
   {
@@ -1432,21 +1514,6 @@
    "cat": "cv",
    "skills": [
     "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "8dcf5a1438",
-   "title": "Site Reliability Engineer",
-   "company": "Deepl",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deepl/site-reliability-engineer-london-318547",
-   "source": "Arbeitnow",
-   "posted": "2026-12-21",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Edge AI"
    ]
   },
   {
