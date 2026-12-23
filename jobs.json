@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T21:57+00:00",
+ "updated": "2026-12-23T12:18+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 38,
+  "Arbeitnow": 46,
   "Remote OK": 0,
-  "Jobicy": 36,
+  "Jobicy": 38,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -36,6 +36,46 @@
    ]
   },
   {
+   "id": "15381ed5fa",
+   "title": "STAGE : Développement banc de test cartes électroniques",
+   "company": "HEMERIA",
+   "location": "Toulouse, Occitanie, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpement-banc-de-test-cartes-electroniques-toulouse-212770",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "Microcontrôleurs",
+    "Linux embarqué",
+    "Python",
+    "PCB/Altium"
+   ]
+  },
+  {
+   "id": "9b90c7fda5",
+   "title": "IoT Embedded Systems Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Bern, Berne, Switzerland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-154802",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "STM32",
+    "Microcontrôleurs",
+    "BLE Mesh",
+    "IoT"
+   ]
+  },
+  {
    "id": "0235a64306",
    "title": "Software Developer (m/w/d) Embedded Systems",
    "company": "encontec GmbH",
@@ -52,6 +92,26 @@
     "Docker/Grafana",
     "Linux embarqué",
     "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "3d4f24e54a",
+   "title": "Senior Embedded Software Engineer – Device Platform (all genders)",
+   "company": "Tonies",
+   "location": "Germany - Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/tonies/remote-senior-embedded-software-engineer-device-platform-all-genders-376036",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 88,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "FreeRTOS",
+    "Capteurs",
+    "Linux embarqué",
+    "PCB/Altium"
    ]
   },
   {
@@ -145,21 +205,20 @@
    ]
   },
   {
-   "id": "28f3dcd425",
-   "title": "(Senior) Software Engineer - Device Connectivity (Go) (m/f/d)",
-   "company": "1KOMMA5˚",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/1komma50/senior-software-engineer-device-connectivity-go-berlin-228572",
+   "id": "b7d1450030",
+   "title": "3D Designer - Internship",
+   "company": "Outsight",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/outsight/3d-designer-internship-paris-436287",
    "source": "Arbeitnow",
-   "posted": "2026-12-21",
-   "score": 70,
+   "posted": "2026-12-23",
+   "score": 74,
    "cat": "fw",
    "skills": [
     "Embarqué",
-    "Firmware",
-    "IoT",
-    "MQTT"
+    "BLE Mesh",
+    "Capteurs"
    ]
   },
   {
@@ -197,6 +256,26 @@
    ]
   },
   {
+   "id": "e030321e81",
+   "title": "Senior Embedded Software Engineer – Image & Video Processing (m/w/d)",
+   "company": "Emerge Tech",
+   "location": "Aalen",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/emerge-tech/senior-embedded-software-engineer-image-video-processing-aalen-443271",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 68,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Capteurs",
+    "Python",
+    "FPGA/VHDL"
+   ]
+  },
+  {
    "id": "794b638036",
    "title": "Named Technical Support Engineer",
    "company": "Roboflow",
@@ -210,38 +289,6 @@
    "skills": [
     "Embarqué",
     "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "98ac8b3d8b",
-   "title": "Firmware Engineer, Embedded Systems",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5118039007?gh_jid=5118039007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 64,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
-   "id": "38ee7ba0f1",
-   "title": "Firmware Engineer, Space Embedded Systems",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5191467007?gh_jid=5191467007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 64,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
    ]
   },
   {
@@ -269,6 +316,38 @@
    "url": "https://jobicy.com/jobs/163465-security-systems-solutions-engineer",
    "source": "Jobicy",
    "posted": "2026-12-21",
+   "score": 64,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
+   "id": "98ac8b3d8b",
+   "title": "Firmware Engineer, Embedded Systems",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5118039007?gh_jid=5118039007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 64,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
+   "id": "38ee7ba0f1",
+   "title": "Firmware Engineer, Space Embedded Systems",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5191467007?gh_jid=5191467007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
    "score": 64,
    "cat": "fw",
    "skills": [
@@ -328,6 +407,24 @@
    ]
   },
   {
+   "id": "4cc5b26384",
+   "title": "Business Development Manager (Edge AI/Physical AI)",
+   "company": "Innatera",
+   "location": "Rijswijk Office",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/innatera/business-development-manager-edge-ai-physical-ai-rijswijk-384811",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 60,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "IoT",
+    "Capteurs",
+    "Edge AI"
+   ]
+  },
+  {
    "id": "7adf1e8c59",
    "title": "Leiter:in Competence Center AI (80–100 %)",
    "company": "cross-ING AG",
@@ -336,6 +433,22 @@
    "url": "https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/leiterin-competence-center-ai-80-100-rotkreuz-210465",
    "source": "Arbeitnow",
    "posted": "2026-12-18",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs"
+   ]
+  },
+  {
+   "id": "f41ddc0a9b",
+   "title": "Embedded Test Engineer",
+   "company": "Priva",
+   "location": "De Lier, Zuid-Holland, Netherlands",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/priva/embedded-test-engineer-de-lier-393520",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
    "score": 58,
    "cat": "fw",
    "skills": [
@@ -381,22 +494,6 @@
    ]
   },
   {
-   "id": "11bc64ea39",
-   "title": "AI Deployment Strategist - Mexico",
-   "company": "Axion",
-   "location": "Mexico",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170016-ai-deployment-strategist-mexico",
-   "source": "Jobicy",
-   "posted": "2026-12-19",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Edge AI"
-   ]
-  },
-  {
    "id": "e4011bcfd9",
    "title": "Manufacturing Test & Validation Engineer",
    "company": "Signal Processing Engineer (RF Processing & Analytics)",
@@ -429,18 +526,19 @@
    ]
   },
   {
-   "id": "1bba737ba6",
-   "title": "2027 Firmware Engineer Intern",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 52,
+   "id": "5d721035d6",
+   "title": "STAGE : Machine learning appliqué à la maintenance prédictive des équipements satellite",
+   "company": "HEMERIA",
+   "location": "Toulouse, Occitanie, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-machine-learning-applique-a-la-maintenance-predictive-des-equipements-satellite-toulouse-305674",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 56,
    "cat": "fw",
    "skills": [
-    "Firmware"
+    "Embarqué",
+    "Python"
    ]
   },
   {
@@ -487,21 +585,6 @@
    "skills": [
     "C/C++",
     "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "5b17c425e3",
-   "title": "Software Engineer Fullstack - Stage de fin d'études Paris - Theodo FinTech",
-   "company": "Theodo",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-stage-de-fin-detudes-paris-theodo-fintech-441171",
-   "source": "Arbeitnow",
-   "posted": "2026-12-20",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -565,21 +648,6 @@
    ]
   },
   {
-   "id": "adcd973413",
-   "title": "Founding Deployment Strategist - London",
-   "company": "ClaimSorted",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/claimsorted/founding-deployment-strategist-london-363289",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "3e7af828a8",
    "title": "Customer Support Working Student - German Speaker",
    "company": "Eye Security",
@@ -611,12 +679,12 @@
    ]
   },
   {
-   "id": "a3bd6648e0",
-   "title": "Customer operations",
-   "company": "Watershed",
+   "id": "adcd973413",
+   "title": "Founding Deployment Strategist - London",
+   "company": "ClaimSorted",
    "location": "London",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/watershed/customer-operations-london-181426",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/claimsorted/founding-deployment-strategist-london-363289",
    "source": "Arbeitnow",
    "posted": "2026-12-22",
    "score": 52,
@@ -673,35 +741,93 @@
    ]
   },
   {
-   "id": "00cfac9419",
-   "title": "Flight Software Engineer, Embedded C/C++, Air Dominance & Strike",
+   "id": "1bba737ba6",
+   "title": "2027 Firmware Engineer Intern",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/4164476007?gh_jid=4164476007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
    "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 50,
+   "posted": "2026-12-22",
+   "score": 52,
    "cat": "fw",
    "skills": [
-    "Embarqué",
-    "C/C++"
+    "Firmware"
    ]
   },
   {
-   "id": "7ab76abcbc",
-   "title": "Flight Software Engineer, Embedded C/C++, Air Dominance & Strike - Missiles",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
+   "id": "c2533d7cde",
+   "title": "Technical Consultant, NetSuite | Strategic",
+   "company": "Ramp",
+   "location": "Canada,  USA",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5035788007?gh_jid=5035788007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 50,
+   "url": "https://jobicy.com/jobs/170598-technical-consultant-netsuite-strategic",
+   "source": "Jobicy",
+   "posted": "2026-12-23",
+   "score": 52,
    "cat": "fw",
    "skills": [
-    "Embarqué",
-    "C/C++"
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "bfe7825461",
+   "title": "Technical Consultant, S/4HANA | Enterprise",
+   "company": "Ramp",
+   "location": "Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170591-technical-consultant-s-4hana-enterprise",
+   "source": "Jobicy",
+   "posted": "2026-12-23",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "0944d466e3",
+   "title": "Technical Consultant, Business Central | Mid-Market",
+   "company": "Ramp",
+   "location": "Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170584-technical-consultant-business-central-mid-market",
+   "source": "Jobicy",
+   "posted": "2026-12-23",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "defe5619ca",
+   "title": "Technical Consultant, Sage Intacct | Mid-Market",
+   "company": "Ramp",
+   "location": "Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170577-technical-consultant-sage-intacct-mid-market",
+   "source": "Jobicy",
+   "posted": "2026-12-23",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "914f5ea775",
+   "title": "Technical Consultant, Workday Financial Planning | Enterprise",
+   "company": "Ramp",
+   "location": "Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170568-technical-consultant-workday-financial-planning-enterprise",
+   "source": "Jobicy",
+   "posted": "2026-12-23",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -718,6 +844,38 @@
    "skills": [
     "IoT",
     "Python"
+   ]
+  },
+  {
+   "id": "00cfac9419",
+   "title": "Flight Software Engineer, Embedded C/C++, Air Dominance & Strike",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/4164476007?gh_jid=4164476007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 50,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++"
+   ]
+  },
+  {
+   "id": "7ab76abcbc",
+   "title": "Flight Software Engineer, Embedded C/C++, Air Dominance & Strike - Missiles",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5035788007?gh_jid=5035788007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 50,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++"
    ]
   },
   {
@@ -842,20 +1000,18 @@
    ]
   },
   {
-   "id": "f497cd9488",
-   "title": "Test & Development Engineer",
-   "company": "Halo",
-   "location": "Bristol, UK",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/halo/test-development-engineer-bristol-50831",
+   "id": "d2a84fae2c",
+   "title": "Software Engineer in Test (f/m/d)",
+   "company": "Think Cell",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/think-cell/software-engineer-in-test-50042",
    "source": "Arbeitnow",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "score": 44,
    "cat": "cv",
    "skills": [
-    "Capteurs",
-    "Vision/OpenCV",
-    "Python"
+    "Vision/OpenCV"
    ]
   },
   {
@@ -882,96 +1038,6 @@
    "url": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68",
    "source": "Lever · zoox",
    "posted": "2026-11-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
-   ]
-  },
-  {
-   "id": "786974a58e",
-   "title": "2027 Early Career Firmware Engineer",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
-   ]
-  },
-  {
-   "id": "134128e48b",
-   "title": "Embedded NixOS Engineer",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5043618007?gh_jid=5043618007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "d8c2968c4e",
-   "title": "Embedded Software Engineer, Anti-Tamper",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5206527007?gh_jid=5206527007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "25a4f20b84",
-   "title": "Embedded Software Engineer, EW",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5178470007?gh_jid=5178470007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "17872d4161",
-   "title": "Embedded Software Engineer, Manufacturing ",
-   "company": "Andurilindustries",
-   "location": "Irvine, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303349007?gh_jid=5303349007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "69ed936cf8",
-   "title": "Mission Systems Firmware Engineer, Clearance Eligible",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313371007?gh_jid=5313371007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-15",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1026,72 +1092,12 @@
    ]
   },
   {
-   "id": "08da7562b7",
-   "title": "Software Engineer Fullstack - CDI Paris - Theodo FinTech",
-   "company": "Theodo",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-fintech-478738",
-   "source": "Arbeitnow",
-   "posted": "2026-12-20",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "589c8229be",
    "title": "Care Navigator (Community-Based & Field Navigation) - New York",
    "company": "Mom&#8217;s Meals",
    "location": "USA",
    "region": "world",
    "url": "https://jobicy.com/jobs/170067-care-navigator-community-based-field-navigation-new-york-2",
-   "source": "Jobicy",
-   "posted": "2026-12-20",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "80d8d1e236",
-   "title": "Forward Deployed Engineer - Software Engineer - Mexico",
-   "company": "Elevenlabs",
-   "location": "Mexico",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/155938-forward-deployed-engineer-software-engineer-mexico",
-   "source": "Jobicy",
-   "posted": "2026-12-20",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "40635366d7",
-   "title": "Forward Deployed Engineer - Software Engineer - Argentina",
-   "company": "Elevenlabs",
-   "location": "Argentina",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/155937-forward-deployed-engineer-software-engineer-argentina",
-   "source": "Jobicy",
-   "posted": "2026-12-20",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "8a376323fc",
-   "title": "Forward Deployed Engineer - Software Engineer - USA",
-   "company": "Elevenlabs",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/155802-forward-deployed-engineer-software-engineer-usa",
    "source": "Jobicy",
    "posted": "2026-12-20",
    "score": 42,
@@ -1131,21 +1137,6 @@
    ]
   },
   {
-   "id": "74e81221fa",
-   "title": "Forward Deployed Engineer (UK)",
-   "company": "Hebbia Ai",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hebbia-ai/forward-deployed-engineer-uk-london-273913",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "cf82ec537b",
    "title": "Senior Full Stack Developer (m/w/d) 50-100%",
    "company": "Swissprime Technologies AG",
@@ -1163,6 +1154,21 @@
    ]
   },
   {
+   "id": "74e81221fa",
+   "title": "Forward Deployed Engineer (UK)",
+   "company": "Hebbia Ai",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hebbia-ai/forward-deployed-engineer-uk-london-273913",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "a9064e79e5",
    "title": "Mission Integration Engineer, Mobile",
    "company": "webAI",
@@ -1175,6 +1181,96 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
+   ]
+  },
+  {
+   "id": "786974a58e",
+   "title": "2027 Early Career Firmware Engineer",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
+   ]
+  },
+  {
+   "id": "134128e48b",
+   "title": "Embedded NixOS Engineer",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5043618007?gh_jid=5043618007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "d8c2968c4e",
+   "title": "Embedded Software Engineer, Anti-Tamper",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5206527007?gh_jid=5206527007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "25a4f20b84",
+   "title": "Embedded Software Engineer, EW",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5178470007?gh_jid=5178470007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "17872d4161",
+   "title": "Embedded Software Engineer, Manufacturing ",
+   "company": "Andurilindustries",
+   "location": "Irvine, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303349007?gh_jid=5303349007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "69ed936cf8",
+   "title": "Mission Systems Firmware Engineer, Clearance Eligible",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313371007?gh_jid=5313371007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
    ]
   },
   {
@@ -1201,6 +1297,66 @@
    "url": "https://jobs.lever.co/zoox/3df75a6f-5655-4054-bbe2-686c82b18659",
    "source": "Lever · zoox",
    "posted": "2026-12-22",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
+   ]
+  },
+  {
+   "id": "ea89e3fe82",
+   "title": "Product Owner (m/w/d) Hardware",
+   "company": "Janitza electronics GmbH",
+   "location": "Lahnau",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/janitza-electronics-gmbh/product-owner-hardware-lahnau-332713",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "7139ec3cd8",
+   "title": "Chef d'équipe logistique / Team Leader H/F, LESQUIN - Forfait jours",
+   "company": "Le Fourgon",
+   "location": "Lesquin, Hauts-de-France, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/le-fourgon/chef-dequipe-logistique-team-leader-h-f-lesquin-forfait-jours-302125",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "b3e92ee402",
+   "title": "Chief Compliance Officer, Ramp Advisory LLC",
+   "company": "Ramp",
+   "location": "Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170546-chief-compliance-officer-ramp-advisory-llc",
+   "source": "Jobicy",
+   "posted": "2026-12-23",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "6c46a18762",
+   "title": "L3 Technical Support Engineer - Enterprise Networking & AV Solution",
+   "company": "NETGEAR",
+   "location": "Canada",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170737-l3-technical-support-engineer-enterprise-networking-av-solution",
+   "source": "Jobicy",
+   "posted": "2026-12-23",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1288,38 +1444,6 @@
    ]
   },
   {
-   "id": "9e460c4848",
-   "title": "Senior Firmware Engineer, Embedded Systems",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5118040007?gh_jid=5118040007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 36,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
-   "id": "42bd54061b",
-   "title": "Senior Firmware Engineer, Space Embedded Systems",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5186084007?gh_jid=5186084007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 36,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
    "id": "8b9aa07177",
    "title": "Senior Embedded Firmware Engineer",
    "company": "Flyzipline",
@@ -1367,6 +1491,21 @@
    ]
   },
   {
+   "id": "b5632e7186",
+   "title": "Software Engineer - Cloud",
+   "company": "Priva",
+   "location": "De Lier, Zuid-Holland, Netherlands",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/priva/software-engineer-cloud-de-lier-194915",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 36,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
    "id": "bbbb20c724",
    "title": "Alliances & Channels Leader",
    "company": "Canonical",
@@ -1379,6 +1518,38 @@
    "cat": "iot",
    "skills": [
     "IoT"
+   ]
+  },
+  {
+   "id": "9e460c4848",
+   "title": "Senior Firmware Engineer, Embedded Systems",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5118040007?gh_jid=5118040007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
+   "id": "42bd54061b",
+   "title": "Senior Firmware Engineer, Space Embedded Systems",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5186084007?gh_jid=5186084007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
    ]
   },
   {
@@ -1397,96 +1568,6 @@
    ]
   },
   {
-   "id": "c091ce1e85",
-   "title": "Computer Vision Engineer, Space",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "5e4f6b805f",
-   "title": "FPGA Engineer",
-   "company": "Andurilindustries",
-   "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281150007?gh_jid=5281150007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 34,
-   "cat": "hw",
-   "skills": [
-    "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "e7301cb6fb",
-   "title": "FPGA Engineer, EW",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257653007?gh_jid=5257653007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 34,
-   "cat": "hw",
-   "skills": [
-    "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "ba40d9399a",
-   "title": " FPGA Engineer, Intelligence Systems",
-   "company": "Andurilindustries",
-   "location": "Reston, Virginia, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5147059007?gh_jid=5147059007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 34,
-   "cat": "hw",
-   "skills": [
-    "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "b9627532b7",
-   "title": "Mission Software Engineer, Vehicle Software, Computer Vision",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/4734570007?gh_jid=4734570007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "766ed67f84",
-   "title": "Computer Vision Engineer, Space Special Programs",
-   "company": "Andurilindustries",
-   "location": "Chantilly, Virginia, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320698007?gh_jid=5320698007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-14",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
-   ]
-  },
-  {
    "id": "afac634a4b",
    "title": "Forward Deployed Engineer",
    "company": "Roboflow",
@@ -1502,18 +1583,33 @@
    ]
   },
   {
-   "id": "052d2d7b9a",
-   "title": "3D Computer Vision Research Engineer, Geospatial Visual Localization",
-   "company": "Niantic Spatial",
-   "location": "London",
+   "id": "cdc7837f88",
+   "title": "SoC Architect",
+   "company": "Optiverus",
+   "location": "Amsterdam",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/3d-computer-vision-research-engineer-geospatial-visual-localization-london-14552",
+   "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/soc-architect-amsterdam-287644",
    "source": "Arbeitnow",
-   "posted": "2026-12-21",
+   "posted": "2026-12-22",
    "score": 34,
-   "cat": "cv",
+   "cat": "hw",
    "skills": [
-    "Vision/OpenCV"
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "3c835b6eda",
+   "title": "Mixed-signal IC Design Engineer",
+   "company": "Arago",
+   "location": "Paris Office",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/arago/mixed-signal-ic-design-engineer-paris-286997",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 34,
+   "cat": "hw",
+   "skills": [
+    "FPGA/VHDL"
    ]
   },
   {
@@ -1532,18 +1628,109 @@
    ]
   },
   {
-   "id": "cdc7837f88",
-   "title": "SoC Architect",
-   "company": "Optiverus",
-   "location": "Amsterdam",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/soc-architect-amsterdam-287644",
-   "source": "Arbeitnow",
+   "id": "c091ce1e85",
+   "title": "Computer Vision Engineer, Space",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 34,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "766ed67f84",
+   "title": "Computer Vision Engineer, Space Special Programs",
+   "company": "Andurilindustries",
+   "location": "Chantilly, Virginia, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320698007?gh_jid=5320698007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 34,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "5e4f6b805f",
+   "title": "FPGA Engineer",
+   "company": "Andurilindustries",
+   "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281150007?gh_jid=5281150007",
+   "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-22",
    "score": 34,
    "cat": "hw",
    "skills": [
     "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "e7301cb6fb",
+   "title": "FPGA Engineer, EW",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257653007?gh_jid=5257653007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 34,
+   "cat": "hw",
+   "skills": [
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "ba40d9399a",
+   "title": " FPGA Engineer, Intelligence Systems",
+   "company": "Andurilindustries",
+   "location": "Reston, Virginia, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5147059007?gh_jid=5147059007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 34,
+   "cat": "hw",
+   "skills": [
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "b9627532b7",
+   "title": "Mission Software Engineer, Vehicle Software, Computer Vision",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/4734570007?gh_jid=4734570007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 34,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "2c5f8120e4",
+   "title": "Sales, Channel - Regional Partners (Canada)",
+   "company": "Meter",
+   "location": "Canada",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170532-sales-channel-regional-partners-canada",
+   "source": "Jobicy",
+   "posted": "2026-12-23",
+   "score": 34,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
    ]
   },
   {
@@ -1579,51 +1766,6 @@
    ]
   },
   {
-   "id": "be83762158",
-   "title": "Motor Controls Engineer (Electrical/PCB Design)",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5186602007?gh_jid=5186602007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 30,
-   "cat": "hw",
-   "skills": [
-    "PCB/Altium"
-   ]
-  },
-  {
-   "id": "bc484fb008",
-   "title": "PCB Design Layout Engineer, Air Dominance and Strike",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5220410007?gh_jid=5220410007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 30,
-   "cat": "hw",
-   "skills": [
-    "PCB/Altium"
-   ]
-  },
-  {
-   "id": "115b853da4",
-   "title": "PCB Design Engineer",
-   "company": "Andurilindustries",
-   "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329419007?gh_jid=5329419007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-16",
-   "score": 30,
-   "cat": "hw",
-   "skills": [
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "093963af72",
    "title": "Electrical PCB Layout Engineer",
    "company": "Flyzipline",
@@ -1639,51 +1781,48 @@
    ]
   },
   {
-   "id": "d04675c0b6",
-   "title": "Sr. FPGA Engineer, Certification",
-   "company": "Reliable Robotics Corporation",
-   "location": "USA",
+   "id": "be83762158",
+   "title": "Motor Controls Engineer (Electrical/PCB Design)",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://jobicy.com/jobs/169362-sr-fpga-engineer-certification",
-   "source": "Jobicy",
-   "posted": "2026-12-16",
-   "score": 28,
-   "cat": "fw",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5186602007?gh_jid=5186602007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 30,
+   "cat": "hw",
    "skills": [
-    "Firmware",
-    "FPGA/VHDL"
+    "PCB/Altium"
    ]
   },
   {
-   "id": "8ece8dabce",
-   "title": "Sr. FPGA Design Engineer, Radar",
-   "company": "Reliable Robotics Corporation",
-   "location": "USA",
+   "id": "115b853da4",
+   "title": "PCB Design Engineer",
+   "company": "Andurilindustries",
+   "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
    "region": "world",
-   "url": "https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar",
-   "source": "Jobicy",
-   "posted": "2026-12-16",
-   "score": 28,
-   "cat": "fw",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329419007?gh_jid=5329419007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 30,
+   "cat": "hw",
    "skills": [
-    "Firmware",
-    "FPGA/VHDL"
+    "PCB/Altium"
    ]
   },
   {
-   "id": "ce23e53077",
-   "title": "Senior Observability Architect | Germany | Remote",
-   "company": "grafanalabs",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.nl/jobs/companies/grafanalabs/senior-observability-architect-germany-remote-150235",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 28,
-   "cat": "fw",
+   "id": "bc484fb008",
+   "title": "PCB Design Layout Engineer, Air Dominance and Strike",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5220410007?gh_jid=5220410007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 30,
+   "cat": "hw",
    "skills": [
-    "Embarqué",
-    "Docker/Grafana"
+    "PCB/Altium"
    ]
   },
   {
@@ -1767,22 +1906,6 @@
    ]
   },
   {
-   "id": "0598c5dec7",
-   "title": "Senior Embedded Linux Engineer - Altius 700",
-   "company": "Andurilindustries",
-   "location": "Costa Mesa, California, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5128646007?gh_jid=5128646007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-11",
-   "score": 26,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Linux embarqué"
-   ]
-  },
-  {
    "id": "937fe96c09",
    "title": "Senior Embedded Linux Platform Engineer",
    "company": "Flyzipline",
@@ -1829,6 +1952,55 @@
     "Embarqué",
     "C/C++",
     "Python"
+   ]
+  },
+  {
+   "id": "312ad1a5ef",
+   "title": "Senior Hardware Design Engineer",
+   "company": "Arago",
+   "location": "Paris Office",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/arago/senior-hardware-design-engineer-paris-365641",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 26,
+   "cat": "hw",
+   "skills": [
+    "FPGA/VHDL",
+    "PCB/Altium"
+   ]
+  },
+  {
+   "id": "9a97058546",
+   "title": "SW Team Lead",
+   "company": "Arago",
+   "location": "Paris Office",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/arago/sw-team-lead-paris-470632",
+   "source": "Arbeitnow",
+   "posted": "2026-12-22",
+   "score": 26,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "C/C++",
+    "Python"
+   ]
+  },
+  {
+   "id": "0598c5dec7",
+   "title": "Senior Embedded Linux Engineer - Altius 700",
+   "company": "Andurilindustries",
+   "location": "Costa Mesa, California, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5128646007?gh_jid=5128646007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-22",
+   "score": 26,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Linux embarqué"
    ]
   }
  ]
