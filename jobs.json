@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T17:56+00:00",
+ "updated": "2026-12-24T21:58+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
   "Arbeitnow": 40,
   "Remote OK": 1,
-  "Jobicy": 35,
+  "Jobicy": 34,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -1770,22 +1770,6 @@
    "location": "Netherlands",
    "region": "eu",
    "url": "https://jobicy.com/jobs/170264-senior-observability-architect-netherlands-remote",
-   "source": "Jobicy",
-   "posted": "2026-12-21",
-   "score": 28,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Docker/Grafana"
-   ]
-  },
-  {
-   "id": "b3427190b8",
-   "title": "Senior Observability Architect | Germany | Remote",
-   "company": "Grafana Labs",
-   "location": "Germany",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/170260-senior-observability-architect-germany-remote",
    "source": "Jobicy",
    "posted": "2026-12-21",
    "score": 28,
