@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T21:55+00:00",
+ "updated": "2026-12-24T12:27+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 46,
-  "Remote OK": 0,
-  "Jobicy": 36,
+  "Arbeitnow": 42,
+  "Remote OK": 1,
+  "Jobicy": 39,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -15,6 +15,26 @@
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
+  {
+   "id": "9b90c7fda5",
+   "title": "IoT Embedded Systems Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Bern, Berne, Switzerland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-154802",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "STM32",
+    "Microcontrôleurs",
+    "BLE Mesh",
+    "IoT"
+   ]
+  },
   {
    "id": "434ac89c67",
    "title": "Embedded Systems Engineer (m/w/d)",
@@ -53,45 +73,6 @@
     "Linux embarqué",
     "Python",
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "9b90c7fda5",
-   "title": "IoT Embedded Systems Engineer",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Bern, Berne, Switzerland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-154802",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "STM32",
-    "Microcontrôleurs",
-    "BLE Mesh",
-    "IoT"
-   ]
-  },
-  {
-   "id": "0235a64306",
-   "title": "Software Developer (m/w/d) Embedded Systems",
-   "company": "encontec GmbH",
-   "location": "Backnang, Baden-Württemberg, Deutschland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/encontec-gmbh/software-developer-embedded-systems-backnang-109517",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 96,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "FreeRTOS",
-    "Docker/Grafana",
-    "Linux embarqué",
-    "FPGA/VHDL"
    ]
   },
   {
@@ -152,57 +133,6 @@
    ]
   },
   {
-   "id": "a579a6f860",
-   "title": "Embedded Engineer",
-   "company": "Aim Solutions",
-   "location": "Headquarter",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/aim-solutions/embedded-engineer-eindhoven-402996",
-   "source": "Arbeitnow",
-   "posted": "2026-12-21",
-   "score": 78,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Python",
-    "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "7bcd958996",
-   "title": "Embedded-Entwickler (m/w/d) – Hardware und Software für Triebwerksregelung",
-   "company": "AeroDesignWorks GmbH",
-   "location": "Köln",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/aerodesignworks-gmbh/embedded-entwickler-hardware-und-software-fur-triebwerksregelung-koln-402345",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 74,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
-   "id": "b7d1450030",
-   "title": "3D Designer - Internship",
-   "company": "Outsight",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/outsight/3d-designer-internship-paris-436287",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 74,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "BLE Mesh",
-    "Capteurs"
-   ]
-  },
-  {
    "id": "52b4bba266",
    "title": "Edge Network Software Engineer",
    "company": "webAI",
@@ -217,6 +147,24 @@
     "Embarqué",
     "C/C++",
     "BLE Mesh",
+    "Python"
+   ]
+  },
+  {
+   "id": "5111fbd3ce",
+   "title": "Robotics Engineer",
+   "company": "Isembard",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/robotics-engineer-london-276006",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 70,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Capteurs",
     "Python"
    ]
   },
@@ -321,6 +269,23 @@
    ]
   },
   {
+   "id": "e0b8473482",
+   "title": "System Software Integration and CI Engineer",
+   "company": "NVIDIA",
+   "location": "US Only",
+   "region": "world",
+   "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+   "source": "Remote OK",
+   "posted": "2026-12-23",
+   "score": 64,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "C/C++",
+    "Python"
+   ]
+  },
+  {
    "id": "21eb2557aa",
    "title": "Peer to Peer Software Engineer - Product",
    "company": "webAI",
@@ -329,6 +294,22 @@
    "url": "https://jobicy.com/jobs/170461-peer-to-peer-software-engineer-product",
    "source": "Jobicy",
    "posted": "2026-12-22",
+   "score": 60,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++"
+   ]
+  },
+  {
+   "id": "1b4e7e1077",
+   "title": "Software Engineer - Database",
+   "company": "Motherduck",
+   "location": "Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/motherduck/software-engineer-database-amsterdam-482579",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
    "score": 60,
    "cat": "fw",
    "skills": [
@@ -355,22 +336,6 @@
    ]
   },
   {
-   "id": "7adf1e8c59",
-   "title": "Leiter:in Competence Center AI (80–100 %)",
-   "company": "cross-ING AG",
-   "location": "Rotkreuz, Zug, Schweiz",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/leiterin-competence-center-ai-80-100-rotkreuz-210465",
-   "source": "Arbeitnow",
-   "posted": "2026-12-18",
-   "score": 58,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs"
-   ]
-  },
-  {
    "id": "f41ddc0a9b",
    "title": "Embedded Test Engineer",
    "company": "Priva",
@@ -379,6 +344,22 @@
    "url": "https://www.arbeitnow.nl/jobs/companies/priva/embedded-test-engineer-de-lier-393520",
    "source": "Arbeitnow",
    "posted": "2026-12-22",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs"
+   ]
+  },
+  {
+   "id": "b1cea6f982",
+   "title": "Communications Engineer [M/F/D)",
+   "company": "SMAROBIX",
+   "location": "Dresden",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/smarobix/communications-engineer-dresden-137473",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
    "score": 58,
    "cat": "fw",
    "skills": [
@@ -418,6 +399,24 @@
    "skills": [
     "Embarqué",
     "Edge AI"
+   ]
+  },
+  {
+   "id": "10e84cd636",
+   "title": "Working Student – Data Engineering & MLOps (m/f/d)",
+   "company": "TYTAN Technologies GmbH",
+   "location": "Munich, Bayern, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/working-student-data-engineering-mlops-munich-363574",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs",
+    "Docker/Grafana",
+    "Python"
    ]
   },
   {
@@ -504,6 +503,21 @@
    "location": "USA",
    "region": "world",
    "url": "https://jobicy.com/jobs/170237-data-science-phd-intern",
+   "source": "Jobicy",
+   "posted": "2026-12-21",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "3ed71fe1a4",
+   "title": "Ads Counsel",
+   "company": "Instacart",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/170226-ads-counsel",
    "source": "Jobicy",
    "posted": "2026-12-21",
    "score": 52,
@@ -621,18 +635,21 @@
    ]
   },
   {
-   "id": "99d4c4f0dd",
-   "title": "Solutions Engineer - Velocity Accounts",
-   "company": "Amplitude",
+   "id": "a333b2eb7c",
+   "title": "Robotics Software Engineer",
+   "company": "Isembard",
    "location": "London",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/amplitude/solutions-engineer-velocity-accounts-london-375183",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/robotics-software-engineer-london-73936",
    "source": "Arbeitnow",
    "posted": "2026-12-23",
    "score": 52,
-   "cat": "fw",
+   "cat": "cv",
    "skills": [
-    "Embarqué"
+    "C/C++",
+    "Capteurs",
+    "Vision/OpenCV",
+    "Python"
    ]
   },
   {
@@ -651,12 +668,12 @@
    ]
   },
   {
-   "id": "26fb0c81cc",
-   "title": "Complaints Specialist",
-   "company": "Motorway",
-   "location": "Brighton",
+   "id": "99d4c4f0dd",
+   "title": "Solutions Engineer - Velocity Accounts",
+   "company": "Amplitude",
+   "location": "London",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/motorway/complaints-specialist-brighton-376074",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/amplitude/solutions-engineer-velocity-accounts-london-375183",
    "source": "Arbeitnow",
    "posted": "2026-12-23",
    "score": 52,
@@ -741,6 +758,21 @@
    ]
   },
   {
+   "id": "a36277e937",
+   "title": "Business Development Working Student (German-speaking)",
+   "company": "via",
+   "location": "Berlin",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/via/business-development-working-student-german-speaking-berlin-36175",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "395147b548",
    "title": "Distributed Systems Testing Software Engineer, Python / Go",
    "company": "Canonical",
@@ -805,6 +837,22 @@
    ]
   },
   {
+   "id": "baf88790e5",
+   "title": "Deep Learning Engineer (Radar Computer Vision)",
+   "company": "Robin Radar",
+   "location": "Delft",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/deep-learning-engineer-radar-computer-vision-the-hague-425048",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 48,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
    "id": "ed22dbaef1",
    "title": "AI Engineer, UK",
    "company": "Distyl",
@@ -821,19 +869,19 @@
    ]
   },
   {
-   "id": "baf88790e5",
-   "title": "Deep Learning Engineer (Radar Computer Vision)",
-   "company": "Robin Radar",
-   "location": "Delft",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/deep-learning-engineer-radar-computer-vision-the-hague-425048",
+   "id": "74157252ba",
+   "title": "AI Deployment Strategist, Science - EMEA",
+   "company": "Mistral.ai",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-deployment-strategist-science-emea-paris-244165",
    "source": "Arbeitnow",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "score": 48,
    "cat": "cv",
    "skills": [
     "Vision/OpenCV",
-    "Python"
+    "Edge AI"
    ]
   },
   {
@@ -858,21 +906,6 @@
    "location": "EMEA,  UK",
    "region": "eu",
    "url": "https://jobicy.com/jobs/146038-technical-reporting-accountant",
-   "source": "Jobicy",
-   "posted": "2026-12-19",
-   "score": 46,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
-   "id": "45bcf9eedf",
-   "title": "Legal Counsel - Regulatory Compliance, Product and Privacy",
-   "company": "Canonical",
-   "location": "EMEA,  LATAM,  Canada,  UK,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/146234-legal-counsel-regulatory-compliance-product-and-privacy",
    "source": "Jobicy",
    "posted": "2026-12-19",
    "score": 46,
@@ -912,22 +945,6 @@
    ]
   },
   {
-   "id": "29e10b43d5",
-   "title": "Softwareentwickler C#/.NET – Prüf- und Produktionssysteme (m/w/d)",
-   "company": "Smart Battery Solutions GmbH",
-   "location": "Kleinostheim",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/smart-battery-solutions-gmbh/softwareentwickler-c-net-pruf-und-produktionssysteme-kleinostheim-309481",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 46,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "Docker/Grafana"
-   ]
-  },
-  {
    "id": "0c204b63a3",
    "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
    "company": "Imnoo AG",
@@ -947,18 +964,35 @@
    ]
   },
   {
-   "id": "0442025f09",
-   "title": "Junior TechOps Engineer",
-   "company": "Hozah",
-   "location": "East Croydon, London",
+   "id": "29e10b43d5",
+   "title": "Softwareentwickler C#/.NET – Prüf- und Produktionssysteme (m/w/d)",
+   "company": "Smart Battery Solutions GmbH",
+   "location": "Kleinostheim",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/junior-techops-engineer-croydon-178924",
+   "url": "https://www.arbeitnow.com/jobs/companies/smart-battery-solutions-gmbh/softwareentwickler-c-net-pruf-und-produktionssysteme-kleinostheim-309481",
    "source": "Arbeitnow",
    "posted": "2026-12-23",
    "score": 46,
-   "cat": "iot",
+   "cat": "fw",
    "skills": [
-    "IoT"
+    "Firmware",
+    "Docker/Grafana"
+   ]
+  },
+  {
+   "id": "569f9a2554",
+   "title": "Forward Deployed Engineer – Google Cloud & Gemini Enterprise",
+   "company": "SFEIR",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-google-cloud-gemini-enterprise-paris-478574",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24",
+   "score": 46,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
    ]
   },
   {
@@ -1011,6 +1045,21 @@
    ]
   },
   {
+   "id": "3e4c4df660",
+   "title": "Computer Radar Software Engineer for Drone Systems (m/w/d)",
+   "company": "Alpineeagle",
+   "location": "Karlsruhe, Baden-Württemberg, München, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/computer-radar-software-engineer-for-drone-systems-karlsruhe-baden-wurttemberg-munchen-bavaria-196576",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV"
+   ]
+  },
+  {
    "id": "493789c370",
    "title": "Contract Student Worker  – Firmware Engineer (FW Core System Services)",
    "company": "Zoox",
@@ -1055,21 +1104,6 @@
     "Embarqué",
     "Firmware",
     "Capteurs"
-   ]
-  },
-  {
-   "id": "4ba4c4aace",
-   "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
-   "company": "Nebius",
-   "location": "Amsterdam",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/nebius/site-reliability-engineer-gpu-cluster-qualification-performance-amsterdam-312386",
-   "source": "Arbeitnow",
-   "posted": "2026-12-20",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
    ]
   },
   {
@@ -1331,38 +1365,6 @@
    ]
   },
   {
-   "id": "669434b012",
-   "title": "Robotics Sensors Engineer",
-   "company": "CDDS AG",
-   "location": "Zürich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404",
-   "source": "Arbeitnow",
-   "posted": "2026-12-21",
-   "score": 40,
-   "cat": "cv",
-   "skills": [
-    "Capteurs",
-    "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "ea1d2a256c",
-   "title": "Machine Learning Engineer",
-   "company": "SKAIY",
-   "location": "Southampton",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/skaiy/machine-learning-engineer-southampton-83007",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 40,
-   "cat": "cv",
-   "skills": [
-    "Capteurs",
-    "Edge AI"
-   ]
-  },
-  {
    "id": "42e0bb6744",
    "title": "Traineeship Maart 2027: Ai & Innovation (Dutch Speaking)",
    "company": "Bit",
@@ -1379,12 +1381,12 @@
    ]
   },
   {
-   "id": "467e069a50",
+   "id": "de79775e4d",
    "title": "(Senior) Technical Project Manager - Electronics Systems (m/f/d)",
    "company": "Quantum-Systems GmbH",
-   "location": "Gilching",
+   "location": "Gilching, Bayern, Germany",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-technical-project-manager-electronics-systems-gilching-491252",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-technical-project-manager-electronics-systems-gilching-217274",
    "source": "Arbeitnow",
    "posted": "2026-12-23",
    "score": 40,
@@ -1393,6 +1395,22 @@
     "Embarqué",
     "Capteurs",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "ea1d2a256c",
+   "title": "Machine Learning Engineer",
+   "company": "SKAIY",
+   "location": "Southampton",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/skaiy/machine-learning-engineer-southampton-83007",
+   "source": "Arbeitnow",
+   "posted": "2026-12-23",
+   "score": 40,
+   "cat": "cv",
+   "skills": [
+    "Capteurs",
+    "Edge AI"
    ]
   },
   {
@@ -1522,36 +1540,6 @@
    ]
   },
   {
-   "id": "b9ed926b30",
-   "title": "Mobile Service Engineer – North England/Scotland",
-   "company": "Hozah",
-   "location": "Remote – North England/Scotland",
-   "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/mobile-service-engineer-north-england-scotland-leeds-211941",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
-   "id": "ff7344cb67",
-   "title": "Field Service Engineer – North England/Scotland",
-   "company": "Hozah",
-   "location": "Remote – North England/Scotland",
-   "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/field-service-engineer-north-england-scotland-leeds-175347",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
    "id": "f36661cf80",
    "title": "Software Systems Engineer - Software Health and Complexity",
    "company": "Zoox",
@@ -1579,21 +1567,6 @@
    "cat": "cv",
    "skills": [
     "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "3c835b6eda",
-   "title": "Mixed-signal IC Design Engineer",
-   "company": "Arago",
-   "location": "Paris Office",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/arago/mixed-signal-ic-design-engineer-paris-286997",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 34,
-   "cat": "hw",
-   "skills": [
-    "FPGA/VHDL"
    ]
   },
   {
@@ -1730,6 +1703,54 @@
    "skills": [
     "Embarqué",
     "Firmware"
+   ]
+  },
+  {
+   "id": "7a5f755832",
+   "title": "Sr. Project Manager (Midwest)",
+   "company": "Kontakt.io",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171081-sr-project-manager-midwest",
+   "source": "Jobicy",
+   "posted": "2026-12-24",
+   "score": 34,
+   "cat": "iot",
+   "skills": [
+    "BLE Mesh",
+    "IoT"
+   ]
+  },
+  {
+   "id": "e4f4426d1c",
+   "title": "Sr. Project Manager (NY/NJ/CT)",
+   "company": "Kontakt.io",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171078-sr-project-manager-ny-nj-ct",
+   "source": "Jobicy",
+   "posted": "2026-12-24",
+   "score": 34,
+   "cat": "iot",
+   "skills": [
+    "BLE Mesh",
+    "IoT"
+   ]
+  },
+  {
+   "id": "d8ad3eca41",
+   "title": "Sr. Project Manager (West)",
+   "company": "Kontakt.io",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171074-sr-project-manager-west",
+   "source": "Jobicy",
+   "posted": "2026-12-24",
+   "score": 34,
+   "cat": "iot",
+   "skills": [
+    "BLE Mesh",
+    "IoT"
    ]
   },
   {
@@ -1922,39 +1943,6 @@
    ]
   },
   {
-   "id": "312ad1a5ef",
-   "title": "Senior Hardware Design Engineer",
-   "company": "Arago",
-   "location": "Paris Office",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/arago/senior-hardware-design-engineer-paris-365641",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 26,
-   "cat": "hw",
-   "skills": [
-    "FPGA/VHDL",
-    "PCB/Altium"
-   ]
-  },
-  {
-   "id": "9a97058546",
-   "title": "SW Team Lead",
-   "company": "Arago",
-   "location": "Paris Office",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/arago/sw-team-lead-paris-470632",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 26,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "C/C++",
-    "Python"
-   ]
-  },
-  {
    "id": "0598c5dec7",
    "title": "Senior Embedded Linux Engineer - Altius 700",
    "company": "Andurilindustries",
@@ -1968,6 +1956,22 @@
    "skills": [
     "Embarqué",
     "Linux embarqué"
+   ]
+  },
+  {
+   "id": "4619a7a7ce",
+   "title": "(Senior) Software Engineer - Device Connectivity (Go)",
+   "company": "Jobgether",
+   "location": "Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-software-engineer-device-connectivity-go-germany-70668",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24",
+   "score": 26,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "MQTT"
    ]
   }
  ]
