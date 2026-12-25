@@ -1,40 +1,20 @@
 {
- "updated": "2026-12-24T21:58+00:00",
+ "updated": "2026-12-25T12:12+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 40,
+  "Arbeitnow": 41,
   "Remote OK": 1,
-  "Jobicy": 34,
+  "Jobicy": 31,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
   "Greenhouse · flyzipline": 8,
   "Greenhouse · wiliot": "erreur: HTTPError",
-  "Lever · zoox": 9,
+  "Lever · zoox": 8,
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
-  {
-   "id": "434ac89c67",
-   "title": "Embedded Systems Engineer (m/w/d)",
-   "company": "PCB Arts GmbH",
-   "location": "Fürth",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/pcb-arts-gmbh/embedded-systems-engineer-furth-263992",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "Microcontrôleurs",
-    "Linux embarqué",
-    "Python",
-    "PCB/Altium"
-   ]
-  },
   {
    "id": "9b90c7fda5",
    "title": "IoT Embedded Systems Engineer",
@@ -56,12 +36,12 @@
    ]
   },
   {
-   "id": "15381ed5fa",
-   "title": "STAGE : Développement banc de test cartes électroniques",
-   "company": "HEMERIA",
-   "location": "Toulouse, Occitanie, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpement-banc-de-test-cartes-electroniques-toulouse-212770",
+   "id": "434ac89c67",
+   "title": "Embedded Systems Engineer (m/w/d)",
+   "company": "PCB Arts GmbH",
+   "location": "Fürth",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/pcb-arts-gmbh/embedded-systems-engineer-furth-263992",
    "source": "Arbeitnow",
    "posted": "2026-12-23",
    "score": 100,
@@ -73,6 +53,25 @@
     "Linux embarqué",
     "Python",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "71aef2d4e4",
+   "title": "Runtime Systems Engineer [M/F/D]",
+   "company": "SMAROBIX",
+   "location": "Dresden",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/smarobix/runtime-systems-engineer-dresden-398390",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Capteurs",
+    "Linux embarqué"
    ]
   },
   {
@@ -128,44 +127,6 @@
     "C/C++",
     "BLE Mesh",
     "Python"
-   ]
-  },
-  {
-   "id": "5111fbd3ce",
-   "title": "Robotics Engineer",
-   "company": "Isembard",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/robotics-engineer-london-276006",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 70,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Capteurs",
-    "Python"
-   ]
-  },
-  {
-   "id": "e030321e81",
-   "title": "Senior Embedded Software Engineer – Image & Video Processing (m/w/d)",
-   "company": "Emerge Tech",
-   "location": "Aalen",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/emerge-tech/senior-embedded-software-engineer-image-video-processing-aalen-443271",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 68,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
-    "Capteurs",
-    "Python",
-    "FPGA/VHDL"
    ]
   },
   {
@@ -400,14 +361,51 @@
    ]
   },
   {
-   "id": "5d721035d6",
-   "title": "STAGE : Machine learning appliqué à la maintenance prédictive des équipements satellite",
-   "company": "HEMERIA",
-   "location": "Toulouse, Occitanie, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-machine-learning-applique-a-la-maintenance-predictive-des-equipements-satellite-toulouse-305674",
+   "id": "2e42f23792",
+   "title": "Senior Machine Learning Engineer (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-machine-learning-engineer-gilching-34898",
    "source": "Arbeitnow",
-   "posted": "2026-12-23",
+   "posted": "2026-12-25",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Capteurs",
+    "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
+   "id": "8c7d3eed7d",
+   "title": "Senior Cloud Engineer",
+   "company": "Sharkninjaoperatingllc",
+   "location": "Battersea Power Station",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/sharkninjaoperatingllc/senior-cloud-engineer-battersea-power-station-126839",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "IoT",
+    "Docker/Grafana"
+   ]
+  },
+  {
+   "id": "608ed108ab",
+   "title": "Forward Deployed Engineer, AI Adoption Acceleration",
+   "company": "Kong",
+   "location": "England, United Kingdom",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/kong/forward-deployed-engineer-ai-adoption-acceleration-england-185157",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
    "score": 56,
    "cat": "fw",
    "skills": [
@@ -569,24 +567,6 @@
    ]
   },
   {
-   "id": "a333b2eb7c",
-   "title": "Robotics Software Engineer",
-   "company": "Isembard",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/robotics-software-engineer-london-73936",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 52,
-   "cat": "cv",
-   "skills": [
-    "C/C++",
-    "Capteurs",
-    "Vision/OpenCV",
-    "Python"
-   ]
-  },
-  {
    "id": "c2533d7cde",
    "title": "Technical Consultant, NetSuite | Strategic",
    "company": "Ramp",
@@ -700,6 +680,21 @@
    "url": "https://jobicy.com/jobs/171138-forward-deployed-engineer-payments",
    "source": "Jobicy",
    "posted": "2026-12-24",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "2add4b46cb",
+   "title": "Attendee Data Coordinator",
+   "company": "Firstglobalmanagementservicesinc",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/firstglobalmanagementservicesinc/attendee-data-coordinator-363809",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
    "score": 52,
    "cat": "fw",
    "skills": [
@@ -835,33 +830,19 @@
    ]
   },
   {
-   "id": "c1d5fb284b",
-   "title": "Field Scoping Specialist",
-   "company": "Motive",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/169988-field-scoping-specialist",
-   "source": "Jobicy",
-   "posted": "2026-12-19",
-   "score": 46,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
-   "id": "2d62c5b8f9",
-   "title": "Accountant",
-   "company": "Canonical",
-   "location": "EMEA",
+   "id": "00f341e632",
+   "title": "Software Toolchain Engineer - Code Generation [M/F/D]",
+   "company": "SMAROBIX",
+   "location": "Dresden",
    "region": "eu",
-   "url": "https://jobicy.com/jobs/155841-accountant-5",
-   "source": "Jobicy",
-   "posted": "2026-12-20",
-   "score": 46,
-   "cat": "iot",
+   "url": "https://www.arbeitnow.com/jobs/companies/smarobix/software-toolchain-engineer-code-generation-dresden-275352",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 48,
+   "cat": "fw",
    "skills": [
-    "IoT"
+    "Embarqué",
+    "Capteurs"
    ]
   },
   {
@@ -947,21 +928,6 @@
    ]
   },
   {
-   "id": "d2a84fae2c",
-   "title": "Software Engineer in Test (f/m/d)",
-   "company": "Think Cell",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/think-cell/software-engineer-in-test-50042",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 44,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
-   ]
-  },
-  {
    "id": "1cd5e299a6",
    "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
    "company": "Imnoo AG",
@@ -992,6 +958,22 @@
    "cat": "cv",
    "skills": [
     "Vision/OpenCV"
+   ]
+  },
+  {
+   "id": "cac05327bc",
+   "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+   "company": "Canonical",
+   "location": "APAC,  EMEA",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
+   "source": "Jobicy",
+   "posted": "2026-12-24",
+   "score": 44,
+   "cat": "iot",
+   "skills": [
+    "C/C++",
+    "IoT"
    ]
   },
   {
@@ -1039,21 +1021,6 @@
     "Embarqué",
     "Firmware",
     "Capteurs"
-   ]
-  },
-  {
-   "id": "daad2fc7af",
-   "title": "Software Engineer - Wallets",
-   "company": "Rain",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170281-software-engineer-wallets",
-   "source": "Jobicy",
-   "posted": "2026-12-21",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -1209,21 +1176,6 @@
    ]
   },
   {
-   "id": "ea89e3fe82",
-   "title": "Product Owner (m/w/d) Hardware",
-   "company": "Janitza electronics GmbH",
-   "location": "Lahnau",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/janitza-electronics-gmbh/product-owner-hardware-lahnau-332713",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "314abf7489",
    "title": "Partner Strategy Architect",
    "company": "Amplitude",
@@ -1317,18 +1269,35 @@
    ]
   },
   {
-   "id": "9d3f7db80d",
-   "title": "Customer Engineer, APAC",
-   "company": "Cresta",
-   "location": "APAC",
+   "id": "d1e297e094",
+   "title": "Engineering Director - Business Data",
+   "company": "Canonical",
+   "location": "EMEA",
    "region": "eu",
-   "url": "https://jobicy.com/jobs/150935-customer-engineer-apac",
+   "url": "https://jobicy.com/jobs/171301-engineering-director-business-data-2",
    "source": "Jobicy",
-   "posted": "2026-12-21",
+   "posted": "2026-12-24",
+   "score": 38,
+   "cat": "iot",
+   "skills": [
+    "BLE Mesh",
+    "IoT",
+    "Python"
+   ]
+  },
+  {
+   "id": "a6230894b0",
+   "title": "Medior AI Engineer",
+   "company": "adesso Netherlands",
+   "location": "Utrecht, Utrecht, Nederland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/medior-ai-engineer-utrecht-267516",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
    "score": 38,
    "cat": "cv",
    "skills": [
-    "Edge AI",
+    "Vision/OpenCV",
     "Python"
    ]
   },
@@ -1427,6 +1396,23 @@
    ]
   },
   {
+   "id": "dba9f1e8ac",
+   "title": "Software Project Manager / Lead",
+   "company": "Qualinx",
+   "location": "Delft, Zuid-Holland, Netherlands",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/software-project-manager-lead-delft-354446",
+   "source": "Arbeitnow",
+   "posted": "2026-12-24",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "IoT",
+    "Capteurs"
+   ]
+  },
+  {
    "id": "f36661cf80",
    "title": "Software Systems Engineer - Software Health and Complexity",
    "company": "Zoox",
@@ -1439,21 +1425,6 @@
    "cat": "fw",
    "skills": [
     "FreeRTOS"
-   ]
-  },
-  {
-   "id": "afac634a4b",
-   "title": "Forward Deployed Engineer",
-   "company": "Roboflow",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/155803-forward-deployed-engineer-7",
-   "source": "Jobicy",
-   "posted": "2026-12-20",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
    ]
   },
   {
@@ -1656,19 +1627,19 @@
    ]
   },
   {
-   "id": "c6b23c50da",
-   "title": "Senior/Staff Software Engineer, Core Connectivity",
-   "company": "Zoox",
-   "location": "Foster City, CA",
-   "region": "world",
-   "url": "https://jobs.lever.co/zoox/beeb6f55-0d41-4481-a5d8-18b1f9b6657b",
-   "source": "Lever · zoox",
-   "posted": "2026-11-09",
-   "score": 30,
-   "cat": "fw",
+   "id": "823f428c54",
+   "title": "Engineering Manager, Commercial Systems",
+   "company": "Canonical",
+   "location": "EMEA",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2",
+   "source": "Jobicy",
+   "posted": "2026-12-25",
+   "score": 34,
+   "cat": "iot",
    "skills": [
-    "Firmware",
-    "Capteurs"
+    "BLE Mesh",
+    "IoT"
    ]
   },
   {
@@ -1745,38 +1716,6 @@
    "cat": "hw",
    "skills": [
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "0b3a39f8fa",
-   "title": "Senior Observability Architect | UK | Remote",
-   "company": "Grafana Labs",
-   "location": "UK",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/170267-senior-observability-architect-uk-remote",
-   "source": "Jobicy",
-   "posted": "2026-12-21",
-   "score": 28,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Docker/Grafana"
-   ]
-  },
-  {
-   "id": "32e2bdce46",
-   "title": "Senior Observability Architect | Netherlands | Remote",
-   "company": "Grafana Labs",
-   "location": "Netherlands",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/170264-senior-observability-architect-netherlands-remote",
-   "source": "Jobicy",
-   "posted": "2026-12-21",
-   "score": 28,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Docker/Grafana"
    ]
   },
   {
@@ -1858,6 +1797,24 @@
    "skills": [
     "IoT",
     "MQTT"
+   ]
+  },
+  {
+   "id": "0d530579d0",
+   "title": "Embedded Devices Software Solution Sales Manager (APAC)",
+   "company": "Canonical",
+   "location": "APAC",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/171271-embedded-devices-software-solution-sales-manager-apac-2",
+   "source": "Jobicy",
+   "posted": "2026-12-24",
+   "score": 26,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FreeRTOS",
+    "IoT",
+    "Linux embarqué"
    ]
   }
  ]
