@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T12:12+00:00",
+ "updated": "2026-12-25T17:56+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 41,
+  "Arbeitnow": 45,
   "Remote OK": 1,
   "Jobicy": 31,
   "Greenhouse · samsara": 0,
@@ -72,6 +72,24 @@
     "C/C++",
     "Capteurs",
     "Linux embarqué"
+   ]
+  },
+  {
+   "id": "195558b99d",
+   "title": "Embedded Software Engineer - Cybersecurity",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/embedded-software-engineer-cybersecurity-paris-115832",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 86,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Python"
    ]
   },
   {
@@ -444,37 +462,6 @@
    ]
   },
   {
-   "id": "3e7af828a8",
-   "title": "Customer Support Working Student - German Speaker",
-   "company": "Eye Security",
-   "location": "Netherlands",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/eye-security/customer-support-working-student-german-speaker-amsterdam-246705",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "b66eaf456f",
-   "title": "Afstudeeropdracht HBO – Digitale Bouwplaats & AI",
-   "company": "RECO",
-   "location": "Koudekerk aan den Rijn",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/reco/afstudeeropdracht-hbo-digitale-bouwplaats-ai-koudekerk-aan-den-rijn-80544",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 52,
-   "cat": "iot",
-   "skills": [
-    "IoT",
-    "Capteurs"
-   ]
-  },
-  {
    "id": "56e3a35a96",
    "title": "CRDT Software Engineer - Product",
    "company": "webAI",
@@ -687,6 +674,51 @@
    ]
   },
   {
+   "id": "3d07657266",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/flight-mechanics-engineer-system-identification-paris-279917",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "a804e0c9bd",
+   "title": "Early Talent – Internships & Apprenticeships",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/early-talent-internships-apprenticeships-paris-467646",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "842ad84e18",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "2add4b46cb",
    "title": "Attendee Data Coordinator",
    "company": "Firstglobalmanagementservicesinc",
@@ -699,22 +731,6 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
-   ]
-  },
-  {
-   "id": "395147b548",
-   "title": "Distributed Systems Testing Software Engineer, Python / Go",
-   "company": "Canonical",
-   "location": "Anywhere",
-   "region": "remote",
-   "url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go",
-   "source": "Jobicy",
-   "posted": "2026-12-22",
-   "score": 50,
-   "cat": "iot",
-   "skills": [
-    "IoT",
-    "Python"
    ]
   },
   {
@@ -747,22 +763,6 @@
    "skills": [
     "Embarqué",
     "C/C++"
-   ]
-  },
-  {
-   "id": "abbb9e6736",
-   "title": "Signal Processing Engineer (Radio)",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/signal-processing-engineer-radio-paris-32721",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 50,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "FPGA/VHDL"
    ]
   },
   {
@@ -1236,6 +1236,21 @@
    ]
   },
   {
+   "id": "5e6a4f5d0c",
+   "title": "Machine Learning Compiler Engineer",
+   "company": "Janestreet",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/machine-learning-compiler-engineer-london-260516",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "42e0bb6744",
    "title": "Traineeship Maart 2027: Ai & Innovation (Dutch Speaking)",
    "company": "Bit",
@@ -1266,6 +1281,22 @@
     "Embarqué",
     "Capteurs",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "2480d7d81d",
+   "title": "MLOps Field Engineer",
+   "company": "Canonical",
+   "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171516-mlops-field-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-25",
+   "score": 40,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "Python"
    ]
   },
   {
@@ -1349,21 +1380,6 @@
    ]
   },
   {
-   "id": "bbbb20c724",
-   "title": "Alliances & Channels Leader",
-   "company": "Canonical",
-   "location": "Anywhere",
-   "region": "remote",
-   "url": "https://jobicy.com/jobs/151015-alliances-channels-leader-2",
-   "source": "Jobicy",
-   "posted": "2026-12-22",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
    "id": "9e460c4848",
    "title": "Senior Firmware Engineer, Embedded Systems",
    "company": "Andurilindustries",
@@ -1410,6 +1426,51 @@
     "Embarqué",
     "IoT",
     "Capteurs"
+   ]
+  },
+  {
+   "id": "200b2d1e85",
+   "title": "Mobile Service Engineer – South England",
+   "company": "Hozah",
+   "location": "Remote – South England",
+   "region": "remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/mobile-service-engineer-south-england-birmingham-240266",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 36,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
+   "id": "bc046f395a",
+   "title": "Field Service Engineer – South England",
+   "company": "Hozah",
+   "location": "Remote – South England",
+   "region": "remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/field-service-engineer-south-england-birmingham-442207",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 36,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
+   "id": "5ab0cccbff",
+   "title": "Business Development Representative",
+   "company": "Canonical",
+   "location": "Anywhere",
+   "region": "remote",
+   "url": "https://jobicy.com/jobs/171502-business-development-representative-32",
+   "source": "Jobicy",
+   "posted": "2026-12-25",
+   "score": 36,
+   "cat": "iot",
+   "skills": [
+    "IoT"
    ]
   },
   {
