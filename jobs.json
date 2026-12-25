@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T17:56+00:00",
+ "updated": "2026-12-25T21:57+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 45,
+  "Arbeitnow": 42,
   "Remote OK": 1,
-  "Jobicy": 31,
+  "Jobicy": 33,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -33,26 +33,6 @@
     "Microcontrôleurs",
     "BLE Mesh",
     "IoT"
-   ]
-  },
-  {
-   "id": "434ac89c67",
-   "title": "Embedded Systems Engineer (m/w/d)",
-   "company": "PCB Arts GmbH",
-   "location": "Fürth",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/pcb-arts-gmbh/embedded-systems-engineer-furth-263992",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "Microcontrôleurs",
-    "Linux embarqué",
-    "Python",
-    "PCB/Altium"
    ]
   },
   {
@@ -127,6 +107,24 @@
     "Microcontrôleurs",
     "C/C++",
     "Capteurs"
+   ]
+  },
+  {
+   "id": "54c628776f",
+   "title": "Softwareentwickler Embedded Systems (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Dresden",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-76154",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 76,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Python"
    ]
   },
   {
@@ -345,22 +343,6 @@
    ]
   },
   {
-   "id": "76e574bc4e",
-   "title": "Software Engineer II - Embedded Platform",
-   "company": "Hudl",
-   "location": "Den Bosch",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/hudl/software-engineer-ii-embedded-platform-den-bosch-392450",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Edge AI"
-   ]
-  },
-  {
    "id": "10e84cd636",
    "title": "Working Student – Data Engineering & MLOps (m/f/d)",
    "company": "TYTAN Technologies GmbH",
@@ -489,23 +471,6 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
-   ]
-  },
-  {
-   "id": "44c620b5ec",
-   "title": "Devices & IOT Field Engineering Manager (Americas)",
-   "company": "Canonical",
-   "location": "LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/151016-devices-iot-field-engineering-manager-americas-2",
-   "source": "Jobicy",
-   "posted": "2026-12-22",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "IoT",
-    "Linux embarqué"
    ]
   },
   {
@@ -734,6 +699,21 @@
    ]
   },
   {
+   "id": "e10b7702cf",
+   "title": "Offensive Security Engineer",
+   "company": "Nebius",
+   "location": "Europe",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/171583-offensive-security-engineer-4",
+   "source": "Jobicy",
+   "posted": "2026-12-25",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
+   ]
+  },
+  {
    "id": "00cfac9419",
    "title": "Flight Software Engineer, Embedded C/C++, Air Dominance & Strike",
    "company": "Andurilindustries",
@@ -766,38 +746,6 @@
    ]
   },
   {
-   "id": "3be1370f2c",
-   "title": "Full Stack Engineer",
-   "company": "Spruce",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/full-stack-engineer-london-402507",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24",
-   "score": 50,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "42459f944e",
-   "title": "Product Engineer",
-   "company": "Spruce",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/spruce/product-engineer-london-13069",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24",
-   "score": 50,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "Vision/OpenCV"
-   ]
-  },
-  {
    "id": "baf88790e5",
    "title": "Deep Learning Engineer (Radar Computer Vision)",
    "company": "Robin Radar",
@@ -827,6 +775,24 @@
    "skills": [
     "Vision/OpenCV",
     "Edge AI"
+   ]
+  },
+  {
+   "id": "1611675ff4",
+   "title": "Senior Systems & Infrastructure Engineer",
+   "company": "Se3",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/se3/senior-systems-infrastructure-engineer-munich-11756",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 48,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "Capteurs",
+    "Vision/OpenCV",
+    "Python"
    ]
   },
   {
@@ -1251,6 +1217,21 @@
    ]
   },
   {
+   "id": "94b9ae7a94",
+   "title": "AI Applied Engineer",
+   "company": "Harness",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171590-ai-applied-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-25",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "42e0bb6744",
    "title": "Traineeship Maart 2027: Ai & Innovation (Dutch Speaking)",
    "company": "Bit",
@@ -1486,21 +1467,6 @@
    "cat": "fw",
    "skills": [
     "FreeRTOS"
-   ]
-  },
-  {
-   "id": "cdc7837f88",
-   "title": "SoC Architect",
-   "company": "Optiverus",
-   "location": "Amsterdam",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/soc-architect-amsterdam-287644",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 34,
-   "cat": "hw",
-   "skills": [
-    "FPGA/VHDL"
    ]
   },
   {
@@ -1777,6 +1743,22 @@
    "cat": "hw",
    "skills": [
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "b8448c6e66",
+   "title": "Technical Account Manager - C-UAS",
+   "company": "Axon",
+   "location": "Belgium",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/171564-technical-account-manager-c-uas-2",
+   "source": "Jobicy",
+   "posted": "2026-12-25",
+   "score": 30,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs"
    ]
   },
   {
