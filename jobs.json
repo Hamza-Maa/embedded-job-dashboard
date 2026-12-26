@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:59+00:00",
+ "updated": "2026-12-26T20:50+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
@@ -262,22 +262,6 @@
    ]
   },
   {
-   "id": "21eb2557aa",
-   "title": "Peer to Peer Software Engineer - Product",
-   "company": "webAI",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170461-peer-to-peer-software-engineer-product",
-   "source": "Jobicy",
-   "posted": "2026-12-22",
-   "score": 60,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++"
-   ]
-  },
-  {
    "id": "1b4e7e1077",
    "title": "Software Engineer - Database",
    "company": "Motherduck",
@@ -449,6 +433,22 @@
     "Firmware",
     "IoT",
     "Docker/Grafana"
+   ]
+  },
+  {
+   "id": "69a247c846",
+   "title": "System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem",
+   "company": "Canonical",
+   "location": "LATAM,  Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171865-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 54,
+   "cat": "iot",
+   "skills": [
+    "C/C++",
+    "IoT"
    ]
   },
   {
@@ -1012,6 +1012,23 @@
    ]
   },
   {
+   "id": "a0f7f7dee5",
+   "title": "Software Engineer (Python/Linux/Packaging)",
+   "company": "Canonical",
+   "location": "LATAM,  Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171863-software-engineer-python-linux-packaging-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 44,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "Docker/Grafana",
+    "Python"
+   ]
+  },
+  {
    "id": "493789c370",
    "title": "Contract Student Worker  – Firmware Engineer (FW Core System Services)",
    "company": "Zoox",
@@ -1378,23 +1395,6 @@
    ]
   },
   {
-   "id": "d1e297e094",
-   "title": "Engineering Director - Business Data",
-   "company": "Canonical",
-   "location": "EMEA",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/171301-engineering-director-business-data-2",
-   "source": "Jobicy",
-   "posted": "2026-12-24",
-   "score": 38,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "IoT",
-    "Python"
-   ]
-  },
-  {
    "id": "a6230894b0",
    "title": "Medior AI Engineer",
    "company": "adesso Netherlands",
@@ -1583,12 +1583,12 @@
    ]
   },
   {
-   "id": "e85bd2b5bb",
+   "id": "c091ce1e85",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-22",
    "score": 34,
