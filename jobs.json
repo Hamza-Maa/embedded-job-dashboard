@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T21:57+00:00",
+ "updated": "2026-12-26T11:40+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 42,
+  "Arbeitnow": 44,
   "Remote OK": 1,
-  "Jobicy": 33,
+  "Jobicy": 35,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -146,22 +146,6 @@
    ]
   },
   {
-   "id": "794b638036",
-   "title": "Named Technical Support Engineer",
-   "company": "Roboflow",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/153634-named-technical-support-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-22",
-   "score": 66,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Vision/OpenCV"
-   ]
-  },
-  {
    "id": "0a5a1f4796",
    "title": "Embedded Firmware Engineer",
    "company": "Flyzipline",
@@ -293,19 +277,35 @@
    ]
   },
   {
-   "id": "f41ddc0a9b",
-   "title": "Embedded Test Engineer",
-   "company": "Priva",
-   "location": "De Lier, Zuid-Holland, Netherlands",
+   "id": "13e2f2c16a",
+   "title": "Outbound Account Development Representative - DACH",
+   "company": "Samsara",
+   "location": "Germany",
    "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/priva/embedded-test-engineer-de-lier-393520",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 58,
-   "cat": "fw",
+   "url": "https://jobicy.com/jobs/171773-outbound-account-development-representative-dach-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 60,
+   "cat": "iot",
    "skills": [
-    "Embarqué",
-    "Capteurs"
+    "IoT",
+    "Edge AI"
+   ]
+  },
+  {
+   "id": "160538da2c",
+   "title": "Inbound Account Development Representative - DACH",
+   "company": "Samsara",
+   "location": "Germany",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/171769-inbound-account-development-representative-dach-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 60,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "Edge AI"
    ]
   },
   {
@@ -322,6 +322,25 @@
    "skills": [
     "Embarqué",
     "Capteurs"
+   ]
+  },
+  {
+   "id": "5febd202e7",
+   "title": "Senior Software Engineer - Test Infrastructure",
+   "company": "Loftorbital",
+   "location": "Toulouse, Occitanie",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/senior-software-engineer-test-infrastructure-toulouse-occitanie-436873",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Microcontrôleurs",
+    "Capteurs",
+    "Linux embarqué",
+    "Python"
    ]
   },
   {
@@ -489,36 +508,6 @@
    ]
   },
   {
-   "id": "f68c625370",
-   "title": "Technischer Projektleiter – Elektronische Geräteentwicklung (m/w/d) Vorstellung auf CTO-Ebene",
-   "company": "wabcon",
-   "location": "Dresden",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/wabcon/technischer-projektleiter-elektronische-gerateentwicklung-vorstellung-auf-cto-ebene-dresden-367374",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "992d5c2a6e",
-   "title": "Compliance Counsel",
-   "company": "Alan",
-   "location": "Anywhere in France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/alan/compliance-counsel-anywhere-in-france-157986",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "c2533d7cde",
    "title": "Technical Consultant, NetSuite | Strategic",
    "company": "Ramp",
@@ -639,6 +628,36 @@
    ]
   },
   {
+   "id": "b9964213b4",
+   "title": "User Researcher",
+   "company": "Dust",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/dust/user-researcher-paris-181295",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "becb0af239",
+   "title": "DevOps Engineer W/M (remote) 🇪🇺",
+   "company": "Pennylane SAS",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "3d07657266",
    "title": "Flight Mechanics Engineer - System Identification",
    "company": "Signal Processing Engineer (RF Processing & Analytics)",
@@ -654,12 +673,12 @@
    ]
   },
   {
-   "id": "a804e0c9bd",
-   "title": "Early Talent – Internships & Apprenticeships",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/early-talent-internships-apprenticeships-paris-467646",
+   "id": "842ad84e18",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
    "source": "Arbeitnow",
    "posted": "2026-12-25",
    "score": 52,
@@ -669,12 +688,12 @@
    ]
   },
   {
-   "id": "842ad84e18",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
+   "id": "a804e0c9bd",
+   "title": "Early Talent – Internships & Apprenticeships",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/early-talent-internships-apprenticeships-paris-467646",
    "source": "Arbeitnow",
    "posted": "2026-12-25",
    "score": 52,
@@ -711,6 +730,36 @@
    "cat": "fw",
    "skills": [
     "Firmware"
+   ]
+  },
+  {
+   "id": "1e0c8c259c",
+   "title": "STAGE Conseiller client / service client (H/F) Wambrechies",
+   "company": "Le Fourgon",
+   "location": "Wambrechies, Hauts-de-France, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/le-fourgon/stage-conseiller-client-service-client-h-f-wambrechies-315744",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "9416fe9e7d",
+   "title": "Product Designer",
+   "company": "360Learning",
+   "location": "Paris, Remote",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-product-designer-10960",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -812,18 +861,19 @@
    ]
   },
   {
-   "id": "9d43f6f690",
-   "title": "Associate Linux Support Engineer",
-   "company": "Canonical",
-   "location": "Anywhere",
-   "region": "remote",
-   "url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-22",
-   "score": 46,
-   "cat": "iot",
+   "id": "41ee2ecb9f",
+   "title": "Physical Verification Engineer",
+   "company": "Salience Labs",
+   "location": "Oxford, United Kingdom",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/salience-labs/physical-verification-engineer-oxford-403388",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 48,
+   "cat": "hw",
    "skills": [
-    "IoT"
+    "Python",
+    "FPGA/VHDL"
    ]
   },
   {
@@ -846,22 +896,6 @@
    ]
   },
   {
-   "id": "29e10b43d5",
-   "title": "Softwareentwickler C#/.NET – Prüf- und Produktionssysteme (m/w/d)",
-   "company": "Smart Battery Solutions GmbH",
-   "location": "Kleinostheim",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/smart-battery-solutions-gmbh/softwareentwickler-c-net-pruf-und-produktionssysteme-kleinostheim-309481",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 46,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "Docker/Grafana"
-   ]
-  },
-  {
    "id": "569f9a2554",
    "title": "Forward Deployed Engineer – Google Cloud & Gemini Enterprise",
    "company": "SFEIR",
@@ -875,6 +909,36 @@
    "skills": [
     "Embarqué",
     "Python"
+   ]
+  },
+  {
+   "id": "ad6c9a8551",
+   "title": "Order Management Specialist",
+   "company": "Samsara",
+   "location": "Mexico",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171772-order-management-specialist-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
+   "id": "7d991515ca",
+   "title": "Collections Analyst I",
+   "company": "Samsara",
+   "location": "Mexico",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171694-collections-analyst-i-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
    ]
   },
   {
@@ -1217,6 +1281,21 @@
    ]
   },
   {
+   "id": "1e6c6de4db",
+   "title": "Founding Engineer",
+   "company": "Atomic",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171614-founding-engineer-2",
+   "source": "Jobicy",
+   "posted": "2026-12-25",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "94b9ae7a94",
    "title": "AI Applied Engineer",
    "company": "Harness",
@@ -1225,6 +1304,21 @@
    "url": "https://jobicy.com/jobs/171590-ai-applied-engineer",
    "source": "Jobicy",
    "posted": "2026-12-25",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "0bd01c3f1a",
+   "title": "Project Beid - Korean E-commerce Product Matching Annotator",
+   "company": "Welo Global",
+   "location": "Australia,  Canada,  China,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171738-project-beid-korean-e-commerce-product-matching-annotator-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1346,21 +1440,6 @@
    ]
   },
   {
-   "id": "b5632e7186",
-   "title": "Software Engineer - Cloud",
-   "company": "Priva",
-   "location": "De Lier, Zuid-Holland, Netherlands",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/priva/software-engineer-cloud-de-lier-194915",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
    "id": "9e460c4848",
    "title": "Senior Firmware Engineer, Embedded Systems",
    "company": "Andurilindustries",
@@ -1452,6 +1531,22 @@
    "cat": "iot",
    "skills": [
     "IoT"
+   ]
+  },
+  {
+   "id": "39f3b75b20",
+   "title": "PCB DESIGN ENGINEER 80-100% (m/f/d)",
+   "company": "Veratron AG",
+   "location": "Rüthi, Sankt Gallen, Schweiz",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/veratron-ag/pcb-design-engineer-80-100-ruthi-249400",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26",
+   "score": 36,
+   "cat": "hw",
+   "skills": [
+    "Capteurs",
+    "PCB/Altium"
    ]
   },
   {
@@ -1591,61 +1686,14 @@
    ]
   },
   {
-   "id": "c88a0e790c",
-   "title": "Interim Financial Controller",
-   "company": "Ultralytics",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ultralytics/interim-financial-controller-london-367510",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "7a5f755832",
-   "title": "Sr. Project Manager (Midwest)",
+   "id": "3c678f4467",
+   "title": "Sr. Project Manager (Texas)",
    "company": "Kontakt.io",
    "location": "USA",
    "region": "world",
-   "url": "https://jobicy.com/jobs/171081-sr-project-manager-midwest",
+   "url": "https://jobicy.com/jobs/171611-sr-project-manager-texas",
    "source": "Jobicy",
-   "posted": "2026-12-24",
-   "score": 34,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "IoT"
-   ]
-  },
-  {
-   "id": "e4f4426d1c",
-   "title": "Sr. Project Manager (NY/NJ/CT)",
-   "company": "Kontakt.io",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/171078-sr-project-manager-ny-nj-ct",
-   "source": "Jobicy",
-   "posted": "2026-12-24",
-   "score": 34,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "IoT"
-   ]
-  },
-  {
-   "id": "d8ad3eca41",
-   "title": "Sr. Project Manager (West)",
-   "company": "Kontakt.io",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/171074-sr-project-manager-west",
-   "source": "Jobicy",
-   "posted": "2026-12-24",
+   "posted": "2026-12-25",
    "score": 34,
    "cat": "iot",
    "skills": [
@@ -1759,6 +1807,22 @@
    "skills": [
     "Embarqué",
     "Capteurs"
+   ]
+  },
+  {
+   "id": "519728e8ca",
+   "title": "Sr Data Platform Engineer",
+   "company": "dataiku",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
    ]
   },
   {
