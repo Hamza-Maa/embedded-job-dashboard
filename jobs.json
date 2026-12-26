@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T11:40+00:00",
+ "updated": "2026-12-26T16:59+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 44,
+  "Arbeitnow": 43,
   "Remote OK": 1,
-  "Jobicy": 35,
+  "Jobicy": 37,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -110,6 +110,25 @@
    ]
   },
   {
+   "id": "11bc598926",
+   "title": "Intern - Machine Learning 12 months (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/intern-machine-learning-12-months-gilching-262891",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26",
+   "score": 80,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs",
+    "Docker/Grafana",
+    "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
    "id": "54c628776f",
    "title": "Softwareentwickler Embedded Systems (m/w/d)",
    "company": "MY Humancapital GmbH",
@@ -143,6 +162,22 @@
     "C/C++",
     "BLE Mesh",
     "Python"
+   ]
+  },
+  {
+   "id": "23934cc32a",
+   "title": "IoT Field Engineer - China & Region",
+   "company": "Canonical",
+   "location": "China",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171829-iot-field-engineer-china-region-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 68,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "IoT"
    ]
   },
   {
@@ -417,22 +452,6 @@
    ]
   },
   {
-   "id": "608ed108ab",
-   "title": "Forward Deployed Engineer, AI Adoption Acceleration",
-   "company": "Kong",
-   "location": "England, United Kingdom",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/kong/forward-deployed-engineer-ai-adoption-acceleration-england-185157",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Python"
-   ]
-  },
-  {
    "id": "e158420c3d",
    "title": "Firmware Engineer Intern (Summer 2027) ",
    "company": "Flyzipline",
@@ -469,21 +488,6 @@
    "location": "USA",
    "region": "world",
    "url": "https://jobicy.com/jobs/170468-crdt-software-engineer-product",
-   "source": "Jobicy",
-   "posted": "2026-12-22",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "d6ffdcf342",
-   "title": "Payments & Lending Counsel",
-   "company": "Scale LLP",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170455-payments-lending-counsel",
    "source": "Jobicy",
    "posted": "2026-12-22",
    "score": 52,
@@ -658,21 +662,6 @@
    ]
   },
   {
-   "id": "3d07657266",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/flight-mechanics-engineer-system-identification-paris-279917",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "842ad84e18",
    "title": "Flight Mechanics Engineer - System Identification",
    "company": "Harmattan Ai",
@@ -688,12 +677,12 @@
    ]
   },
   {
-   "id": "a804e0c9bd",
-   "title": "Early Talent – Internships & Apprenticeships",
+   "id": "3d07657266",
+   "title": "Flight Mechanics Engineer - System Identification",
    "company": "Signal Processing Engineer (RF Processing & Analytics)",
    "location": "Paris",
    "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/early-talent-internships-apprenticeships-paris-467646",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/flight-mechanics-engineer-system-identification-paris-279917",
    "source": "Arbeitnow",
    "posted": "2026-12-25",
    "score": 52,
@@ -703,12 +692,12 @@
    ]
   },
   {
-   "id": "2add4b46cb",
-   "title": "Attendee Data Coordinator",
-   "company": "Firstglobalmanagementservicesinc",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/firstglobalmanagementservicesinc/attendee-data-coordinator-363809",
+   "id": "a804e0c9bd",
+   "title": "Early Talent – Internships & Apprenticeships",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/early-talent-internships-apprenticeships-paris-467646",
    "source": "Arbeitnow",
    "posted": "2026-12-25",
    "score": 52,
@@ -792,6 +781,22 @@
    "skills": [
     "Embarqué",
     "C/C++"
+   ]
+  },
+  {
+   "id": "bdd38bd673",
+   "title": "Software Engineer - Python - Cloud - graduate level",
+   "company": "Canonical",
+   "location": "LATAM,  Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171835-software-engineer-python-cloud-graduate-level-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 50,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "Python"
    ]
   },
   {
@@ -912,6 +917,22 @@
    ]
   },
   {
+   "id": "918b5e3ef5",
+   "title": "Software Engineer, Full Stack - UK",
+   "company": "Ema",
+   "location": "London (Hybrid)",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ema/software-engineer-full-stack-uk-london-hybrid-189003",
+   "source": "Arbeitnow",
+   "posted": "2026-12-26",
+   "score": 46,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "ad6c9a8551",
    "title": "Order Management Specialist",
    "company": "Samsara",
@@ -991,22 +1012,6 @@
    ]
   },
   {
-   "id": "cac05327bc",
-   "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
-   "company": "Canonical",
-   "location": "APAC,  EMEA",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
-   "source": "Jobicy",
-   "posted": "2026-12-24",
-   "score": 44,
-   "cat": "iot",
-   "skills": [
-    "C/C++",
-    "IoT"
-   ]
-  },
-  {
    "id": "493789c370",
    "title": "Contract Student Worker  – Firmware Engineer (FW Core System Services)",
    "company": "Zoox",
@@ -1034,23 +1039,6 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
-   ]
-  },
-  {
-   "id": "9c6d30b5ec",
-   "title": "Senior Firmware Engineer II (AI Native)",
-   "company": "Life360",
-   "location": "Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/169996-senior-firmware-engineer-ii-ai-native",
-   "source": "Jobicy",
-   "posted": "2026-12-19",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "Capteurs"
    ]
   },
   {
@@ -1311,6 +1299,21 @@
    ]
   },
   {
+   "id": "678168371e",
+   "title": "Forward Deployed Engineer - Curveglass",
+   "company": "AE Studio",
+   "location": "UAE",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/171791-forward-deployed-engineer-curveglass",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "0bd01c3f1a",
    "title": "Project Beid - Korean E-commerce Product Matching Annotator",
    "company": "Welo Global",
@@ -1550,6 +1553,21 @@
    ]
   },
   {
+   "id": "b8f4cad11a",
+   "title": "Alliances Field Engineer",
+   "company": "Canonical",
+   "location": "Anywhere",
+   "region": "remote",
+   "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 36,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
    "id": "f36661cf80",
    "title": "Software Systems Engineer - Software Health and Complexity",
    "company": "Zoox",
@@ -1648,21 +1666,6 @@
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/4734570007?gh_jid=4734570007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-22",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "a62c375c6a",
-   "title": "Data Annotation Contributor - EEA Based",
-   "company": "Lightly AG",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/lightly-ag/data-annotation-contributor-eea-based-berlin-204071",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
    "score": 34,
    "cat": "cv",
    "skills": [
@@ -1810,12 +1813,12 @@
    ]
   },
   {
-   "id": "519728e8ca",
+   "id": "63ed58d9a7",
    "title": "Sr Data Platform Engineer",
    "company": "dataiku",
    "location": "Remote",
    "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+   "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338",
    "source": "Arbeitnow",
    "posted": "2026-12-26",
    "score": 28,
@@ -1922,6 +1925,22 @@
     "FreeRTOS",
     "IoT",
     "Linux embarqué"
+   ]
+  },
+  {
+   "id": "51f2fe047a",
+   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+   "company": "Canonical",
+   "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 26,
+   "cat": "iot",
+   "skills": [
+    "C/C++",
+    "IoT"
    ]
   }
  ]
