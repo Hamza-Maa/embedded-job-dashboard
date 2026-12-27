@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T11:47+00:00",
+ "updated": "2026-12-27T17:30+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 41,
+  "Arbeitnow": 40,
   "Remote OK": 2,
-  "Jobicy": 39,
+  "Jobicy": 37,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -437,21 +437,6 @@
    ]
   },
   {
-   "id": "586e25bd7f",
-   "title": "Physical Security Systems Administrator",
-   "company": "Bogaard Group International",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170188-physical-security-systems-administrator",
-   "source": "Jobicy",
-   "posted": "2026-12-20",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
-   ]
-  },
-  {
    "id": "1bba737ba6",
    "title": "2027 Firmware Engineer Intern",
    "company": "Andurilindustries",
@@ -557,21 +542,6 @@
    ]
   },
   {
-   "id": "a36277e937",
-   "title": "Business Development Working Student (German-speaking)",
-   "company": "via",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/via/business-development-working-student-german-speaking-berlin-36175",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "6466d0f708",
    "title": "Forward Deployed Engineer, Payments",
    "company": "Polygon Labs",
@@ -580,21 +550,6 @@
    "url": "https://jobicy.com/jobs/171138-forward-deployed-engineer-payments",
    "source": "Jobicy",
    "posted": "2026-12-24",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "842ad84e18",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
    "score": 52,
    "cat": "fw",
    "skills": [
@@ -653,6 +608,21 @@
    "location": "Paris",
    "region": "fr",
    "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/early-talent-internships-apprenticeships-paris-467646",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "842ad84e18",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
    "source": "Arbeitnow",
    "posted": "2026-12-25",
    "score": 52,
@@ -1015,21 +985,6 @@
    ]
   },
   {
-   "id": "3e4c4df660",
-   "title": "Computer Radar Software Engineer for Drone Systems (m/w/d)",
-   "company": "Alpineeagle",
-   "location": "Karlsruhe, Baden-Württemberg, München, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/computer-radar-software-engineer-for-drone-systems-karlsruhe-baden-wurttemberg-munchen-bavaria-196576",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24",
-   "score": 44,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV"
-   ]
-  },
-  {
    "id": "a0f7f7dee5",
    "title": "Software Engineer (Python/Linux/Packaging)",
    "company": "Canonical",
@@ -1076,21 +1031,6 @@
     "BLE Mesh",
     "IoT",
     "MQTT"
-   ]
-  },
-  {
-   "id": "a9064e79e5",
-   "title": "Mission Integration Engineer, Mobile",
-   "company": "webAI",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170486-mission-integration-engineer-mobile",
-   "source": "Jobicy",
-   "posted": "2026-12-22",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -1267,21 +1207,6 @@
    "url": "https://www.arbeitnow.fr/jobs/companies/qonto/operations-engineer-paris-169406",
    "source": "Arbeitnow",
    "posted": "2026-12-24",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "5e6a4f5d0c",
-   "title": "Machine Learning Compiler Engineer",
-   "company": "Janestreet",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/machine-learning-compiler-engineer-london-260516",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1569,6 +1494,36 @@
    ]
   },
   {
+   "id": "06858cb3b4",
+   "title": "Entwickler SAP Global Trade Services (GTS) (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
+   "score": 36,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
+   "id": "7ae9c5fda8",
+   "title": "SAP Technical Consultant / Solution Architect (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-technical-consultant-solution-architect-heidelberg-256901",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
+   "score": 36,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
    "id": "f36661cf80",
    "title": "Software Systems Engineer - Software Health and Complexity",
    "company": "Zoox",
@@ -1714,6 +1669,22 @@
    "url": "https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2",
    "source": "Jobicy",
    "posted": "2026-12-25",
+   "score": 34,
+   "cat": "iot",
+   "skills": [
+    "BLE Mesh",
+    "IoT"
+   ]
+  },
+  {
+   "id": "860ddf2e7f",
+   "title": "Senior Consultant SAP Cloud und Process Integration (m/w/d)",
+   "company": "cbs Corporate Business Solutions GmbH",
+   "location": "Heidelberg, Baden-Württemberg, Deutschland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
    "score": 34,
    "cat": "iot",
    "skills": [
@@ -1892,22 +1863,6 @@
    "skills": [
     "Embarqué",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "4619a7a7ce",
-   "title": "(Senior) Software Engineer - Device Connectivity (Go)",
-   "company": "Jobgether",
-   "location": "Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/jobgether/senior-software-engineer-device-connectivity-go-germany-70668",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24",
-   "score": 26,
-   "cat": "iot",
-   "skills": [
-    "IoT",
-    "MQTT"
    ]
   },
   {
