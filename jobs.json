@@ -1,40 +1,20 @@
 {
- "updated": "2026-12-26T20:50+00:00",
+ "updated": "2026-12-27T11:47+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 43,
-  "Remote OK": 1,
-  "Jobicy": 37,
+  "Arbeitnow": 41,
+  "Remote OK": 2,
+  "Jobicy": 39,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
   "Greenhouse · flyzipline": 8,
   "Greenhouse · wiliot": "erreur: HTTPError",
-  "Lever · zoox": 8,
+  "Lever · zoox": 7,
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
-  {
-   "id": "9b90c7fda5",
-   "title": "IoT Embedded Systems Engineer",
-   "company": "SwissPeak Partners GmbH",
-   "location": "Bern, Berne, Switzerland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-154802",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "STM32",
-    "Microcontrôleurs",
-    "BLE Mesh",
-    "IoT"
-   ]
-  },
   {
    "id": "71aef2d4e4",
    "title": "Runtime Systems Engineer [M/F/D]",
@@ -52,6 +32,46 @@
     "C/C++",
     "Capteurs",
     "Linux embarqué"
+   ]
+  },
+  {
+   "id": "6e516db99d",
+   "title": "IoT Embedded Systems Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Bern, Berne, Switzerland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-202861",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "STM32",
+    "Microcontrôleurs",
+    "BLE Mesh",
+    "IoT"
+   ]
+  },
+  {
+   "id": "b7197c230f",
+   "title": "Embedded Software Engineer",
+   "company": "Hypersonica",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/embedded-software-engineer-munich-182695",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
+   "score": 96,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FreeRTOS",
+    "C/C++",
+    "Capteurs",
+    "Linux embarqué",
+    "FPGA/VHDL"
    ]
   },
   {
@@ -147,24 +167,6 @@
    ]
   },
   {
-   "id": "52b4bba266",
-   "title": "Edge Network Software Engineer",
-   "company": "webAI",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170474-edge-network-software-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-22",
-   "score": 70,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "BLE Mesh",
-    "Python"
-   ]
-  },
-  {
    "id": "23934cc32a",
    "title": "IoT Field Engineer - China & Region",
    "company": "Canonical",
@@ -178,6 +180,26 @@
    "skills": [
     "Firmware",
     "IoT"
+   ]
+  },
+  {
+   "id": "3ac1acb6a0",
+   "title": "Senior Embedded Software Engineer",
+   "company": "Hypersonica",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-embedded-software-engineer-munich-136610",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
+   "score": 68,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FreeRTOS",
+    "C/C++",
+    "Capteurs",
+    "Linux embarqué",
+    "FPGA/VHDL"
    ]
   },
   {
@@ -328,22 +350,6 @@
    ]
   },
   {
-   "id": "b1cea6f982",
-   "title": "Communications Engineer [M/F/D)",
-   "company": "SMAROBIX",
-   "location": "Dresden",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/smarobix/communications-engineer-dresden-137473",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 58,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs"
-   ]
-  },
-  {
    "id": "5febd202e7",
    "title": "Senior Software Engineer - Test Infrastructure",
    "company": "Loftorbital",
@@ -381,24 +387,6 @@
    ]
   },
   {
-   "id": "10e84cd636",
-   "title": "Working Student – Data Engineering & MLOps (m/f/d)",
-   "company": "TYTAN Technologies GmbH",
-   "location": "Munich, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/working-student-data-engineering-mlops-munich-363574",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs",
-    "Docker/Grafana",
-    "Python"
-   ]
-  },
-  {
    "id": "2e42f23792",
    "title": "Senior Machine Learning Engineer (m/f/d)",
    "company": "Quantum-Systems GmbH",
@@ -415,24 +403,6 @@
     "Capteurs",
     "Vision/OpenCV",
     "Python"
-   ]
-  },
-  {
-   "id": "8c7d3eed7d",
-   "title": "Senior Cloud Engineer",
-   "company": "Sharkninjaoperatingllc",
-   "location": "Battersea Power Station",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/sharkninjaoperatingllc/senior-cloud-engineer-battersea-power-station-126839",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "IoT",
-    "Docker/Grafana"
    ]
   },
   {
@@ -479,21 +449,6 @@
    "cat": "fw",
    "skills": [
     "Firmware"
-   ]
-  },
-  {
-   "id": "56e3a35a96",
-   "title": "CRDT Software Engineer - Product",
-   "company": "webAI",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170468-crdt-software-engineer-product",
-   "source": "Jobicy",
-   "posted": "2026-12-22",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -632,6 +587,21 @@
    ]
   },
   {
+   "id": "842ad84e18",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "b9964213b4",
    "title": "User Researcher",
    "company": "Dust",
@@ -653,21 +623,6 @@
    "location": "Remote",
    "region": "remote",
    "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "842ad84e18",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
    "source": "Arbeitnow",
    "posted": "2026-12-25",
    "score": 52,
@@ -752,6 +707,53 @@
    ]
   },
   {
+   "id": "40edf0a795",
+   "title": "Trading Analytics Developer, Quantitative Trading",
+   "company": "Crypto.com",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cryptocom/trading-analytics-developer-quantitative-trading-london-392843",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
+   "score": 52,
+   "cat": "cv",
+   "skills": [
+    "Docker/Grafana",
+    "Edge AI",
+    "Python"
+   ]
+  },
+  {
+   "id": "5acb0aca30",
+   "title": "Internal Control Business Partner",
+   "company": "Nebius",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/172073-internal-control-business-partner-2",
+   "source": "Jobicy",
+   "posted": "2026-12-27",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "696189620c",
+   "title": "Support Engineer I | UK",
+   "company": "ExtraHop",
+   "location": "UK",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/172063-support-engineer-i-uk-2",
+   "source": "Jobicy",
+   "posted": "2026-12-27",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
+   ]
+  },
+  {
    "id": "00cfac9419",
    "title": "Flight Software Engineer, Embedded C/C++, Air Dominance & Strike",
    "company": "Andurilindustries",
@@ -781,6 +783,22 @@
    "skills": [
     "Embarqué",
     "C/C++"
+   ]
+  },
+  {
+   "id": "4c9239e844",
+   "title": "Full Stack Software Engineer",
+   "company": "SkyCell AG",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+   "source": "Remote OK",
+   "posted": "2026-12-26",
+   "score": 50,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "Docker/Grafana"
    ]
   },
   {
@@ -1026,21 +1044,6 @@
     "IoT",
     "Docker/Grafana",
     "Python"
-   ]
-  },
-  {
-   "id": "493789c370",
-   "title": "Contract Student Worker  – Firmware Engineer (FW Core System Services)",
-   "company": "Zoox",
-   "location": "Foster City, CA",
-   "region": "world",
-   "url": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68",
-   "source": "Lever · zoox",
-   "posted": "2026-11-11",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
    ]
   },
   {
@@ -1316,6 +1319,21 @@
    ]
   },
   {
+   "id": "acfa91feb9",
+   "title": "Privacy Counsel",
+   "company": "Instacart",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/172014-privacy-counsel-3",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "678168371e",
    "title": "Forward Deployed Engineer - Curveglass",
    "company": "AE Studio",
@@ -1346,6 +1364,36 @@
    ]
   },
   {
+   "id": "7250e3dcac",
+   "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
+   "company": "Nebius",
+   "location": "Europe",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/171913-site-reliability-engineer-gpu-cluster-qualification-performance",
+   "source": "Jobicy",
+   "posted": "2026-12-26",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Firmware"
+   ]
+  },
+  {
+   "id": "5d88b01e93",
+   "title": "Chief Engineer, Maritime",
+   "company": "Uforce",
+   "location": "United Kingdom - London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/uforce/chief-engineer-maritime-london-41021",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "42e0bb6744",
    "title": "Traineeship Maart 2027: Ai & Innovation (Dutch Speaking)",
    "company": "Bit",
@@ -1359,23 +1407,6 @@
    "skills": [
     "Capteurs",
     "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "de79775e4d",
-   "title": "(Senior) Technical Project Manager - Electronics Systems (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-technical-project-manager-electronics-systems-gilching-217274",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 40,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs",
-    "PCB/Altium"
    ]
   },
   {
@@ -1489,36 +1520,6 @@
     "Embarqué",
     "IoT",
     "Capteurs"
-   ]
-  },
-  {
-   "id": "200b2d1e85",
-   "title": "Mobile Service Engineer – South England",
-   "company": "Hozah",
-   "location": "Remote – South England",
-   "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/mobile-service-engineer-south-england-birmingham-240266",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
-   "id": "bc046f395a",
-   "title": "Field Service Engineer – South England",
-   "company": "Hozah",
-   "location": "Remote – South England",
-   "region": "remote",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/field-service-engineer-south-england-birmingham-442207",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
    ]
   },
   {
