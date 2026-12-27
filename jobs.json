@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T17:30+00:00",
+ "updated": "2026-12-27T21:26+00:00",
  "sample": false,
  "sources": {
   "Remotive": 1,
-  "Arbeitnow": 40,
+  "Arbeitnow": 44,
   "Remote OK": 2,
   "Jobicy": 37,
   "Greenhouse · samsara": 0,
@@ -167,6 +167,24 @@
    ]
   },
   {
+   "id": "cdd407315b",
+   "title": "ML Engineer - Internship",
+   "company": "Alta Ares",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/ml-engineer-internship-paris-491049",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
+   "score": 74,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Docker/Grafana",
+    "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
    "id": "23934cc32a",
    "title": "IoT Field Engineer - China & Region",
    "company": "Canonical",
@@ -200,6 +218,22 @@
     "Capteurs",
     "Linux embarqué",
     "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "7fd48bce36",
+   "title": "Machine Learning Researcher",
+   "company": "Neuphonic",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/machine-learning-researcher-london-170517",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
+   "score": 66,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Edge AI"
    ]
   },
   {
@@ -279,6 +313,23 @@
    "cat": "fw",
    "skills": [
     "Firmware",
+    "C/C++",
+    "Python"
+   ]
+  },
+  {
+   "id": "e591e047c2",
+   "title": "GNC Engineer H/F",
+   "company": "Alta Ares",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/alta-ares/gnc-engineer-h-f-paris-208440",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
+   "score": 64,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
     "C/C++",
     "Python"
    ]
@@ -1777,6 +1828,22 @@
    "url": "https://jobicy.com/jobs/171564-technical-account-manager-c-uas-2",
    "source": "Jobicy",
    "posted": "2026-12-25",
+   "score": 30,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs"
+   ]
+  },
+  {
+   "id": "ad84c413ae",
+   "title": "Global Product Manager - Machine Vision (m/f/d)",
+   "company": "Vision Markets - Your global growth in Machine Vision",
+   "location": "Berlin",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764",
+   "source": "Arbeitnow",
+   "posted": "2026-12-27",
    "score": 30,
    "cat": "fw",
    "skills": [
