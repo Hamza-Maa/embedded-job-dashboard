@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T21:26+00:00",
+ "updated": "2026-12-28T14:15+00:00",
  "sample": false,
  "sources": {
-  "Remotive": 1,
-  "Arbeitnow": 44,
+  "Remotive": 0,
+  "Arbeitnow": 45,
   "Remote OK": 2,
-  "Jobicy": 37,
+  "Jobicy": 31,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -90,23 +90,6 @@
     "Firmware",
     "C/C++",
     "Python"
-   ]
-  },
-  {
-   "id": "85a7f60edc",
-   "title": "Field Hardware Engineer",
-   "company": "Geotab",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/163564-field-hardware-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-21",
-   "score": 82,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "IoT",
-    "Vision/OpenCV"
    ]
   },
   {
@@ -237,6 +220,22 @@
    ]
   },
   {
+   "id": "ed0411f394",
+   "title": "Product Counsel",
+   "company": "Instacart",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/172284-product-counsel-3",
+   "source": "Jobicy",
+   "posted": "2026-12-27",
+   "score": 66,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Edge AI"
+   ]
+  },
+  {
    "id": "0a5a1f4796",
    "title": "Embedded Firmware Engineer",
    "company": "Flyzipline",
@@ -245,22 +244,6 @@
    "url": "https://www.zipline.com/open-roles/7989547003?gh_jid=7989547003",
    "source": "Greenhouse · flyzipline",
    "posted": "2026-12-17",
-   "score": 64,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
-   "id": "50cb314420",
-   "title": "Security Systems Solutions Engineer",
-   "company": "Bogaard Group International",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/163465-security-systems-solutions-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-21",
    "score": 64,
    "cat": "fw",
    "skills": [
@@ -351,24 +334,6 @@
    ]
   },
   {
-   "id": "4cc5b26384",
-   "title": "Business Development Manager (Edge AI/Physical AI)",
-   "company": "Innatera",
-   "location": "Rijswijk Office",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/innatera/business-development-manager-edge-ai-physical-ai-rijswijk-384811",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 60,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "IoT",
-    "Capteurs",
-    "Edge AI"
-   ]
-  },
-  {
    "id": "13e2f2c16a",
    "title": "Outbound Account Development Representative - DACH",
    "company": "Samsara",
@@ -438,25 +403,6 @@
    ]
   },
   {
-   "id": "2e42f23792",
-   "title": "Senior Machine Learning Engineer (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-machine-learning-engineer-gilching-34898",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Capteurs",
-    "Vision/OpenCV",
-    "Python"
-   ]
-  },
-  {
    "id": "69a247c846",
    "title": "System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem",
    "company": "Canonical",
@@ -500,81 +446,6 @@
    "cat": "fw",
    "skills": [
     "Firmware"
-   ]
-  },
-  {
-   "id": "c2533d7cde",
-   "title": "Technical Consultant, NetSuite | Strategic",
-   "company": "Ramp",
-   "location": "Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170598-technical-consultant-netsuite-strategic",
-   "source": "Jobicy",
-   "posted": "2026-12-23",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "bfe7825461",
-   "title": "Technical Consultant, S/4HANA | Enterprise",
-   "company": "Ramp",
-   "location": "Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170591-technical-consultant-s-4hana-enterprise",
-   "source": "Jobicy",
-   "posted": "2026-12-23",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "0944d466e3",
-   "title": "Technical Consultant, Business Central | Mid-Market",
-   "company": "Ramp",
-   "location": "Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170584-technical-consultant-business-central-mid-market",
-   "source": "Jobicy",
-   "posted": "2026-12-23",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "defe5619ca",
-   "title": "Technical Consultant, Sage Intacct | Mid-Market",
-   "company": "Ramp",
-   "location": "Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170577-technical-consultant-sage-intacct-mid-market",
-   "source": "Jobicy",
-   "posted": "2026-12-23",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "914f5ea775",
-   "title": "Technical Consultant, Workday Financial Planning | Enterprise",
-   "company": "Ramp",
-   "location": "Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170568-technical-consultant-workday-financial-planning-enterprise",
-   "source": "Jobicy",
-   "posted": "2026-12-23",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -638,6 +509,21 @@
    ]
   },
   {
+   "id": "842ad84e18",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "3d07657266",
    "title": "Flight Mechanics Engineer - System Identification",
    "company": "Signal Processing Engineer (RF Processing & Analytics)",
@@ -659,21 +545,6 @@
    "location": "Paris",
    "region": "fr",
    "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/early-talent-internships-apprenticeships-paris-467646",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "842ad84e18",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
    "source": "Arbeitnow",
    "posted": "2026-12-25",
    "score": 52,
@@ -775,6 +646,21 @@
    ]
   },
   {
+   "id": "46af8c0c43",
+   "title": "Software Development Engineer III, Maps API",
+   "company": "Mapbox",
+   "location": "Mapbox UK",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/mapbox/software-development-engineer-iii-maps-api-mapbox-uk-182394",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "00cfac9419",
    "title": "Flight Software Engineer, Embedded C/C++, Air Dominance & Strike",
    "company": "Andurilindustries",
@@ -836,6 +722,24 @@
    "skills": [
     "IoT",
     "Python"
+   ]
+  },
+  {
+   "id": "8f369e1c53",
+   "title": "Engineering Manager - Ubuntu Core",
+   "company": "Canonical",
+   "location": "EMEA,  LATAM,  Canada,  USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/172371-engineering-manager-ubuntu-core-2",
+   "source": "Jobicy",
+   "posted": "2026-12-28",
+   "score": 50,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "IoT",
+    "Linux embarqué"
    ]
   },
   {
@@ -902,22 +806,6 @@
    "skills": [
     "Embarqué",
     "Capteurs"
-   ]
-  },
-  {
-   "id": "41ee2ecb9f",
-   "title": "Physical Verification Engineer",
-   "company": "Salience Labs",
-   "location": "Oxford, United Kingdom",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/salience-labs/physical-verification-engineer-oxford-403388",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 48,
-   "cat": "hw",
-   "skills": [
-    "Python",
-    "FPGA/VHDL"
    ]
   },
   {
@@ -1050,6 +938,21 @@
     "IoT",
     "Docker/Grafana",
     "Python"
+   ]
+  },
+  {
+   "id": "5481a55cf1",
+   "title": "Working Student - Operations (m/f/d)",
+   "company": "Socialsweethearts",
+   "location": "Cologne, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/socialsweethearts/working-student-operations-cologne-244761",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
    ]
   },
   {
@@ -1211,21 +1114,6 @@
    "location": "Canada,  USA",
    "region": "world",
    "url": "https://jobicy.com/jobs/170889-partner-strategy-architect",
-   "source": "Jobicy",
-   "posted": "2026-12-23",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "b3e92ee402",
-   "title": "Chief Compliance Officer, Ramp Advisory LLC",
-   "company": "Ramp",
-   "location": "Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170546-chief-compliance-officer-ramp-advisory-llc",
    "source": "Jobicy",
    "posted": "2026-12-23",
    "score": 42,
@@ -1402,6 +1290,22 @@
    ]
   },
   {
+   "id": "54492a6084",
+   "title": "Staff Software Engineer, Cloud Platform",
+   "company": "Samsara",
+   "location": "Bolton, England, United Kingdom",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-software-engineer-cloud-platform-bolton-352683",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28",
+   "score": 40,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "IoT"
+   ]
+  },
+  {
    "id": "a6230894b0",
    "title": "Medior AI Engineer",
    "company": "adesso Netherlands",
@@ -1415,6 +1319,22 @@
    "skills": [
     "Vision/OpenCV",
     "Python"
+   ]
+  },
+  {
+   "id": "de4b1c09cd",
+   "title": "Quality Insights Lead",
+   "company": "Axion",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/172404-quality-insights-lead",
+   "source": "Jobicy",
+   "posted": "2026-12-28",
+   "score": 38,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Edge AI"
    ]
   },
   {
@@ -1575,6 +1495,22 @@
    ]
   },
   {
+   "id": "806598aa9f",
+   "title": "Senior Embedded Systems Test Engineer (All Genders)",
+   "company": "Skdse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-embedded-systems-test-engineer-all-genders-munich-bavaria-303658",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28",
+   "score": 36,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware"
+   ]
+  },
+  {
    "id": "f36661cf80",
    "title": "Software Systems Engineer - Software Health and Complexity",
    "company": "Zoox",
@@ -1702,22 +1638,6 @@
    "location": "USA",
    "region": "world",
    "url": "https://jobicy.com/jobs/171611-sr-project-manager-texas",
-   "source": "Jobicy",
-   "posted": "2026-12-25",
-   "score": 34,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "IoT"
-   ]
-  },
-  {
-   "id": "823f428c54",
-   "title": "Engineering Manager, Commercial Systems",
-   "company": "Canonical",
-   "location": "EMEA",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2",
    "source": "Jobicy",
    "posted": "2026-12-25",
    "score": 34,
@@ -1897,23 +1817,6 @@
    "skills": [
     "Embarqué",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "005f29c985",
-   "title": "Senior React Full-stack Developer",
-   "company": "Lemon.io",
-   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-   "region": "world",
-   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-   "source": "Remotive",
-   "posted": "2026-12-18",
-   "score": 26,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Python"
    ]
   },
   {
