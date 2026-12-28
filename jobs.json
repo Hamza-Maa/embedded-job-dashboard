@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T14:15+00:00",
+ "updated": "2026-12-28T21:42+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 45,
+  "Arbeitnow": 43,
   "Remote OK": 2,
-  "Jobicy": 31,
+  "Jobicy": 32,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -15,25 +15,6 @@
   "Lever · tile": "erreur: HTTPError"
  },
  "jobs": [
-  {
-   "id": "71aef2d4e4",
-   "title": "Runtime Systems Engineer [M/F/D]",
-   "company": "SMAROBIX",
-   "location": "Dresden",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/smarobix/runtime-systems-engineer-dresden-398390",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
-    "Capteurs",
-    "Linux embarqué"
-   ]
-  },
   {
    "id": "6e516db99d",
    "title": "IoT Embedded Systems Engineer",
@@ -52,6 +33,66 @@
     "Microcontrôleurs",
     "BLE Mesh",
     "IoT"
+   ]
+  },
+  {
+   "id": "93bd28b7f5",
+   "title": "Embedded Software Engineer (NWB)",
+   "company": "Cirrus",
+   "location": "Newbury, England",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/embedded-software-engineer-nwb-newbury-england-422053",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "FreeRTOS",
+    "Microcontrôleurs",
+    "C/C++",
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "4fcc3d5dc0",
+   "title": "Embedded Software Engineer (LDN)",
+   "company": "Cirrus",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/embedded-software-engineer-ldn-london-128809",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "FreeRTOS",
+    "Microcontrôleurs",
+    "C/C++",
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "dca5f301dd",
+   "title": "Embedded Systems Engineer",
+   "company": "webAI",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/172512-embedded-systems-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-28",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "FreeRTOS",
+    "Microcontrôleurs",
+    "BLE Mesh",
+    "ESP32"
    ]
   },
   {
@@ -385,6 +426,22 @@
    ]
   },
   {
+   "id": "e556062ff5",
+   "title": "Mission Integration Engineer, Platform",
+   "company": "webAI",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/172477-mission-integration-engineer-platform",
+   "source": "Jobicy",
+   "posted": "2026-12-28",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "BLE Mesh"
+   ]
+  },
+  {
    "id": "2affccda98",
    "title": "Senior/Staff Embedded Software Engineer",
    "company": "Zoox",
@@ -479,6 +536,21 @@
    ]
   },
   {
+   "id": "842ad84e18",
+   "title": "Flight Mechanics Engineer - System Identification",
+   "company": "Harmattan Ai",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "b9964213b4",
    "title": "User Researcher",
    "company": "Dust",
@@ -500,21 +572,6 @@
    "location": "Remote",
    "region": "remote",
    "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "842ad84e18",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
    "source": "Arbeitnow",
    "posted": "2026-12-25",
    "score": 52,
@@ -759,22 +816,6 @@
    ]
   },
   {
-   "id": "74157252ba",
-   "title": "AI Deployment Strategist, Science - EMEA",
-   "company": "Mistral.ai",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-deployment-strategist-science-emea-paris-244165",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24",
-   "score": 48,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV",
-    "Edge AI"
-   ]
-  },
-  {
    "id": "1611675ff4",
    "title": "Senior Systems & Infrastructure Engineer",
    "company": "Se3",
@@ -793,22 +834,6 @@
    ]
   },
   {
-   "id": "00f341e632",
-   "title": "Software Toolchain Engineer - Code Generation [M/F/D]",
-   "company": "SMAROBIX",
-   "location": "Dresden",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/smarobix/software-toolchain-engineer-code-generation-dresden-275352",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 48,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs"
-   ]
-  },
-  {
    "id": "0c204b63a3",
    "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
    "company": "Imnoo AG",
@@ -824,22 +849,6 @@
     "IoT",
     "Docker/Grafana",
     "Linux embarqué",
-    "Python"
-   ]
-  },
-  {
-   "id": "569f9a2554",
-   "title": "Forward Deployed Engineer – Google Cloud & Gemini Enterprise",
-   "company": "SFEIR",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/forward-deployed-engineer-google-cloud-gemini-enterprise-paris-478574",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24",
-   "score": 46,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
     "Python"
    ]
   },
@@ -1108,21 +1117,6 @@
    ]
   },
   {
-   "id": "314abf7489",
-   "title": "Partner Strategy Architect",
-   "company": "Amplitude",
-   "location": "Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170889-partner-strategy-architect",
-   "source": "Jobicy",
-   "posted": "2026-12-23",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "6c46a18762",
    "title": "L3 Technical Support Engineer - Enterprise Networking & AV Solution",
    "company": "NETGEAR",
@@ -1251,6 +1245,21 @@
    "url": "https://www.arbeitnow.co.uk/jobs/companies/uforce/chief-engineer-maritime-london-41021",
    "source": "Arbeitnow",
    "posted": "2026-12-27",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "53e7b73206",
+   "title": "Forward Deployed Software Engineer",
+   "company": "webAI",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/172517-forward-deployed-software-engineer",
+   "source": "Jobicy",
+   "posted": "2026-12-28",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1419,21 +1428,6 @@
    ]
   },
   {
-   "id": "5ab0cccbff",
-   "title": "Business Development Representative",
-   "company": "Canonical",
-   "location": "Anywhere",
-   "region": "remote",
-   "url": "https://jobicy.com/jobs/171502-business-development-representative-32",
-   "source": "Jobicy",
-   "posted": "2026-12-25",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
    "id": "39f3b75b20",
    "title": "PCB DESIGN ENGINEER 80-100% (m/f/d)",
    "company": "Veratron AG",
@@ -1526,12 +1520,12 @@
    ]
   },
   {
-   "id": "c091ce1e85",
+   "id": "e85bd2b5bb",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-22",
    "score": 34,
