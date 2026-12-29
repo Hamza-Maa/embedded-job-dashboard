@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T21:42+00:00",
+ "updated": "2026-12-29T01:05+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
   "Arbeitnow": 43,
   "Remote OK": 2,
-  "Jobicy": 32,
+  "Jobicy": 33,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -853,22 +853,6 @@
    ]
   },
   {
-   "id": "918b5e3ef5",
-   "title": "Software Engineer, Full Stack - UK",
-   "company": "Ema",
-   "location": "London (Hybrid)",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ema/software-engineer-full-stack-uk-london-hybrid-189003",
-   "source": "Arbeitnow",
-   "posted": "2026-12-26",
-   "score": 46,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Python"
-   ]
-  },
-  {
    "id": "ad6c9a8551",
    "title": "Order Management Specialist",
    "company": "Samsara",
@@ -1252,6 +1236,21 @@
    ]
   },
   {
+   "id": "3171224a13",
+   "title": "Security Engineer, AI Platform",
+   "company": "Brain Co.",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/172707-security-engineer-ai-platform",
+   "source": "Jobicy",
+   "posted": "2026-12-28",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "53e7b73206",
    "title": "Forward Deployed Software Engineer",
    "company": "webAI",
@@ -1520,12 +1519,12 @@
    ]
   },
   {
-   "id": "e85bd2b5bb",
+   "id": "c091ce1e85",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-22",
    "score": 34,
@@ -1655,6 +1654,21 @@
    "skills": [
     "BLE Mesh",
     "IoT"
+   ]
+  },
+  {
+   "id": "82da74bf1e",
+   "title": "Security engineer, detection and response (UK)",
+   "company": "Writer",
+   "location": "London, UK",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/writer/security-engineer-detection-and-response-uk-london-168744",
+   "source": "Arbeitnow",
+   "posted": "2026-12-28",
+   "score": 34,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
    ]
   },
   {
