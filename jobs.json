@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T01:05+00:00",
+ "updated": "2026-12-29T13:30+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 43,
+  "Arbeitnow": 41,
   "Remote OK": 2,
-  "Jobicy": 33,
+  "Jobicy": 32,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -169,24 +169,6 @@
     "Capteurs",
     "Docker/Grafana",
     "Vision/OpenCV",
-    "Python"
-   ]
-  },
-  {
-   "id": "54c628776f",
-   "title": "Softwareentwickler Embedded Systems (m/w/d)",
-   "company": "MY Humancapital GmbH",
-   "location": "Dresden",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-76154",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 76,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
     "Python"
    ]
   },
@@ -656,23 +638,6 @@
    ]
   },
   {
-   "id": "40edf0a795",
-   "title": "Trading Analytics Developer, Quantitative Trading",
-   "company": "Crypto.com",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/cryptocom/trading-analytics-developer-quantitative-trading-london-392843",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27",
-   "score": 52,
-   "cat": "cv",
-   "skills": [
-    "Docker/Grafana",
-    "Edge AI",
-    "Python"
-   ]
-  },
-  {
    "id": "5acb0aca30",
    "title": "Internal Control Business Partner",
    "company": "Nebius",
@@ -811,24 +776,6 @@
    "score": 48,
    "cat": "cv",
    "skills": [
-    "Vision/OpenCV",
-    "Python"
-   ]
-  },
-  {
-   "id": "1611675ff4",
-   "title": "Senior Systems & Infrastructure Engineer",
-   "company": "Se3",
-   "location": "Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/se3/senior-systems-infrastructure-engineer-munich-11756",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 48,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "Capteurs",
     "Vision/OpenCV",
     "Python"
    ]
@@ -1116,21 +1063,6 @@
    ]
   },
   {
-   "id": "895aa42c1c",
-   "title": "Operations Engineer",
-   "company": "Qonto",
-   "location": "Paris, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/operations-engineer-paris-169406",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "1e6c6de4db",
    "title": "Founding Engineer",
    "company": "Atomic",
@@ -1266,6 +1198,51 @@
    ]
   },
   {
+   "id": "88af31c4eb",
+   "title": "Front end Engineer",
+   "company": "Checkout.com",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/front-end-engineer-london-180821",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "0278a365f3",
+   "title": "Software Engineer, Backend (BI Platform)",
+   "company": "Deliveroo",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-backend-bi-platform-london-261745",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "8f9ff53da5",
+   "title": "Regional Vice President, Biddable",
+   "company": "Doximity",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/173020-regional-vice-president-biddable-2",
+   "source": "Jobicy",
+   "posted": "2026-12-29",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "42e0bb6744",
    "title": "Traineeship Maart 2027: Ai & Innovation (Dutch Speaking)",
    "company": "Bit",
@@ -1282,22 +1259,6 @@
    ]
   },
   {
-   "id": "2480d7d81d",
-   "title": "MLOps Field Engineer",
-   "company": "Canonical",
-   "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/171516-mlops-field-engineer",
-   "source": "Jobicy",
-   "posted": "2026-12-25",
-   "score": 40,
-   "cat": "iot",
-   "skills": [
-    "IoT",
-    "Python"
-   ]
-  },
-  {
    "id": "54492a6084",
    "title": "Staff Software Engineer, Cloud Platform",
    "company": "Samsara",
@@ -1311,22 +1272,6 @@
    "skills": [
     "Firmware",
     "IoT"
-   ]
-  },
-  {
-   "id": "a6230894b0",
-   "title": "Medior AI Engineer",
-   "company": "adesso Netherlands",
-   "location": "Utrecht, Utrecht, Nederland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/medior-ai-engineer-utrecht-267516",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 38,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV",
-    "Python"
    ]
   },
   {
@@ -1519,12 +1464,12 @@
    ]
   },
   {
-   "id": "c091ce1e85",
+   "id": "e85bd2b5bb",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-22",
    "score": 34,
@@ -1625,22 +1570,6 @@
    ]
   },
   {
-   "id": "3c678f4467",
-   "title": "Sr. Project Manager (Texas)",
-   "company": "Kontakt.io",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/171611-sr-project-manager-texas",
-   "source": "Jobicy",
-   "posted": "2026-12-25",
-   "score": 34,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "IoT"
-   ]
-  },
-  {
    "id": "860ddf2e7f",
    "title": "Senior Consultant SAP Cloud und Process Integration (m/w/d)",
    "company": "cbs Corporate Business Solutions GmbH",
@@ -1665,6 +1594,21 @@
    "url": "https://www.arbeitnow.co.uk/jobs/companies/writer/security-engineer-detection-and-response-uk-london-168744",
    "source": "Arbeitnow",
    "posted": "2026-12-28",
+   "score": 34,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
+   ]
+  },
+  {
+   "id": "917d1a4359",
+   "title": "FDE Data  (m/f/d)",
+   "company": "Zoi",
+   "location": "Berlin, Berlin, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/zoi/fde-data-berlin-209295",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
    "score": 34,
    "cat": "cv",
    "skills": [
