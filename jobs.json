@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T19:09+00:00",
+ "updated": "2026-12-29T22:42+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 50,
+  "Arbeitnow": 48,
   "Remote OK": 2,
   "Jobicy": 32,
   "Greenhouse · samsara": 0,
@@ -260,42 +260,6 @@
    "skills": [
     "Firmware",
     "IoT"
-   ]
-  },
-  {
-   "id": "3ac1acb6a0",
-   "title": "Senior Embedded Software Engineer",
-   "company": "Hypersonica",
-   "location": "Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/senior-embedded-software-engineer-munich-136610",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27",
-   "score": 68,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "FreeRTOS",
-    "C/C++",
-    "Capteurs",
-    "Linux embarqué",
-    "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "7fd48bce36",
-   "title": "Machine Learning Researcher",
-   "company": "Neuphonic",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/machine-learning-researcher-london-170517",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27",
-   "score": 66,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Edge AI"
    ]
   },
   {
@@ -660,21 +624,6 @@
    ]
   },
   {
-   "id": "becb0af239",
-   "title": "DevOps Engineer W/M (remote) 🇪🇺",
-   "company": "Pennylane SAS",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "3d07657266",
    "title": "Flight Mechanics Engineer - System Identification",
    "company": "Signal Processing Engineer (RF Processing & Analytics)",
@@ -1019,6 +968,21 @@
    "cat": "cv",
    "skills": [
     "Edge AI"
+   ]
+  },
+  {
+   "id": "23f5920bc5",
+   "title": "Software Engineer in Test (f/m/d)",
+   "company": "thinkcellsoftware",
+   "location": "Remote",
+   "region": "remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-191783",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV"
    ]
   },
   {
@@ -1606,12 +1570,12 @@
    ]
   },
   {
-   "id": "c091ce1e85",
+   "id": "e85bd2b5bb",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-22",
    "score": 34,
