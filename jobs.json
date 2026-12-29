@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29T13:30+00:00",
+ "updated": "2026-12-29T19:09+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 41,
+  "Arbeitnow": 50,
   "Remote OK": 2,
   "Jobicy": 32,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
-  "Greenhouse · flyzipline": 8,
+  "Greenhouse · flyzipline": 7,
   "Greenhouse · wiliot": "erreur: HTTPError",
   "Lever · zoox": 7,
   "Lever · tile": "erreur: HTTPError"
@@ -96,23 +96,43 @@
    ]
   },
   {
-   "id": "b7197c230f",
-   "title": "Embedded Software Engineer",
-   "company": "Hypersonica",
-   "location": "Munich",
+   "id": "eac619b2a3",
+   "title": "Rust Software Engineer - Rust / C++ (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/hypersonica/embedded-software-engineer-munich-182695",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/rust-software-engineer-rust-c-gilching-447236",
    "source": "Arbeitnow",
-   "posted": "2026-12-27",
-   "score": 96,
+   "posted": "2026-12-29",
+   "score": 100,
    "cat": "fw",
    "skills": [
     "Embarqué",
+    "Firmware",
     "FreeRTOS",
     "C/C++",
     "Capteurs",
-    "Linux embarqué",
-    "FPGA/VHDL"
+    "Linux embarqué"
+   ]
+  },
+  {
+   "id": "9cd32d71cf",
+   "title": "Embedded Firmware Engineer – Robotics & Embedded Systems",
+   "company": "Coprod",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coprod/embedded-firmware-engineer-robotics-embedded-systems-lausanne-29428",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "STM32",
+    "FreeRTOS",
+    "Microcontrôleurs",
+    "C/C++"
    ]
   },
   {
@@ -130,6 +150,43 @@
     "Embarqué",
     "Firmware",
     "C/C++",
+    "Python"
+   ]
+  },
+  {
+   "id": "8f78b79554",
+   "title": "Stage : Développement IPs de décodage IRIG (F/H)",
+   "company": "HEMERIA",
+   "location": "16000 Angoulême, Nouvelle-Aquitaine, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpement-ips-de-decodage-irig-f-h-16000-angouleme-342511",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 84,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "FPGA/VHDL",
+    "PCB/Altium"
+   ]
+  },
+  {
+   "id": "d325de1df6",
+   "title": "Software Engineer - EtherCAT & Real-Time Systems",
+   "company": "Coprod",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coprod/software-engineer-ethercat-real-time-systems-lausanne-381000",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 82,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Capteurs",
     "Python"
    ]
   },
@@ -154,25 +211,6 @@
    ]
   },
   {
-   "id": "11bc598926",
-   "title": "Intern - Machine Learning 12 months (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/intern-machine-learning-12-months-gilching-262891",
-   "source": "Arbeitnow",
-   "posted": "2026-12-26",
-   "score": 80,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs",
-    "Docker/Grafana",
-    "Vision/OpenCV",
-    "Python"
-   ]
-  },
-  {
    "id": "cdd407315b",
    "title": "ML Engineer - Internship",
    "company": "Alta Ares",
@@ -188,6 +226,24 @@
     "Docker/Grafana",
     "Vision/OpenCV",
     "Python"
+   ]
+  },
+  {
+   "id": "1e0b2ee9d6",
+   "title": "Electronics Engineer - Embedded Hardware, Electronics Design",
+   "company": "Coprod",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coprod/electronics-engineer-embedded-hardware-electronics-design-lausanne-94087",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 70,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Microcontrôleurs",
+    "Capteurs",
+    "PCB/Altium"
    ]
   },
   {
@@ -341,6 +397,24 @@
    ]
   },
   {
+   "id": "05d0294f58",
+   "title": "Electronics Test Engineer (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/electronics-test-engineer-munich-bavaria-253787",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 62,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs",
+    "Python",
+    "PCB/Altium"
+   ]
+  },
+  {
    "id": "1b4e7e1077",
    "title": "Software Engineer - Database",
    "company": "Motherduck",
@@ -389,6 +463,42 @@
    ]
   },
   {
+   "id": "774bdefa4d",
+   "title": "Flight Simulation Software Engineer (m/f/d)",
+   "company": "TYTAN Technologies GmbH",
+   "location": "Munich, Bayern, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/flight-simulation-software-engineer-munich-60802",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 60,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Capteurs",
+    "Python"
+   ]
+  },
+  {
+   "id": "5a1d8d05ea",
+   "title": "R&D Test & Validation Engineer",
+   "company": "Coprod",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coprod/rd-test-validation-engineer-lausanne-44215",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 60,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Capteurs",
+    "Python"
+   ]
+  },
+  {
    "id": "5febd202e7",
    "title": "Senior Software Engineer - Test Infrastructure",
    "company": "Loftorbital",
@@ -421,6 +531,23 @@
    "skills": [
     "Embarqué",
     "BLE Mesh"
+   ]
+  },
+  {
+   "id": "9a58134834",
+   "title": "Manufacturing & Industrialization Engineer",
+   "company": "Coprod",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coprod/manufacturing-industrialization-engineer-lausanne-435560",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs",
+    "PCB/Altium"
    ]
   },
   {
@@ -495,21 +622,6 @@
    "region": "eu",
    "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/functional-safety-engineer-nyon-94433",
    "source": "Arbeitnow",
-   "posted": "2026-12-24",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "6466d0f708",
-   "title": "Forward Deployed Engineer, Payments",
-   "company": "Polygon Labs",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/171138-forward-deployed-engineer-payments",
-   "source": "Jobicy",
    "posted": "2026-12-24",
    "score": 52,
    "cat": "fw",
@@ -683,6 +795,36 @@
    ]
   },
   {
+   "id": "5a6b7da623",
+   "title": "Strategy - Future Leaders Graduate Program",
+   "company": "Teampicnic",
+   "location": "Düsseldorf, North Rhine-Westphalia",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/strategy-future-leaders-graduate-program-dusseldorf-north-rhine-westphalia-67596",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "18846c1f9b",
+   "title": "Analytics - Future Leaders Graduate Program",
+   "company": "Teampicnic",
+   "location": "Hamburg, Hamburg",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/analytics-future-leaders-graduate-program-hamburg-hamburg-20161",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "00cfac9419",
    "title": "Flight Software Engineer, Embedded C/C++, Air Dominance & Strike",
    "company": "Andurilindustries",
@@ -762,22 +904,6 @@
     "C/C++",
     "IoT",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "baf88790e5",
-   "title": "Deep Learning Engineer (Radar Computer Vision)",
-   "company": "Robin Radar",
-   "location": "Delft",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/deep-learning-engineer-radar-computer-vision-the-hague-425048",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 48,
-   "cat": "cv",
-   "skills": [
-    "Vision/OpenCV",
-    "Python"
    ]
   },
   {
@@ -908,23 +1034,6 @@
    "cat": "fw",
    "skills": [
     "Embarqué"
-   ]
-  },
-  {
-   "id": "cf82ec537b",
-   "title": "Senior Full Stack Developer (m/w/d) 50-100%",
-   "company": "Swissprime Technologies AG",
-   "location": "Horgen",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swissprime-technologies-ag/senior-full-stack-developer-50-100-horgen-295463",
-   "source": "Arbeitnow",
-   "posted": "2026-12-22",
-   "score": 42,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "IoT",
-    "MQTT"
    ]
   },
   {
@@ -1153,21 +1262,6 @@
    ]
   },
   {
-   "id": "5d88b01e93",
-   "title": "Chief Engineer, Maritime",
-   "company": "Uforce",
-   "location": "United Kingdom - London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/uforce/chief-engineer-maritime-london-41021",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "3171224a13",
    "title": "Security Engineer, AI Platform",
    "company": "Brain Co.",
@@ -1191,6 +1285,21 @@
    "url": "https://jobicy.com/jobs/172517-forward-deployed-software-engineer",
    "source": "Jobicy",
    "posted": "2026-12-28",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "9b577a8f10",
+   "title": "Mechanical Engineer - Actuator Engineer",
+   "company": "Coprod",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coprod/mechanical-engineer-actuator-engineer-lausanne-163318",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1272,6 +1381,39 @@
    "skills": [
     "Firmware",
     "IoT"
+   ]
+  },
+  {
+   "id": "10b0eef577",
+   "title": "Supply Chain & Procurement Manager",
+   "company": "Coprod",
+   "location": "Lausanne",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coprod/supply-chain-procurement-manager-lausanne-8633",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 40,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs",
+    "PCB/Altium"
+   ]
+  },
+  {
+   "id": "a6230894b0",
+   "title": "Medior AI Engineer",
+   "company": "adesso Netherlands",
+   "location": "Utrecht, Utrecht, Nederland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/medior-ai-engineer-utrecht-267516",
+   "source": "Arbeitnow",
+   "posted": "2026-12-25",
+   "score": 38,
+   "cat": "cv",
+   "skills": [
+    "Vision/OpenCV",
+    "Python"
    ]
   },
   {
@@ -1464,12 +1606,12 @@
    ]
   },
   {
-   "id": "e85bd2b5bb",
+   "id": "c091ce1e85",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-22",
    "score": 34,
@@ -1632,21 +1774,6 @@
    ]
   },
   {
-   "id": "093963af72",
-   "title": "Electrical PCB Layout Engineer",
-   "company": "Flyzipline",
-   "location": "South San Francisco, California, USA",
-   "region": "world",
-   "url": "https://www.zipline.com/open-roles/7810247003?gh_jid=7810247003",
-   "source": "Greenhouse · flyzipline",
-   "posted": "2026-12-17",
-   "score": 30,
-   "cat": "hw",
-   "skills": [
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "be83762158",
    "title": "Motor Controls Engineer (Electrical/PCB Design)",
    "company": "Andurilindustries",
@@ -1737,6 +1864,22 @@
    "skills": [
     "Embarqué",
     "Python"
+   ]
+  },
+  {
+   "id": "665b9699b7",
+   "title": "Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)",
+   "company": "Nebius",
+   "location": "Europe",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/173095-senior-ai-infrastructure-systems-engineer-r-d-gpu-ai-2",
+   "source": "Jobicy",
+   "posted": "2026-12-29",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "FPGA/VHDL"
    ]
   },
   {
