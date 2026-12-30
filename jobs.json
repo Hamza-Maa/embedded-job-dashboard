@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T22:42+00:00",
+ "updated": "2026-12-30T12:49+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 48,
+  "Arbeitnow": 43,
   "Remote OK": 2,
-  "Jobicy": 32,
+  "Jobicy": 30,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -96,26 +96,6 @@
    ]
   },
   {
-   "id": "eac619b2a3",
-   "title": "Rust Software Engineer - Rust / C++ (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/rust-software-engineer-rust-c-gilching-447236",
-   "source": "Arbeitnow",
-   "posted": "2026-12-29",
-   "score": 100,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "FreeRTOS",
-    "C/C++",
-    "Capteurs",
-    "Linux embarqué"
-   ]
-  },
-  {
    "id": "9cd32d71cf",
    "title": "Embedded Firmware Engineer – Robotics & Embedded Systems",
    "company": "Coprod",
@@ -136,21 +116,23 @@
    ]
   },
   {
-   "id": "195558b99d",
-   "title": "Embedded Software Engineer - Cybersecurity",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/embedded-software-engineer-cybersecurity-paris-115832",
+   "id": "eac619b2a3",
+   "title": "Rust Software Engineer - Rust / C++ (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Gilching, Bayern, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/rust-software-engineer-rust-c-gilching-447236",
    "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 86,
+   "posted": "2026-12-29",
+   "score": 100,
    "cat": "fw",
    "skills": [
     "Embarqué",
     "Firmware",
+    "FreeRTOS",
     "C/C++",
-    "Python"
+    "Capteurs",
+    "Linux embarqué"
    ]
   },
   {
@@ -244,6 +226,25 @@
     "Microcontrôleurs",
     "Capteurs",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "ca9e3eda01",
+   "title": "Senior Embedded Software Engineer",
+   "company": "TWK",
+   "location": "Wedel",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/twk/senior-embedded-software-engineer-wedel-381129",
+   "source": "Arbeitnow",
+   "posted": "2026-12-30",
+   "score": 70,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "STM32",
+    "FreeRTOS",
+    "Capteurs"
    ]
   },
   {
@@ -361,6 +362,23 @@
    ]
   },
   {
+   "id": "d3cbc2e6e0",
+   "title": "Security Engineer, Agent Security",
+   "company": "OpenAI",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/173328-security-engineer-agent-security-2",
+   "source": "Jobicy",
+   "posted": "2026-12-30",
+   "score": 64,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Python"
+   ]
+  },
+  {
    "id": "05d0294f58",
    "title": "Electronics Test Engineer (m/f/d)",
    "company": "Agilerobotsse",
@@ -411,28 +429,12 @@
    ]
   },
   {
-   "id": "160538da2c",
-   "title": "Inbound Account Development Representative - DACH",
-   "company": "Samsara",
-   "location": "Germany",
+   "id": "5a1d8d05ea",
+   "title": "R&D Test & Validation Engineer",
+   "company": "Coprod",
+   "location": "Lausanne",
    "region": "eu",
-   "url": "https://jobicy.com/jobs/171769-inbound-account-development-representative-dach-2",
-   "source": "Jobicy",
-   "posted": "2026-12-26",
-   "score": 60,
-   "cat": "iot",
-   "skills": [
-    "IoT",
-    "Edge AI"
-   ]
-  },
-  {
-   "id": "774bdefa4d",
-   "title": "Flight Simulation Software Engineer (m/f/d)",
-   "company": "TYTAN Technologies GmbH",
-   "location": "Munich, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/flight-simulation-software-engineer-munich-60802",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coprod/rd-test-validation-engineer-lausanne-44215",
    "source": "Arbeitnow",
    "posted": "2026-12-29",
    "score": 60,
@@ -445,12 +447,12 @@
    ]
   },
   {
-   "id": "5a1d8d05ea",
-   "title": "R&D Test & Validation Engineer",
-   "company": "Coprod",
-   "location": "Lausanne",
+   "id": "774bdefa4d",
+   "title": "Flight Simulation Software Engineer (m/f/d)",
+   "company": "TYTAN Technologies GmbH",
+   "location": "Munich, Bayern, Germany",
    "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/coprod/rd-test-validation-engineer-lausanne-44215",
+   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/flight-simulation-software-engineer-munich-60802",
    "source": "Arbeitnow",
    "posted": "2026-12-29",
    "score": 60,
@@ -512,6 +514,41 @@
     "Embarqué",
     "Capteurs",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "f0dd143085",
+   "title": "Senior Embedded Software Engineer",
+   "company": "CesiumAstro",
+   "location": "Milton Keynes, United Kingdom",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cesiumastro/senior-embedded-software-engineer-milton-keynes-united-kingdom-401631",
+   "source": "Arbeitnow",
+   "posted": "2026-12-30",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Microcontrôleurs",
+    "C/C++",
+    "FPGA/VHDL",
+    "PCB/Altium"
+   ]
+  },
+  {
+   "id": "893295cdf2",
+   "title": "Production Quality Control Specialist (Software/Electronics)",
+   "company": "Wingtra 2",
+   "location": "Zürich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/production-quality-control-specialist-software-electronics-zurich-216316",
+   "source": "Arbeitnow",
+   "posted": "2026-12-30",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "Capteurs"
    ]
   },
   {
@@ -624,36 +661,6 @@
    ]
   },
   {
-   "id": "3d07657266",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/flight-mechanics-engineer-system-identification-paris-279917",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "a804e0c9bd",
-   "title": "Early Talent – Internships & Apprenticeships",
-   "company": "Signal Processing Engineer (RF Processing & Analytics)",
-   "location": "Paris",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/early-talent-internships-apprenticeships-paris-467646",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "e10b7702cf",
    "title": "Offensive Security Engineer",
    "company": "Nebius",
@@ -729,21 +736,6 @@
    ]
   },
   {
-   "id": "46af8c0c43",
-   "title": "Software Development Engineer III, Maps API",
-   "company": "Mapbox",
-   "location": "Mapbox UK",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/mapbox/software-development-engineer-iii-maps-api-mapbox-uk-182394",
-   "source": "Arbeitnow",
-   "posted": "2026-12-28",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "5a6b7da623",
    "title": "Strategy - Future Leaders Graduate Program",
    "company": "Teampicnic",
@@ -767,6 +759,21 @@
    "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/analytics-future-leaders-graduate-program-hamburg-hamburg-20161",
    "source": "Arbeitnow",
    "posted": "2026-12-29",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "17ee453e1a",
+   "title": "Stage Supply Chain - Appro - Janvier 2027",
+   "company": "Le Fourgon",
+   "location": "Wambrechies, Hauts-de-France, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/le-fourgon/stage-supply-chain-appro-janvier-2027-wambrechies-63409",
+   "source": "Arbeitnow",
+   "posted": "2026-12-30",
    "score": 52,
    "cat": "fw",
    "skills": [
@@ -875,29 +882,14 @@
    ]
   },
   {
-   "id": "ad6c9a8551",
-   "title": "Order Management Specialist",
-   "company": "Samsara",
-   "location": "Mexico",
+   "id": "4556bc041a",
+   "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
+   "company": "Canonical",
+   "location": "Singapore",
    "region": "world",
-   "url": "https://jobicy.com/jobs/171772-order-management-specialist-2",
+   "url": "https://jobicy.com/jobs/173337-dedicated-linux-desktop-devices-support-engineer-singapore-3",
    "source": "Jobicy",
-   "posted": "2026-12-26",
-   "score": 46,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
-   "id": "7d991515ca",
-   "title": "Collections Analyst I",
-   "company": "Samsara",
-   "location": "Mexico",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/171694-collections-analyst-i-2",
-   "source": "Jobicy",
-   "posted": "2026-12-26",
+   "posted": "2026-12-30",
    "score": 46,
    "cat": "iot",
    "skills": [
@@ -1121,21 +1113,6 @@
    ]
   },
   {
-   "id": "6c46a18762",
-   "title": "L3 Technical Support Engineer - Enterprise Networking & AV Solution",
-   "company": "NETGEAR",
-   "location": "Canada",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170737-l3-technical-support-engineer-enterprise-networking-av-solution",
-   "source": "Jobicy",
-   "posted": "2026-12-23",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
-   ]
-  },
-  {
    "id": "1e6c6de4db",
    "title": "Founding Engineer",
    "company": "Atomic",
@@ -1316,35 +1293,18 @@
    ]
   },
   {
-   "id": "42e0bb6744",
-   "title": "Traineeship Maart 2027: Ai & Innovation (Dutch Speaking)",
-   "company": "Bit",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/bit/traineeship-maart-2027-ai-innovation-dutch-speaking-amsterdam-438188",
-   "source": "Arbeitnow",
-   "posted": "2026-12-23",
-   "score": 40,
-   "cat": "cv",
-   "skills": [
-    "Capteurs",
-    "Vision/OpenCV"
-   ]
-  },
-  {
-   "id": "54492a6084",
-   "title": "Staff Software Engineer, Cloud Platform",
-   "company": "Samsara",
-   "location": "Bolton, England, United Kingdom",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-software-engineer-cloud-platform-bolton-352683",
-   "source": "Arbeitnow",
-   "posted": "2026-12-28",
-   "score": 40,
+   "id": "7fe17b9834",
+   "title": "Security Engineer, Infrastructure Security",
+   "company": "OpenAI",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/173332-security-engineer-infrastructure-security-3",
+   "source": "Jobicy",
+   "posted": "2026-12-30",
+   "score": 42,
    "cat": "fw",
    "skills": [
-    "Firmware",
-    "IoT"
+    "Firmware"
    ]
   },
   {
@@ -1509,36 +1469,6 @@
    ]
   },
   {
-   "id": "06858cb3b4",
-   "title": "Entwickler SAP Global Trade Services (GTS) (m/w/d)",
-   "company": "cbs Corporate Business Solutions GmbH",
-   "location": "Heidelberg, Baden-Württemberg, Deutschland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
-   "id": "7ae9c5fda8",
-   "title": "SAP Technical Consultant / Solution Architect (m/w/d)",
-   "company": "cbs Corporate Business Solutions GmbH",
-   "location": "Heidelberg, Baden-Württemberg, Deutschland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-technical-consultant-solution-architect-heidelberg-256901",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
-   ]
-  },
-  {
    "id": "806598aa9f",
    "title": "Senior Embedded Systems Test Engineer (All Genders)",
    "company": "Skdse",
@@ -1600,21 +1530,6 @@
    ]
   },
   {
-   "id": "5e4f6b805f",
-   "title": "FPGA Engineer",
-   "company": "Andurilindustries",
-   "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
-   "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5281150007?gh_jid=5281150007",
-   "source": "Greenhouse · andurilindustries",
-   "posted": "2026-12-22",
-   "score": 34,
-   "cat": "hw",
-   "skills": [
-    "FPGA/VHDL"
-   ]
-  },
-  {
    "id": "e7301cb6fb",
    "title": "FPGA Engineer, EW",
    "company": "Andurilindustries",
@@ -1660,38 +1575,6 @@
    ]
   },
   {
-   "id": "2c5f8120e4",
-   "title": "Sales, Channel - Regional Partners (Canada)",
-   "company": "Meter",
-   "location": "Canada",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/170532-sales-channel-regional-partners-canada",
-   "source": "Jobicy",
-   "posted": "2026-12-23",
-   "score": 34,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware"
-   ]
-  },
-  {
-   "id": "860ddf2e7f",
-   "title": "Senior Consultant SAP Cloud und Process Integration (m/w/d)",
-   "company": "cbs Corporate Business Solutions GmbH",
-   "location": "Heidelberg, Baden-Württemberg, Deutschland",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27",
-   "score": 34,
-   "cat": "iot",
-   "skills": [
-    "BLE Mesh",
-    "IoT"
-   ]
-  },
-  {
    "id": "82da74bf1e",
    "title": "Security engineer, detection and response (UK)",
    "company": "Writer",
@@ -1719,6 +1602,21 @@
    "cat": "cv",
    "skills": [
     "Edge AI"
+   ]
+  },
+  {
+   "id": "7bcbd9836c",
+   "title": "FPGA Engineer",
+   "company": "Andurilindustries",
+   "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+   "region": "world",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340370007?gh_jid=5340370007",
+   "source": "Greenhouse · andurilindustries",
+   "posted": "2026-12-29",
+   "score": 34,
+   "cat": "hw",
+   "skills": [
+    "FPGA/VHDL"
    ]
   },
   {
@@ -1791,22 +1689,6 @@
    "url": "https://jobicy.com/jobs/171564-technical-account-manager-c-uas-2",
    "source": "Jobicy",
    "posted": "2026-12-25",
-   "score": 30,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs"
-   ]
-  },
-  {
-   "id": "ad84c413ae",
-   "title": "Global Product Manager - Machine Vision (m/f/d)",
-   "company": "Vision Markets - Your global growth in Machine Vision",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764",
-   "source": "Arbeitnow",
-   "posted": "2026-12-27",
    "score": 30,
    "cat": "fw",
    "skills": [
@@ -1926,6 +1808,23 @@
    "skills": [
     "C/C++",
     "IoT"
+   ]
+  },
+  {
+   "id": "f350effd38",
+   "title": "Senior Applied Scientist",
+   "company": "Tomtom",
+   "location": "Amsterdam, The Netherlands",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-applied-scientist-amsterdam-the-netherlands-109643",
+   "source": "Arbeitnow",
+   "posted": "2026-12-30",
+   "score": 26,
+   "cat": "cv",
+   "skills": [
+    "Capteurs",
+    "Vision/OpenCV",
+    "Python"
    ]
   }
  ]
