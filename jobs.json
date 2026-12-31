@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T13:05+00:00",
+ "updated": "2026-12-31T19:01+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 37,
+  "Arbeitnow": 43,
   "Remote OK": 2,
-  "Jobicy": 28,
+  "Jobicy": 27,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -73,24 +73,6 @@
     "C/C++",
     "Capteurs",
     "Linux embarqué"
-   ]
-  },
-  {
-   "id": "8f78b79554",
-   "title": "Stage : Développement IPs de décodage IRIG (F/H)",
-   "company": "HEMERIA",
-   "location": "16000 Angoulême, Nouvelle-Aquitaine, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpement-ips-de-decodage-irig-f-h-16000-angouleme-342511",
-   "source": "Arbeitnow",
-   "posted": "2026-12-29",
-   "score": 84,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "FPGA/VHDL",
-    "PCB/Altium"
    ]
   },
   {
@@ -338,6 +320,22 @@
    ]
   },
   {
+   "id": "d3c738c0a5",
+   "title": "Embedded Linux Engineer (Yocto Specialist)",
+   "company": "Genesis",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/genesis/embedded-linux-engineer-yocto-specialist-paris-371539",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 64,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Linux embarqué"
+   ]
+  },
+  {
    "id": "05d0294f58",
    "title": "Electronics Test Engineer (m/f/d)",
    "company": "Agilerobotsse",
@@ -389,6 +387,22 @@
     "C/C++",
     "Capteurs",
     "Python"
+   ]
+  },
+  {
+   "id": "b44dba9b51",
+   "title": "Applied Scientist, Safety AI",
+   "company": "Samsara",
+   "location": "Canada",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/173852-applied-scientist-safety-ai",
+   "source": "Jobicy",
+   "posted": "2026-12-31",
+   "score": 60,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "Vision/OpenCV"
    ]
   },
   {
@@ -491,19 +505,58 @@
    ]
   },
   {
-   "id": "69a247c846",
-   "title": "System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem",
-   "company": "Canonical",
-   "location": "LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/171865-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem-2",
-   "source": "Jobicy",
-   "posted": "2026-12-26",
-   "score": 54,
-   "cat": "iot",
+   "id": "3418965a36",
+   "title": "Senior Software Engineer (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-software-engineer-munich-bavaria-152482",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 56,
+   "cat": "fw",
    "skills": [
+    "Embarqué",
+    "Firmware",
     "C/C++",
-    "IoT"
+    "Linux embarqué"
+   ]
+  },
+  {
+   "id": "7b0b87286c",
+   "title": "(Senior) Team Lead – Software Architecture (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-team-lead-software-architecture-munich-bavaria-89351",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 54,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Capteurs",
+    "Python"
+   ]
+  },
+  {
+   "id": "81279a8d28",
+   "title": "Senior Firmware Engineer (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-firmware-engineer-munich-bavaria-190918",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 54,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "STM32",
+    "FreeRTOS",
+    "Microcontrôleurs"
    ]
   },
   {
@@ -534,21 +587,6 @@
    "cat": "fw",
    "skills": [
     "Firmware"
-   ]
-  },
-  {
-   "id": "4820b43e34",
-   "title": "Functional Safety Engineer",
-   "company": "Eh Energy",
-   "location": "Nyon",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/functional-safety-engineer-nyon-94433",
-   "source": "Arbeitnow",
-   "posted": "2026-12-24",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -831,6 +869,24 @@
    ]
   },
   {
+   "id": "b2c4d2e880",
+   "title": "Senior Full Stack Developer (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-full-stack-developer-munich-bavaria-266570",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 48,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Linux embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "fe6f46c420",
    "title": "Software / Machine Learning Engineer",
    "company": "Prima",
@@ -862,6 +918,21 @@
    ]
   },
   {
+   "id": "00ff308d1f",
+   "title": "Account Development Representative - Canada",
+   "company": "Samsara",
+   "location": "Canada",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/173838-account-development-representative-canada",
+   "source": "Jobicy",
+   "posted": "2026-12-31",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
    "id": "e5bcef3596",
    "title": "Chassis Structures Engineer",
    "company": "Zoox",
@@ -878,35 +949,18 @@
    ]
   },
   {
-   "id": "a0f7f7dee5",
-   "title": "Software Engineer (Python/Linux/Packaging)",
-   "company": "Canonical",
-   "location": "LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/171863-software-engineer-python-linux-packaging-2",
-   "source": "Jobicy",
-   "posted": "2026-12-26",
-   "score": 44,
-   "cat": "iot",
-   "skills": [
-    "IoT",
-    "Docker/Grafana",
-    "Python"
-   ]
-  },
-  {
-   "id": "23f5920bc5",
-   "title": "Software Engineer in Test (f/m/d)",
-   "company": "thinkcellsoftware",
-   "location": "Remote",
-   "region": "remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-191783",
+   "id": "24050c11e4",
+   "title": "Solution Architect",
+   "company": "Hawk",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/hawk/solution-architect-munich-194232",
    "source": "Arbeitnow",
-   "posted": "2026-12-29",
+   "posted": "2026-12-31",
    "score": 44,
    "cat": "cv",
    "skills": [
-    "Vision/OpenCV"
+    "Edge AI"
    ]
   },
   {
@@ -1210,12 +1264,42 @@
    ]
   },
   {
-   "id": "34b72a575e",
-   "title": "Software Engineer, Backend (BI Platform)",
-   "company": "Deliveroo ",
-   "location": "London, England, United Kingdom",
+   "id": "6f9a79c137",
+   "title": "General Application - Join our Talent Community!",
+   "company": "Tactiliarobotics",
+   "location": "Munich",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-backend-bi-platform-london-138054",
+   "url": "https://www.arbeitnow.com/jobs/companies/tactiliarobotics/general-application-join-our-talent-community-munich-115188",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "89770d468f",
+   "title": "KYC/KYB Analyst",
+   "company": "Qonto",
+   "location": "Paris, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/kyc-kyb-analyst-paris-261783",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "5f039ff462",
+   "title": "Anti-Financial Crime Training Specialist",
+   "company": "Qonto",
+   "location": "Paris, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/anti-financial-crime-training-specialist-paris-14350",
    "source": "Arbeitnow",
    "posted": "2026-12-31",
    "score": 42,
@@ -1237,6 +1321,21 @@
    "cat": "fw",
    "skills": [
     "Firmware"
+   ]
+  },
+  {
+   "id": "34b72a575e",
+   "title": "Software Engineer, Backend (BI Platform)",
+   "company": "Deliveroo ",
+   "location": "London, England, United Kingdom",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-backend-bi-platform-london-138054",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -1350,21 +1449,6 @@
    "skills": [
     "Capteurs",
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "b8f4cad11a",
-   "title": "Alliances Field Engineer",
-   "company": "Canonical",
-   "location": "Anywhere",
-   "region": "remote",
-   "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
-   "source": "Jobicy",
-   "posted": "2026-12-26",
-   "score": 36,
-   "cat": "iot",
-   "skills": [
-    "IoT"
    ]
   },
   {
@@ -1489,21 +1573,6 @@
    ]
   },
   {
-   "id": "917d1a4359",
-   "title": "FDE Data  (m/f/d)",
-   "company": "Zoi",
-   "location": "Berlin, Berlin, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/zoi/fde-data-berlin-209295",
-   "source": "Arbeitnow",
-   "posted": "2026-12-29",
-   "score": 34,
-   "cat": "cv",
-   "skills": [
-    "Edge AI"
-   ]
-  },
-  {
    "id": "7bcbd9836c",
    "title": "FPGA Engineer",
    "company": "Andurilindustries",
@@ -1516,6 +1585,24 @@
    "cat": "hw",
    "skills": [
     "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "40589fd149",
+   "title": "Senior Electronics Engineer - Robotics Systems & Hardware  Development (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-electronics-engineer-robotics-systems-hardware-development-munich-bavaria-33106",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 34,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs",
+    "Python",
+    "PCB/Altium"
    ]
   },
   {
