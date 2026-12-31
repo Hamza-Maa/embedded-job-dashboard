@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T19:01+00:00",
+ "updated": "2026-12-31T22:39+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 43,
+  "Arbeitnow": 35,
   "Remote OK": 2,
-  "Jobicy": 27,
+  "Jobicy": 26,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -56,23 +56,41 @@
    ]
   },
   {
-   "id": "eac619b2a3",
-   "title": "Rust Software Engineer - Rust / C++ (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "location": "Gilching, Bayern, Germany",
+   "id": "a96d243ed3",
+   "title": "IoT Embedded Systems Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "location": "Bern, Berne, Switzerland",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/rust-software-engineer-rust-c-gilching-447236",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-149134",
    "source": "Arbeitnow",
-   "posted": "2026-12-29",
+   "posted": "2026-12-31",
    "score": 100,
    "cat": "fw",
    "skills": [
     "Embarqué",
     "Firmware",
-    "FreeRTOS",
+    "STM32",
+    "Microcontrôleurs",
+    "BLE Mesh",
+    "IoT"
+   ]
+  },
+  {
+   "id": "8f78b79554",
+   "title": "Stage : Développement IPs de décodage IRIG (F/H)",
+   "company": "HEMERIA",
+   "location": "16000 Angoulême, Nouvelle-Aquitaine, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpement-ips-de-decodage-irig-f-h-16000-angouleme-342511",
+   "source": "Arbeitnow",
+   "posted": "2026-12-29",
+   "score": 84,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
     "C/C++",
-    "Capteurs",
-    "Linux embarqué"
+    "FPGA/VHDL",
+    "PCB/Altium"
    ]
   },
   {
@@ -149,6 +167,25 @@
     "MQTT",
     "Linux embarqué",
     "Python"
+   ]
+  },
+  {
+   "id": "08dc7b029c",
+   "title": "Hardware Electronics Engineer (UAV)",
+   "company": "Rnrs.solutions",
+   "location": "Leerdam, NL",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/rnrssolutions/hardware-electronics-engineer-uav-leerdam-324410",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 76,
+   "cat": "fw",
+   "skills": [
+    "STM32",
+    "Microcontrôleurs",
+    "Capteurs",
+    "Python",
+    "PCB/Altium"
    ]
   },
   {
@@ -336,48 +373,12 @@
    ]
   },
   {
-   "id": "05d0294f58",
-   "title": "Electronics Test Engineer (m/f/d)",
-   "company": "Agilerobotsse",
-   "location": "Munich, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/electronics-test-engineer-munich-bavaria-253787",
-   "source": "Arbeitnow",
-   "posted": "2026-12-29",
-   "score": 62,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs",
-    "Python",
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "5a1d8d05ea",
    "title": "R&D Test & Validation Engineer",
    "company": "Coprod",
    "location": "Lausanne",
    "region": "eu",
    "url": "https://www.arbeitnow.ch/jobs/companies/coprod/rd-test-validation-engineer-lausanne-44215",
-   "source": "Arbeitnow",
-   "posted": "2026-12-29",
-   "score": 60,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Capteurs",
-    "Python"
-   ]
-  },
-  {
-   "id": "774bdefa4d",
-   "title": "Flight Simulation Software Engineer (m/f/d)",
-   "company": "TYTAN Technologies GmbH",
-   "location": "Munich, Bayern, Germany",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/flight-simulation-software-engineer-munich-60802",
    "source": "Arbeitnow",
    "posted": "2026-12-29",
    "score": 60,
@@ -505,61 +506,6 @@
    ]
   },
   {
-   "id": "3418965a36",
-   "title": "Senior Software Engineer (m/f/d)",
-   "company": "Agilerobotsse",
-   "location": "Munich, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-software-engineer-munich-bavaria-152482",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31",
-   "score": 56,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
-    "Linux embarqué"
-   ]
-  },
-  {
-   "id": "7b0b87286c",
-   "title": "(Senior) Team Lead – Software Architecture (m/f/d)",
-   "company": "Agilerobotsse",
-   "location": "Munich, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-team-lead-software-architecture-munich-bavaria-89351",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31",
-   "score": 54,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "C/C++",
-    "Capteurs",
-    "Python"
-   ]
-  },
-  {
-   "id": "81279a8d28",
-   "title": "Senior Firmware Engineer (m/f/d)",
-   "company": "Agilerobotsse",
-   "location": "Munich, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-firmware-engineer-munich-bavaria-190918",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31",
-   "score": 54,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "STM32",
-    "FreeRTOS",
-    "Microcontrôleurs"
-   ]
-  },
-  {
    "id": "e158420c3d",
    "title": "Firmware Engineer Intern (Summer 2027) ",
    "company": "Flyzipline",
@@ -650,36 +596,6 @@
    ]
   },
   {
-   "id": "5a6b7da623",
-   "title": "Strategy - Future Leaders Graduate Program",
-   "company": "Teampicnic",
-   "location": "Düsseldorf, North Rhine-Westphalia",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/strategy-future-leaders-graduate-program-dusseldorf-north-rhine-westphalia-67596",
-   "source": "Arbeitnow",
-   "posted": "2026-12-29",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "18846c1f9b",
-   "title": "Analytics - Future Leaders Graduate Program",
-   "company": "Teampicnic",
-   "location": "Hamburg, Hamburg",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/analytics-future-leaders-graduate-program-hamburg-hamburg-20161",
-   "source": "Arbeitnow",
-   "posted": "2026-12-29",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "a86e2372b7",
    "title": "Talent Partner (GTM)",
    "company": "Secfix",
@@ -739,6 +655,21 @@
     "Embarqué",
     "Capteurs",
     "Docker/Grafana"
+   ]
+  },
+  {
+   "id": "99e078ab2e",
+   "title": "Forward Deployed AI Engineer",
+   "company": "dept",
+   "location": "London",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/dept/forward-deployed-ai-engineer-london-16107",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -853,6 +784,23 @@
    ]
   },
   {
+   "id": "6896fbd5b2",
+   "title": "Medior Software Engineer",
+   "company": "Spectral",
+   "location": "Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/spectral/medior-software-engineer-amsterdam-225386",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 50,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Docker/Grafana",
+    "Python"
+   ]
+  },
+  {
    "id": "9790f83ca7",
    "title": "Stagiair MSc Computer Vision",
    "company": "Upfront",
@@ -865,24 +813,6 @@
    "cat": "cv",
    "skills": [
     "Vision/OpenCV",
-    "Python"
-   ]
-  },
-  {
-   "id": "b2c4d2e880",
-   "title": "Senior Full Stack Developer (m/f/d)",
-   "company": "Agilerobotsse",
-   "location": "Munich, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-full-stack-developer-munich-bavaria-266570",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31",
-   "score": 48,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "Linux embarqué",
     "Python"
    ]
   },
@@ -946,21 +876,6 @@
    "skills": [
     "Vision/OpenCV",
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "24050c11e4",
-   "title": "Solution Architect",
-   "company": "Hawk",
-   "location": "Munich",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/hawk/solution-architect-munich-194232",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31",
-   "score": 44,
-   "cat": "cv",
-   "skills": [
-    "Edge AI"
    ]
   },
   {
@@ -1114,21 +1029,6 @@
    ]
   },
   {
-   "id": "678168371e",
-   "title": "Forward Deployed Engineer - Curveglass",
-   "company": "AE Studio",
-   "location": "UAE",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/171791-forward-deployed-engineer-curveglass",
-   "source": "Jobicy",
-   "posted": "2026-12-26",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "7250e3dcac",
    "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
    "company": "Nebius",
@@ -1204,21 +1104,6 @@
    ]
   },
   {
-   "id": "c4d29a53c9",
-   "title": "General Job Posting Template",
-   "company": "Legora",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/legora/general-job-posting-template-london-120257",
-   "source": "Arbeitnow",
-   "posted": "2026-12-30",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "26c27539db",
    "title": "Software Engineer",
    "company": "webAI",
@@ -1264,12 +1149,12 @@
    ]
   },
   {
-   "id": "6f9a79c137",
-   "title": "General Application - Join our Talent Community!",
-   "company": "Tactiliarobotics",
-   "location": "Munich",
+   "id": "985b36af1b",
+   "title": "IT Security Engineer (m/w/d)",
+   "company": "Ubica Robotics",
+   "location": "Bremen",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/tactiliarobotics/general-application-join-our-talent-community-munich-115188",
+   "url": "https://www.arbeitnow.com/jobs/companies/ubica-robotics/it-security-engineer-bremen-117221",
    "source": "Arbeitnow",
    "posted": "2026-12-31",
    "score": 42,
@@ -1452,22 +1337,6 @@
    ]
   },
   {
-   "id": "b305ddede5",
-   "title": "Electrical Engineer - Wiring & Assembly",
-   "company": "Oxa",
-   "location": "Oxford",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/oxa/electrical-engineer-wiring-assembly-oxford-167442",
-   "source": "Arbeitnow",
-   "posted": "2026-12-30",
-   "score": 36,
-   "cat": "hw",
-   "skills": [
-    "Capteurs",
-    "PCB/Altium"
-   ]
-  },
-  {
    "id": "4eb441d2d5",
    "title": "Golang Software Engineer, Commercial Systems",
    "company": "Canonical",
@@ -1585,24 +1454,6 @@
    "cat": "hw",
    "skills": [
     "FPGA/VHDL"
-   ]
-  },
-  {
-   "id": "40589fd149",
-   "title": "Senior Electronics Engineer - Robotics Systems & Hardware  Development (m/f/d)",
-   "company": "Agilerobotsse",
-   "location": "Munich, Bavaria",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-electronics-engineer-robotics-systems-hardware-development-munich-bavaria-33106",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31",
-   "score": 34,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Capteurs",
-    "Python",
-    "PCB/Altium"
    ]
   },
   {
