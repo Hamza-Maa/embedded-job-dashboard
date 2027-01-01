@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T19:03+00:00",
+ "updated": "2027-01-01T22:43+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 47,
+  "Arbeitnow": 46,
   "Remote OK": 3,
   "Jobicy": 28,
   "Greenhouse · samsara": 0,
@@ -560,6 +560,22 @@
     "C/C++",
     "FPGA/VHDL",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "9886053b14",
+   "title": "Internship- Mechanical Design & Integration",
+   "company": "Fiducial",
+   "location": "Delft",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-mechanical-design-integration-delft-360351",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "Capteurs"
    ]
   },
   {
@@ -1299,36 +1315,6 @@
    ]
   },
   {
-   "id": "89770d468f",
-   "title": "KYC/KYB Analyst",
-   "company": "Qonto",
-   "location": "Paris, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/kyc-kyb-analyst-paris-261783",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "5f039ff462",
-   "title": "Anti-Financial Crime Training Specialist",
-   "company": "Qonto",
-   "location": "Paris, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/anti-financial-crime-training-specialist-paris-14350",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "985b36af1b",
    "title": "IT Security Engineer (m/w/d)",
    "company": "Ubica Robotics",
@@ -1562,12 +1548,12 @@
    ]
   },
   {
-   "id": "e85bd2b5bb",
+   "id": "c091ce1e85",
    "title": "Computer Vision Engineer, Space",
    "company": "Andurilindustries",
    "location": "Costa Mesa, California, United States",
    "region": "world",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007",
    "source": "Greenhouse · andurilindustries",
    "posted": "2026-12-22",
    "score": 34,
