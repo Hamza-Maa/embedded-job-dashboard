@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T22:39+00:00",
+ "updated": "2027-01-01T13:39+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 35,
+  "Arbeitnow": 45,
   "Remote OK": 2,
-  "Jobicy": 26,
+  "Jobicy": 28,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
   "Greenhouse · skydio": "erreur: HTTPError",
@@ -73,6 +73,26 @@
     "Microcontrôleurs",
     "BLE Mesh",
     "IoT"
+   ]
+  },
+  {
+   "id": "ffc2510eec",
+   "title": "Robotics Software Engineer – Perception & Autonomy",
+   "company": "Kestling",
+   "location": "Füllinsdorf",
+   "region": "eu",
+   "url": "https://www.arbeitnow.ch/jobs/companies/kestling/robotics-software-engineer-perception-autonomy-fullinsdorf-345963",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 100,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "Microcontrôleurs",
+    "C/C++",
+    "Vision/OpenCV",
+    "Python"
    ]
   },
   {
@@ -226,6 +246,25 @@
    ]
   },
   {
+   "id": "7872399c10",
+   "title": "Onboard Software Engineer - Hyperdrive",
+   "company": "Loftorbital",
+   "location": "Toulouse, Occitanie",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/onboard-software-engineer-hyperdrive-toulouse-occitanie-122186",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 70,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Docker/Grafana",
+    "Linux embarqué",
+    "Python"
+   ]
+  },
+  {
    "id": "23934cc32a",
    "title": "IoT Field Engineer - China & Region",
    "company": "Canonical",
@@ -255,6 +294,24 @@
    "skills": [
     "Embarqué",
     "Edge AI"
+   ]
+  },
+  {
+   "id": "23a4c83f57",
+   "title": "Onboard Software Engineer - Peripheral Services",
+   "company": "Loftorbital",
+   "location": "Toulouse, Occitanie",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/onboard-software-engineer-peripheral-services-toulouse-occitanie-226814",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 66,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
+    "Linux embarqué",
+    "Python"
    ]
   },
   {
@@ -407,6 +464,22 @@
    ]
   },
   {
+   "id": "d91f6429d3",
+   "title": "Outbound Account Development Representative - BeNeLux",
+   "company": "Samsara",
+   "location": "Netherlands",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/174084-outbound-account-development-representative-benelux-2",
+   "source": "Jobicy",
+   "posted": "2027-01-01",
+   "score": 60,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "Edge AI"
+   ]
+  },
+  {
    "id": "e556062ff5",
    "title": "Mission Integration Engineer, Platform",
    "company": "webAI",
@@ -472,6 +545,41 @@
    ]
   },
   {
+   "id": "4d9a0cad77",
+   "title": "Senior Embedded Software Engineer",
+   "company": "CesiumAstro",
+   "location": "Munich, Germany",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/senior-embedded-software-engineer-munich-germany-359430",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Microcontrôleurs",
+    "C/C++",
+    "FPGA/VHDL",
+    "PCB/Altium"
+   ]
+  },
+  {
+   "id": "dec586dfb6",
+   "title": "Solutions Engineer (CS)",
+   "company": "Cirrus",
+   "location": "Edinburgh, Scotland",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/solutions-engineer-cs-edinburgh-scotland-376834",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs"
+   ]
+  },
+  {
    "id": "2affccda98",
    "title": "Senior/Staff Embedded Software Engineer",
    "company": "Zoox",
@@ -503,6 +611,77 @@
    "skills": [
     "Embarqué",
     "Python"
+   ]
+  },
+  {
+   "id": "3418965a36",
+   "title": "Senior Software Engineer (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-software-engineer-munich-bavaria-152482",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Linux embarqué"
+   ]
+  },
+  {
+   "id": "53edc931dd",
+   "title": "RF Systems Engineer",
+   "company": "Loftorbital",
+   "location": "Toulouse, Occitanie",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/rf-systems-engineer-toulouse-occitanie-406148",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "7b0b87286c",
+   "title": "(Senior) Team Lead – Software Architecture (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-team-lead-software-architecture-munich-bavaria-89351",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 54,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Capteurs",
+    "Python"
+   ]
+  },
+  {
+   "id": "81279a8d28",
+   "title": "Senior Firmware Engineer (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-firmware-engineer-munich-bavaria-190918",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 54,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "STM32",
+    "FreeRTOS",
+    "Microcontrôleurs"
    ]
   },
   {
@@ -563,21 +742,6 @@
    "cat": "fw",
    "skills": [
     "Firmware"
-   ]
-  },
-  {
-   "id": "5acb0aca30",
-   "title": "Internal Control Business Partner",
-   "company": "Nebius",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/172073-internal-control-business-partner-2",
-   "source": "Jobicy",
-   "posted": "2026-12-27",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -688,29 +852,14 @@
    ]
   },
   {
-   "id": "4eff499b9e",
-   "title": "Product Engineer",
-   "company": "hyperexponential",
-   "location": "London (hybrid)",
+   "id": "c300795528",
+   "title": "Junior IT support analyst",
+   "company": "Seccl",
+   "location": "Edinburgh",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/product-engineer-london-188465",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/junior-it-support-analyst-edinburgh-380454",
    "source": "Arbeitnow",
-   "posted": "2026-12-31",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "4ca1ae70a2",
-   "title": "Operations Coordinator (Day)",
-   "company": "Hived",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hived/operations-coordinator-day-london-459890",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31",
+   "posted": "2027-01-01",
    "score": 52,
    "cat": "fw",
    "skills": [
@@ -817,18 +966,20 @@
    ]
   },
   {
-   "id": "fe6f46c420",
-   "title": "Software / Machine Learning Engineer",
-   "company": "Prima",
-   "location": "London",
+   "id": "b2c4d2e880",
+   "title": "Senior Full Stack Developer (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/software-machine-learning-engineer-london-496860",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-full-stack-developer-munich-bavaria-266570",
    "source": "Arbeitnow",
    "posted": "2026-12-31",
    "score": 48,
-   "cat": "cv",
+   "cat": "fw",
    "skills": [
-    "Vision/OpenCV",
+    "Embarqué",
+    "C/C++",
+    "Linux embarqué",
     "Python"
    ]
   },
@@ -876,6 +1027,21 @@
    "skills": [
     "Vision/OpenCV",
     "PCB/Altium"
+   ]
+  },
+  {
+   "id": "24050c11e4",
+   "title": "Solution Architect",
+   "company": "Hawk",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/hawk/solution-architect-munich-194232",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
    ]
   },
   {
@@ -1014,21 +1180,6 @@
    ]
   },
   {
-   "id": "acfa91feb9",
-   "title": "Privacy Counsel",
-   "company": "Instacart",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/172014-privacy-counsel-3",
-   "source": "Jobicy",
-   "posted": "2026-12-26",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "7250e3dcac",
    "title": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
    "company": "Nebius",
@@ -1149,21 +1300,6 @@
    ]
   },
   {
-   "id": "985b36af1b",
-   "title": "IT Security Engineer (m/w/d)",
-   "company": "Ubica Robotics",
-   "location": "Bremen",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/ubica-robotics/it-security-engineer-bremen-117221",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31",
-   "score": 42,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "89770d468f",
    "title": "KYC/KYB Analyst",
    "company": "Qonto",
@@ -1194,6 +1330,21 @@
    ]
   },
   {
+   "id": "6f9a79c137",
+   "title": "General Application - Join our Talent Community!",
+   "company": "Tactiliarobotics",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/tactiliarobotics/general-application-join-our-talent-community-munich-115188",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
    "id": "6b14dfa3db",
    "title": "L3 Support Engineer",
    "company": "Nebius",
@@ -1209,14 +1360,44 @@
    ]
   },
   {
-   "id": "34b72a575e",
-   "title": "Software Engineer, Backend (BI Platform)",
-   "company": "Deliveroo ",
-   "location": "London, England, United Kingdom",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-backend-bi-platform-london-138054",
-   "source": "Arbeitnow",
+   "id": "3433d9d9af",
+   "title": "Customer Support Specialist",
+   "company": "Everway",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/174041-customer-support-specialist-2",
+   "source": "Jobicy",
    "posted": "2026-12-31",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "aa7e71ce4b",
+   "title": "Forward Deployed Engineer - DevOps/SRE",
+   "company": "Harness",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/174040-forward-deployed-engineer-devops-sre-2",
+   "source": "Jobicy",
+   "posted": "2026-12-31",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "98e31e5913",
+   "title": "Modelling Resident",
+   "company": "Adaption",
+   "location": "United Kingdom",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/adaption/modelling-resident-london-327807",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
    "score": 42,
    "cat": "fw",
    "skills": [
@@ -1457,6 +1638,24 @@
    ]
   },
   {
+   "id": "40589fd149",
+   "title": "Senior Electronics Engineer - Robotics Systems & Hardware  Development (m/f/d)",
+   "company": "Agilerobotsse",
+   "location": "Munich, Bavaria",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/senior-electronics-engineer-robotics-systems-hardware-development-munich-bavaria-33106",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 34,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs",
+    "Python",
+    "PCB/Altium"
+   ]
+  },
+  {
    "id": "8ca2ca2683",
    "title": "Senior/Staff Wireless Systems Engineer",
    "company": "Zoox",
@@ -1531,6 +1730,22 @@
    "skills": [
     "Firmware",
     "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "a1191aec53",
+   "title": "Senior Software Engineer, Internally Deployed Products",
+   "company": "ClickUp",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/174189-senior-software-engineer-internally-deployed-products-2",
+   "source": "Jobicy",
+   "posted": "2027-01-01",
+   "score": 28,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
    ]
   },
   {
