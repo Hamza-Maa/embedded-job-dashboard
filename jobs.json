@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T13:39+00:00",
+ "updated": "2027-01-01T19:03+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
-  "Arbeitnow": 45,
-  "Remote OK": 2,
+  "Arbeitnow": 47,
+  "Remote OK": 3,
   "Jobicy": 28,
   "Greenhouse · samsara": 0,
   "Greenhouse · andurilindustries": 23,
@@ -209,6 +209,24 @@
    ]
   },
   {
+   "id": "40faba964f",
+   "title": "Softwareentwickler Embedded Systems (m/w/d)",
+   "company": "MY Humancapital GmbH",
+   "location": "Dresden",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-63811",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 76,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Firmware",
+    "C/C++",
+    "Python"
+   ]
+  },
+  {
    "id": "1e0b2ee9d6",
    "title": "Electronics Engineer - Embedded Hardware, Electronics Design",
    "company": "Coprod",
@@ -224,25 +242,6 @@
     "Microcontrôleurs",
     "Capteurs",
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "ca9e3eda01",
-   "title": "Senior Entwicklungsingenieur*in im Bereich Embedded Software/ Senior Embedded Software Engineer",
-   "company": "TWK",
-   "location": "Wedel",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/twk/senior-embedded-software-engineer-wedel-381129",
-   "source": "Arbeitnow",
-   "posted": "2026-12-30",
-   "score": 70,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Firmware",
-    "STM32",
-    "FreeRTOS",
-    "Capteurs"
    ]
   },
   {
@@ -715,36 +714,6 @@
    ]
   },
   {
-   "id": "842ad84e18",
-   "title": "Flight Mechanics Engineer - System Identification",
-   "company": "Harmattan Ai",
-   "location": "Lausanne",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-mechanics-engineer-system-identification-lausanne-272073",
-   "source": "Arbeitnow",
-   "posted": "2026-12-25",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
-   "id": "e10b7702cf",
-   "title": "Offensive Security Engineer",
-   "company": "Nebius",
-   "location": "Europe",
-   "region": "eu",
-   "url": "https://jobicy.com/jobs/171583-offensive-security-engineer-4",
-   "source": "Jobicy",
-   "posted": "2026-12-25",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Firmware"
-   ]
-  },
-  {
    "id": "696189620c",
    "title": "Support Engineer I | UK",
    "company": "ExtraHop",
@@ -760,12 +729,12 @@
    ]
   },
   {
-   "id": "a86e2372b7",
-   "title": "Talent Partner (GTM)",
-   "company": "Secfix",
-   "location": "Remote - EMEA",
-   "region": "remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/secfix/talent-partner-gtm-munich-370361",
+   "id": "009f9495f2",
+   "title": "Forward Deployed Engineer Intern",
+   "company": "Brevo",
+   "location": "Paris, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/brevo/forward-deployed-engineer-intern-paris-france-193301",
    "source": "Arbeitnow",
    "posted": "2026-12-30",
    "score": 52,
@@ -775,12 +744,12 @@
    ]
   },
   {
-   "id": "009f9495f2",
-   "title": "Forward Deployed Engineer Intern",
-   "company": "Brevo",
-   "location": "Paris, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/brevo/forward-deployed-engineer-intern-paris-france-193301",
+   "id": "a86e2372b7",
+   "title": "Talent Partner (GTM)",
+   "company": "Secfix",
+   "location": "Remote - EMEA",
+   "region": "remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/secfix/talent-partner-gtm-munich-370361",
    "source": "Arbeitnow",
    "posted": "2026-12-30",
    "score": 52,
@@ -837,14 +806,29 @@
    ]
   },
   {
-   "id": "335dabc88a",
-   "title": "Market Data Specialist, Metadata",
-   "company": "Janestreet",
+   "id": "7ebfca90dd",
+   "title": "Forward Deployed Engineer (m/w/d)",
+   "company": "Isembard",
+   "location": "Hamburg",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/isembard/forward-deployed-engineer-hamburg-410899",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "b886ae3db2",
+   "title": "Forward Deployed Engineer",
+   "company": "Isembard",
    "location": "London",
    "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/market-data-specialist-metadata-london-42418",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/forward-deployed-engineer-london-84646",
    "source": "Arbeitnow",
-   "posted": "2026-12-31",
+   "posted": "2027-01-01",
    "score": 52,
    "cat": "fw",
    "skills": [
@@ -1007,6 +991,21 @@
    "url": "https://jobicy.com/jobs/173838-account-development-representative-canada",
    "source": "Jobicy",
    "posted": "2026-12-31",
+   "score": 46,
+   "cat": "iot",
+   "skills": [
+    "IoT"
+   ]
+  },
+  {
+   "id": "4329d4fe2a",
+   "title": "Contract and Billing Specialist - USA",
+   "company": "Samsara",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/174216-contract-and-billing-specialist-usa-2",
+   "source": "Jobicy",
+   "posted": "2027-01-01",
    "score": 46,
    "cat": "iot",
    "skills": [
@@ -1330,12 +1329,12 @@
    ]
   },
   {
-   "id": "6f9a79c137",
-   "title": "General Application - Join our Talent Community!",
-   "company": "Tactiliarobotics",
-   "location": "Munich",
+   "id": "985b36af1b",
+   "title": "IT Security Engineer (m/w/d)",
+   "company": "Ubica Robotics",
+   "location": "Bremen",
    "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/tactiliarobotics/general-application-join-our-talent-community-munich-115188",
+   "url": "https://www.arbeitnow.com/jobs/companies/ubica-robotics/it-security-engineer-bremen-117221",
    "source": "Arbeitnow",
    "posted": "2026-12-31",
    "score": 42,
@@ -1357,6 +1356,21 @@
    "cat": "fw",
    "skills": [
     "Firmware"
+   ]
+  },
+  {
+   "id": "6f9a79c137",
+   "title": "General Application - Join our Talent Community!",
+   "company": "Tactiliarobotics",
+   "location": "Munich",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/tactiliarobotics/general-application-join-our-talent-community-munich-115188",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -1656,6 +1670,22 @@
    ]
   },
   {
+   "id": "59f0bd3b20",
+   "title": "Senior Board Test Engineer",
+   "company": "Graphcore",
+   "location": "Bristol",
+   "region": "eu",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-board-test-engineer-bristol-433291",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 34,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "PCB/Altium"
+   ]
+  },
+  {
    "id": "8ca2ca2683",
    "title": "Senior/Staff Wireless Systems Engineer",
    "company": "Zoox",
@@ -1826,6 +1856,23 @@
    "skills": [
     "Capteurs",
     "Vision/OpenCV",
+    "Python"
+   ]
+  },
+  {
+   "id": "545ff4ca36",
+   "title": "Senior Perception Software Engineer",
+   "company": "NVIDIA",
+   "location": "US Only",
+   "region": "world",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+   "source": "Remote OK",
+   "posted": "2026-12-31",
+   "score": 26,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "C/C++",
     "Python"
    ]
   }
