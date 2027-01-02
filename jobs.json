@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:43+00:00",
+ "updated": "2027-01-02T12:13+00:00",
  "sample": false,
  "sources": {
   "Remotive": 0,
@@ -93,24 +93,6 @@
     "C/C++",
     "Vision/OpenCV",
     "Python"
-   ]
-  },
-  {
-   "id": "8f78b79554",
-   "title": "Stage : Développement IPs de décodage IRIG (F/H)",
-   "company": "HEMERIA",
-   "location": "16000 Angoulême, Nouvelle-Aquitaine, France",
-   "region": "fr",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hemeria/stage-developpement-ips-de-decodage-irig-f-h-16000-angouleme-342511",
-   "source": "Arbeitnow",
-   "posted": "2026-12-29",
-   "score": 84,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "FPGA/VHDL",
-    "PCB/Altium"
    ]
   },
   {
@@ -280,22 +262,6 @@
    ]
   },
   {
-   "id": "ed0411f394",
-   "title": "Product Counsel",
-   "company": "Instacart",
-   "location": "USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/172284-product-counsel-3",
-   "source": "Jobicy",
-   "posted": "2026-12-27",
-   "score": 66,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "Edge AI"
-   ]
-  },
-  {
    "id": "23a4c83f57",
    "title": "Onboard Software Engineer - Peripheral Services",
    "company": "Loftorbital",
@@ -374,23 +340,6 @@
    "cat": "fw",
    "skills": [
     "Firmware",
-    "C/C++",
-    "Python"
-   ]
-  },
-  {
-   "id": "9541509460",
-   "title": "Software Engineer II, System Integration",
-   "company": "Rivianvw.tech",
-   "location": "Berlin",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/rivianvwtech/software-engineer-ii-system-integration-berlin-184143",
-   "source": "Arbeitnow",
-   "posted": "2026-12-30",
-   "score": 64,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
     "C/C++",
     "Python"
    ]
@@ -544,6 +493,22 @@
    ]
   },
   {
+   "id": "9886053b14",
+   "title": "Internship- Mechanical Design & Integration",
+   "company": "Fiducial",
+   "location": "Delft",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-mechanical-design-integration-delft-360351",
+   "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 58,
+   "cat": "fw",
+   "skills": [
+    "Firmware",
+    "Capteurs"
+   ]
+  },
+  {
    "id": "4d9a0cad77",
    "title": "Senior Embedded Software Engineer",
    "company": "CesiumAstro",
@@ -560,22 +525,6 @@
     "C/C++",
     "FPGA/VHDL",
     "PCB/Altium"
-   ]
-  },
-  {
-   "id": "9886053b14",
-   "title": "Internship- Mechanical Design & Integration",
-   "company": "Fiducial",
-   "location": "Delft",
-   "region": "eu",
-   "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-mechanical-design-integration-delft-360351",
-   "source": "Arbeitnow",
-   "posted": "2027-01-01",
-   "score": 58,
-   "cat": "fw",
-   "skills": [
-    "Firmware",
-    "Capteurs"
    ]
   },
   {
@@ -660,6 +609,22 @@
    "skills": [
     "Embarqué",
     "FPGA/VHDL"
+   ]
+  },
+  {
+   "id": "56bfbe7aa1",
+   "title": "Software Engineer in Hardware Infrastructure",
+   "company": "Nebius",
+   "location": "Europe",
+   "region": "eu",
+   "url": "https://jobicy.com/jobs/174525-software-engineer-in-hardware-infrastructure",
+   "source": "Jobicy",
+   "posted": "2027-01-02",
+   "score": 56,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Python"
    ]
   },
   {
@@ -760,21 +725,6 @@
    ]
   },
   {
-   "id": "a86e2372b7",
-   "title": "Talent Partner (GTM)",
-   "company": "Secfix",
-   "location": "Remote - EMEA",
-   "region": "remote",
-   "url": "https://www.arbeitnow.com/jobs/companies/secfix/talent-partner-gtm-munich-370361",
-   "source": "Arbeitnow",
-   "posted": "2026-12-30",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
-   ]
-  },
-  {
    "id": "17ee453e1a",
    "title": "Stage Supply Chain - Appro - Janvier 2027",
    "company": "Le Fourgon",
@@ -804,21 +754,6 @@
     "Embarqué",
     "Capteurs",
     "Docker/Grafana"
-   ]
-  },
-  {
-   "id": "99e078ab2e",
-   "title": "Forward Deployed AI Engineer",
-   "company": "dept",
-   "location": "London",
-   "region": "eu",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/dept/forward-deployed-ai-engineer-london-16107",
-   "source": "Arbeitnow",
-   "posted": "2026-12-31",
-   "score": 52,
-   "cat": "fw",
-   "skills": [
-    "Embarqué"
    ]
   },
   {
@@ -859,6 +794,21 @@
    "region": "eu",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/junior-it-support-analyst-edinburgh-380454",
    "source": "Arbeitnow",
+   "posted": "2027-01-01",
+   "score": 52,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "50189aa18f",
+   "title": "Executive Search Researcher",
+   "company": "Talentful",
+   "location": "USA",
+   "region": "world",
+   "url": "https://jobicy.com/jobs/174439-executive-search-researcher",
+   "source": "Jobicy",
    "posted": "2027-01-01",
    "score": 52,
    "cat": "fw",
@@ -915,24 +865,6 @@
    ]
   },
   {
-   "id": "8f369e1c53",
-   "title": "Engineering Manager - Ubuntu Core",
-   "company": "Canonical",
-   "location": "EMEA,  LATAM,  Canada,  USA",
-   "region": "world",
-   "url": "https://jobicy.com/jobs/172371-engineering-manager-ubuntu-core-2",
-   "source": "Jobicy",
-   "posted": "2026-12-28",
-   "score": 50,
-   "cat": "fw",
-   "skills": [
-    "Embarqué",
-    "C/C++",
-    "IoT",
-    "Linux embarqué"
-   ]
-  },
-  {
    "id": "6896fbd5b2",
    "title": "Medior Software Engineer",
    "company": "Spectral",
@@ -947,6 +879,23 @@
     "Embarqué",
     "Docker/Grafana",
     "Python"
+   ]
+  },
+  {
+   "id": "a24844f99c",
+   "title": "Forward Deployed Engineer (f/m/d)",
+   "company": "remberg",
+   "location": "Munich Office",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/remberg/forward-deployed-engineer-munich-439721",
+   "source": "Arbeitnow",
+   "posted": "2027-01-02",
+   "score": 50,
+   "cat": "iot",
+   "skills": [
+    "IoT",
+    "MQTT",
+    "Capteurs"
    ]
   },
   {
@@ -981,6 +930,22 @@
     "C/C++",
     "Linux embarqué",
     "Python"
+   ]
+  },
+  {
+   "id": "aaeeece785",
+   "title": "Navigation Engineer (Precise Navigation)",
+   "company": "Signal Processing Engineer (RF Processing & Analytics)",
+   "location": "Paris",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/navigation-engineer-precise-navigation-paris-317112",
+   "source": "Arbeitnow",
+   "posted": "2027-01-02",
+   "score": 48,
+   "cat": "fw",
+   "skills": [
+    "Embarqué",
+    "Capteurs"
    ]
   },
   {
@@ -1053,6 +1018,21 @@
    "url": "https://www.arbeitnow.com/jobs/companies/hawk/solution-architect-munich-194232",
    "source": "Arbeitnow",
    "posted": "2026-12-31",
+   "score": 44,
+   "cat": "cv",
+   "skills": [
+    "Edge AI"
+   ]
+  },
+  {
+   "id": "c21834e118",
+   "title": "Infrastructure Solution Architect, Amsterdam",
+   "company": "Mistral.ai",
+   "location": "Amsterdam",
+   "region": "eu",
+   "url": "https://www.arbeitnow.nl/jobs/companies/mistralai/infrastructure-solution-architect-amsterdam-253583",
+   "source": "Arbeitnow",
+   "posted": "2027-01-02",
    "score": 44,
    "cat": "cv",
    "skills": [
@@ -1315,12 +1295,27 @@
    ]
   },
   {
-   "id": "985b36af1b",
-   "title": "IT Security Engineer (m/w/d)",
-   "company": "Ubica Robotics",
-   "location": "Bremen",
-   "region": "eu",
-   "url": "https://www.arbeitnow.com/jobs/companies/ubica-robotics/it-security-engineer-bremen-117221",
+   "id": "89770d468f",
+   "title": "KYC/KYB Analyst",
+   "company": "Qonto",
+   "location": "Paris, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/kyc-kyb-analyst-paris-261783",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
+   ]
+  },
+  {
+   "id": "5f039ff462",
+   "title": "Anti-Financial Crime Training Specialist",
+   "company": "Qonto",
+   "location": "Paris, France",
+   "region": "fr",
+   "url": "https://www.arbeitnow.fr/jobs/companies/qonto/anti-financial-crime-training-specialist-paris-14350",
    "source": "Arbeitnow",
    "posted": "2026-12-31",
    "score": 42,
@@ -1342,6 +1337,21 @@
    "cat": "fw",
    "skills": [
     "Firmware"
+   ]
+  },
+  {
+   "id": "985b36af1b",
+   "title": "IT Security Engineer (m/w/d)",
+   "company": "Ubica Robotics",
+   "location": "Bremen",
+   "region": "eu",
+   "url": "https://www.arbeitnow.com/jobs/companies/ubica-robotics/it-security-engineer-bremen-117221",
+   "source": "Arbeitnow",
+   "posted": "2026-12-31",
+   "score": 42,
+   "cat": "fw",
+   "skills": [
+    "Embarqué"
    ]
   },
   {
@@ -1499,22 +1509,6 @@
    "skills": [
     "Embarqué",
     "Firmware"
-   ]
-  },
-  {
-   "id": "39f3b75b20",
-   "title": "PCB DESIGN ENGINEER 80-100% (m/f/d)",
-   "company": "Veratron AG",
-   "location": "Rüthi, Sankt Gallen, Schweiz",
-   "region": "eu",
-   "url": "https://www.arbeitnow.ch/jobs/companies/veratron-ag/pcb-design-engineer-80-100-ruthi-249400",
-   "source": "Arbeitnow",
-   "posted": "2026-12-26",
-   "score": 36,
-   "cat": "hw",
-   "skills": [
-    "Capteurs",
-    "PCB/Altium"
    ]
   },
   {
